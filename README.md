@@ -35,4 +35,4 @@ Show 使用的語言代碼為 `zh-TW`、`zh-CN`、`en-US`、`ru-RU`、`pt-BR`、
 
 ## 延伸文件
 
-語系檔的鍵是跨專案讀取契約。程式鍵使用 `server` 指 RiceCall 語音群；使用者可見的各語言譯文依當地用語保留 group。舊 `*-groups` 鍵與新 `*-servers` 鍵暫時並存以維持相容。
+語系檔的鍵是跨專案讀取契約；修改、上線與檢查流程見 [docs/operations.md](docs/operations.md)。程式鍵使用 `server` 指 RiceCall 語音群；使用者可見的各語言譯文依當地用語保留 group。舊 `*-groups` 鍵與新 `*-servers` 鍵暫時並存以維持相容。
