@@ -6,7 +6,16 @@
     "event": "Evento"
   },
   "common": {
-    "all": "Todos"
+    "all": "Todos",
+    "closePopup": "關閉彈窗",
+    "upload": {
+      "choose": "點擊選擇檔案",
+      "limit": "最多 {count} 個，每個 {size} MB 以內",
+      "remove": "移除檔案",
+      "tooMany": "最多只能附上 {count} 個檔案",
+      "tooLarge": "每個檔案須在 {size} MB 以內",
+      "invalidType": "不支援這種檔案格式"
+    }
   },
   "footer": {
     "partners": "Socios",
@@ -21,7 +30,8 @@
       "contact": "Contacto",
       "privacy": "Política de privacidad",
       "terms": "Términos del servicio"
-    }
+    },
+    "partnerLabel": "合作夥伴：{name}"
   },
   "nav": {
     "home": "Página principal",
@@ -72,7 +82,8 @@
             "title": "Ligero y rápido",
             "desc": "Bajo uso de CPU y memoria, fluido en juegos"
           }
-        }
+        },
+        "badge": "Features"
       },
       "interface": {
         "title": "Voz diseñada para juegos",
@@ -81,7 +92,8 @@
         "close": "Cerrar",
         "prev": "Imagen anterior",
         "next": "Siguiente imagen",
-        "toggle": "Cambiar imágenes"
+        "toggle": "Cambiar imágenes",
+        "badge": "Interface"
       },
       "faq": {
         "title": "Preguntas frecuentes",
@@ -110,7 +122,7 @@
           },
           "q6": {
             "question": "¿Cuánto tiempo para subir de nivel?",
-            "html": "Consulta <a href=\"https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\">aquí</a>."
+            "answer": "請在 [這裡](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) 查看。"
           },
           "q7": {
             "question": "¿Qué hago si sigue cargando después de iniciar sesión?",
@@ -124,7 +136,8 @@
             "question": "¿No puedes iniciar sesión?",
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
-        }
+        },
+        "badge": "FAQ"
       }
     },
     "announcement": {
@@ -135,7 +148,12 @@
       "notFound": "Anuncio no encontrado",
       "emptyDesc": "Este anuncio no tiene contenido para mostrar.",
       "notFoundDesc": "El anuncio que buscas no existe o ha sido eliminado. Vuelve a la lista para ver los últimos anuncios.",
-      "gotoLink": "Ir al enlace relacionado"
+      "gotoLink": "Ir al enlace relacionado",
+      "untitled": "公告 {number}",
+      "badge": "公告",
+      "readMore": "查看更多",
+      "preview": "預覽：{title}",
+      "noContent": "暫無內容"
     },
     "contact": {
       "title": "Contacto",
@@ -153,14 +171,17 @@
         "developer": "Desarrollador",
         "machine-network": "Red de máquinas",
         "technical-support": "Soporte técnico"
-      }
+      },
+      "badge": "Contact",
+      "error": "無法載入聯絡資訊，請稍後再試"
     },
     "privacy": {
       "title": "Política de privacidad",
       "lastUpdated": "Última actualización"
     },
     "terms": {
-      "title": "Términos del servicio"
+      "title": "Términos del servicio",
+      "lastUpdated": "最後更新"
     },
     "register": {
       "title": "Registrarse",
@@ -177,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "Las contraseñas no coinciden",
         "registerFailed": "Error de registro",
-        "networkError": "Error de red o servidor, inténtalo de nuevo más tarde"
+        "networkError": "Error de red o servidor, inténtalo de nuevo más tarde",
+        "invalidEmail": "電子郵件格式不正確"
       }
     },
     "login": {
@@ -201,11 +223,12 @@
       "title": "Perfil",
       "level": "Nivel",
       "badgesTitle": "Insignias",
+      "serversTitle": "語音群",
       "groupsTitle": "Grupos",
       "tabs": {
         "recent": "Recientes",
-        "joined": "Unidos",
-        "managed": "Gestionados"
+        "joined": "加入的語音群",
+        "managed": "管理的語音群"
       },
       "editOpen": "Editar",
       "editClose": "Cerrar edición",
@@ -265,7 +288,14 @@
       "requestFailed": "Solicitud fallida",
       "passwordReset": "Restablecer",
       "passwordBindAction": "Vincular contraseña",
-      "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde."
+      "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde.",
+      "emailSuccess": "電子郵件已更新",
+      "serverModal": {
+        "announcement": "群公告",
+        "createdAt": "建立時間",
+        "notice": "群通知",
+        "wealth": "財富"
+      }
     },
     "forget": {
       "forgetTitle": "¿Has olvidado tu contraseña?",
@@ -301,7 +331,8 @@
       "passwordInvalidFormat": "La contraseña solo debe contener letras inglesas, números y caracteres especiales",
       "usernameInvalidFormat": "Los nombres de usuario solo pueden contener chino, inglés y números.",
       "usernameMinLength": "Los nombres de usuario deben tener al menos 4 caracteres.",
-      "usernameMaxLength": "Los nombres de usuario pueden tener hasta 16 caracteres."
+      "usernameMaxLength": "Los nombres de usuario pueden tener hasta 16 caracteres.",
+      "usernameRequired": "請輸入暱稱"
     },
     "join": {
       "joinTitle": "Únete al grupo",
@@ -313,6 +344,148 @@
       "retryOpen": "Intenta reiniciar RiceCall",
       "loading": "A partir de...",
       "unsupported": "Tu plataforma no es compatible actualmente."
+    },
+    "notFound": {
+      "badge": "找不到頁面",
+      "title": "找不到這個頁面",
+      "description": "您要瀏覽的頁面不存在、已被移除，或是網址輸入有誤。",
+      "hint": "請檢查網址，或返回首頁重新開始。",
+      "backHome": "返回首頁"
+    },
+    "rules": {
+      "title": "平台規範",
+      "lastUpdated": "最後更新"
+    },
+    "report": {
+      "title": "舉報",
+      "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
+      "loginRequired": "請先登入再舉報。",
+      "login": "前往登入",
+      "targetType": "舉報對象",
+      "targetUser": "使用者",
+      "targetServer": "群",
+      "targetId": "對象 ID",
+      "targetIdPlaceholder": "使用者或群的 ID",
+      "targetName": "名稱",
+      "targetNotFound": "找不到這個對象，請確認 ID",
+      "reason": "原因",
+      "reasons": {
+        "harassment": "辱罵或騷擾",
+        "sexual": "色情或不當內容",
+        "scam": "詐騙",
+        "spam": "廣告或洗版",
+        "impersonation": "冒充他人",
+        "cheating": "外掛或攻擊",
+        "other": "其他"
+      },
+      "description": "詳細說明",
+      "descriptionPlaceholder": "請描述發生了什麼、在哪個頻道、大約什麼時間",
+      "screenshots": "截圖（選填）",
+      "submit": "送出舉報",
+      "submitting": "送出中…",
+      "success": "已收到你的舉報，感謝協助維護 RiceCall。",
+      "submitAnother": "再舉報一筆",
+      "requiredField": "請填寫「{field}」",
+      "submitError": "送出失敗，請稍後再試",
+      "rulesLink": "查看平台規範"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "意見回饋",
+      "intro": "感謝你使用 RiceCall，如果對於本程式有任何建議或問題，可以在這個表單中提出。\n提交後請耐心等待回覆。如較久無人回覆，可以嘗試主動私訊開發者。\n請保持禮貌與文明用語，感謝您的合作。\n開發者聯絡方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "將以 {name} 的帳號送出",
+      "nickname": "RiceCall 暱稱/帳號",
+      "version": "您目前使用的版本",
+      "versionPlaceholder": "例如：RiceCall 0.X.X、網頁版",
+      "content": "回饋內容",
+      "contentPlaceholder": "請描述你的建議或遇到的問題",
+      "attachments": "附件（選填）",
+      "contactConsent": "你是否接受我們聯絡你？",
+      "contactYes": "接受",
+      "contactNo": "不需要",
+      "contact": "聯絡方式",
+      "contactPlaceholder": "例如：RiceCall ID、Discord",
+      "submit": "送出",
+      "submitting": "送出中…",
+      "successTitle": "感謝你的回饋！",
+      "successMessage": "我們已收到你的回饋，會盡快處理。",
+      "submitAnother": "再送一筆",
+      "submitError": "送出失敗，請稍後再試",
+      "requiredField": "請填寫「{field}」"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "省10%",
+          "yearly": "最划算"
+        },
+        "buyNow": "立即購買",
+        "monthly": "月度",
+        "per3Months": "每3個月",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "quarterly": "季度",
+        "yearly": "年度"
+      },
+      "faq": {
+        "title": "常見問題"
+      },
+      "growth": {
+        "calculationTitle": "VIP成長值計算方式",
+        "dailyValues": {
+          "monthly": "月度VIP",
+          "quarterly": "季度VIP",
+          "yearly": "年度VIP"
+        },
+        "formula": {
+          "dailyGrowth": "每日成長值",
+          "eventBonus": "活動贈送成長值",
+          "usageDays": "VIP使用天數",
+          "vipGrowth": "VIP成長值"
+        },
+        "points": "V點",
+        "subtitle": "成長值越高，VIP等級越高，特權就越高！",
+        "title": "VIP成長體系"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "專屬名片",
+          "exclusivePopup": "專屬彈窗",
+          "friendLimit": "好友人數上限",
+          "rcPoints": "RC等級積分加倍",
+          "redName": "頻道列表暱稱紅名",
+          "vipBadge": "專屬VIP標識",
+          "voiceGroupLimit": "建立語音群上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特權",
+        "title": "會員特權顯示",
+        "unlimited": "無上限",
+        "voiceGroupExtra": {
+          "vip4": "多建8個語音群",
+          "vip5": "多建10個語音群"
+        }
+      },
+      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "title": "VIP 會員系統"
     }
   },
   "site": {
