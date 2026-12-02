@@ -6,7 +6,16 @@
     "event": "Event"
   },
   "common": {
-    "all": "All"
+    "all": "All",
+    "closePopup": "Close popup",
+    "upload": {
+      "choose": "Click to choose files",
+      "limit": "Up to {count} files, {size} MB each",
+      "remove": "Remove file",
+      "tooMany": "You can attach up to {count} files",
+      "tooLarge": "Each file must be {size} MB or smaller",
+      "invalidType": "This file type is not supported"
+    }
   },
   "footer": {
     "partners": "Partners",
@@ -21,7 +30,8 @@
       "contact": "Contact",
       "privacy": "Privacy policy",
       "terms": "Terms of service"
-    }
+    },
+    "partnerLabel": "Partner: {name}"
   },
   "nav": {
     "home": "Home",
@@ -72,7 +82,8 @@
             "title": "Lightweight & fast",
             "desc": "Low CPU and memory usage, smooth in-game"
           }
-        }
+        },
+        "badge": "Features"
       },
       "interface": {
         "title": "Voice built for gaming",
@@ -81,7 +92,8 @@
         "close": "Close",
         "prev": "Previous picture",
         "next": "Next picture",
-        "toggle": "Switch images"
+        "toggle": "Switch images",
+        "badge": "Interface"
       },
       "faq": {
         "title": "FAQs",
@@ -110,7 +122,7 @@
           },
           "q6": {
             "question": "How long to level up?",
-            "html": "Please check <a href=\"https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\">here</a>."
+            "answer": "Please check [here](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing)."
           },
           "q7": {
             "question": "What if it keeps loading after login?",
@@ -124,7 +136,8 @@
             "question": "Can't log in?",
             "answer": "Ensure you have the latest version. If it persists, report in Discord."
           }
-        }
+        },
+        "badge": "FAQ"
       }
     },
     "announcement": {
@@ -135,7 +148,12 @@
       "notFound": "Announcement not found",
       "emptyDesc": "This announcement has no content to display.",
       "notFoundDesc": "The announcement you are looking for does not exist or has been removed. Please return to the list to view the latest announcements.",
-      "gotoLink": "Go to related link"
+      "gotoLink": "Go to related link",
+      "untitled": "Announcement {number}",
+      "badge": "Announcement",
+      "readMore": "More",
+      "preview": "Preview: {title}",
+      "noContent": "No content"
     },
     "contact": {
       "title": "Contact",
@@ -153,14 +171,17 @@
         "developer": "Developer",
         "machine-network": "Machine network",
         "technical-support": "Technical support"
-      }
+      },
+      "badge": "Contact",
+      "error": "Could not load the contacts, please try again later"
     },
     "privacy": {
       "title": "Privacy policy",
       "lastUpdated": "Last updated"
     },
     "terms": {
-      "title": "Terms of service"
+      "title": "Terms of service",
+      "lastUpdated": "Last updated"
     },
     "register": {
       "title": "Register",
@@ -177,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "Passwords do not match",
         "registerFailed": "Registration failed",
-        "networkError": "Network or server error, please try again later"
+        "networkError": "Network or server error, please try again later",
+        "invalidEmail": "Please enter a valid email address"
       }
     },
     "login": {
@@ -201,6 +223,7 @@
       "title": "Profile",
       "level": "Level",
       "badgesTitle": "Badges",
+      "serversTitle": "Groups",
       "groupsTitle": "Groups",
       "tabs": {
         "recent": "Recent",
@@ -265,7 +288,14 @@
       "requestFailed": "Request failed",
       "passwordReset": "Change password",
       "passwordBindAction": "Bind password",
-      "recaptchaFailed": "reCAPTCHA verification failed, please try again later."
+      "recaptchaFailed": "reCAPTCHA verification failed, please try again later.",
+      "emailSuccess": "Your email has been updated",
+      "serverModal": {
+        "announcement": "Announcement",
+        "createdAt": "Created",
+        "notice": "Notice",
+        "wealth": "Wealth"
+      }
     },
     "forget": {
       "forgetTitle": "Forget the password",
@@ -301,7 +331,8 @@
       "passwordInvalidFormat": "Password must contain only English, numbers, and special characters",
       "usernameInvalidFormat": "Nicknames can only contain Chinese characters, English letters, and numbers.",
       "usernameMinLength": "Usernames must be at least 4 characters long.",
-      "usernameMaxLength": "Usernames must be at most 16 characters long."
+      "usernameMaxLength": "Usernames must be at most 16 characters long.",
+      "usernameRequired": "Please enter a nickname"
     },
     "join": {
       "joinTitle": "Join the voice group",
@@ -313,6 +344,74 @@
       "retryOpen": "Try restarting RiceCall",
       "loading": "Starting...",
       "unsupported": "Your platform is currently unsupported."
+    },
+    "notFound": {
+      "badge": "Page Not Found",
+      "title": "We can’t find this page",
+      "description": "The page you are looking for does not exist, has been removed, or the address is incorrect.",
+      "hint": "Check the address, or go back to the home page and start again.",
+      "backHome": "Back to home"
+    },
+    "rules": {
+      "title": "Community Rules",
+      "lastUpdated": "Last updated"
+    },
+    "report": {
+      "title": "Report",
+      "subtitle": "Tell us about a user or group that breaks the community rules. The moderation team will look into it soon and keep your report confidential.",
+      "loginRequired": "Please log in before filing a report.",
+      "login": "Log in",
+      "targetType": "Reporting",
+      "targetUser": "User",
+      "targetServer": "Group",
+      "targetId": "ID",
+      "targetIdPlaceholder": "The ID of the user or group",
+      "targetName": "Name",
+      "targetNotFound": "No user or group has this ID",
+      "reason": "Reason",
+      "reasons": {
+        "harassment": "Insults or harassment",
+        "sexual": "Sexual or inappropriate content",
+        "scam": "Scam",
+        "spam": "Ads or spam",
+        "impersonation": "Impersonation",
+        "cheating": "Cheats or attacks",
+        "other": "Other"
+      },
+      "description": "Details",
+      "descriptionPlaceholder": "What happened, in which channel, and roughly when",
+      "screenshots": "Screenshots (optional)",
+      "submit": "Send report",
+      "submitting": "Sending…",
+      "success": "We received your report. Thank you for helping keep RiceCall safe.",
+      "submitAnother": "File another report",
+      "requiredField": "Please fill in \"{field}\"",
+      "submitError": "Could not send the report, please try again later",
+      "rulesLink": "Read the community rules"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "Feedback",
+      "intro": "Thank you for using RiceCall. If you have any suggestion or questions, you can provide it in this form.\nAfter submitting, please wait patiently for a response. If it takes longer than expected, you may try to directly message the developers.\nPlease remain polite and use civil language. Thank you for your cooperation.\nDeveloper contact: Whydog: whydog (RiceCall), whydog (Discord)",
+      "signedInAs": "Sending as {name}",
+      "nickname": "RiceCall nickname / account",
+      "version": "Version you are using",
+      "versionPlaceholder": "e.g. RiceCall 0.X.X, web version",
+      "content": "Feedback",
+      "contentPlaceholder": "Describe your suggestion or the problem you ran into",
+      "attachments": "Attachments (optional)",
+      "contactConsent": "Are you willing to be contacted by us?",
+      "contactYes": "Yes",
+      "contactNo": "No need",
+      "contact": "Contact information",
+      "contactPlaceholder": "e.g. RiceCall ID, Discord",
+      "submit": "Send",
+      "submitting": "Sending…",
+      "successTitle": "Thank you for your feedback!",
+      "successMessage": "We received your feedback and will look into it soon.",
+      "submitAnother": "Send another",
+      "submitError": "Could not send, please try again later",
+      "requiredField": "Please fill in \"{field}\""
     }
   },
   "site": {

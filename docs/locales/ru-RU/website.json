@@ -6,7 +6,8 @@
     "event": "Событие"
   },
   "common": {
-    "all": "Все"
+    "all": "Все",
+    "closePopup": "Закрыть окно"
   },
   "footer": {
     "partners": "Партнёры",
@@ -21,7 +22,8 @@
       "contact": "Контакты",
       "privacy": "Политика конфиденциальности",
       "terms": "Условия использования"
-    }
+    },
+    "partnerLabel": "Партнёр: {name}"
   },
   "nav": {
     "home": "Главная",
@@ -110,7 +112,7 @@
           },
           "q6": {
             "question": "Сколько времени нужно, чтобы повысить уровень?",
-            "html": "Проверьте <a href=\"https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\">здесь</a>."
+            "answer": "Проверьте [здесь](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing)."
           },
           "q7": {
             "question": "Что делать, если после входа всё время идёт загрузка?",
@@ -135,7 +137,12 @@
       "notFound": "Объявление не найдено",
       "emptyDesc": "У этого объявления нет содержимого для отображения.",
       "notFoundDesc": "Искомое объявление не существует или было удалено. Вернитесь к списку, чтобы увидеть последние объявления.",
-      "gotoLink": "Перейти по связанной ссылке"
+      "gotoLink": "Перейти по связанной ссылке",
+      "untitled": "Объявление {number}",
+      "badge": "Объявление",
+      "readMore": "Подробнее",
+      "preview": "Предпросмотр: {title}",
+      "noContent": "Нет содержимого"
     },
     "contact": {
       "title": "Контакты",
@@ -201,6 +208,7 @@
       "title": "Профиль",
       "level": "Уровень",
       "badgesTitle": "Значки",
+      "serversTitle": "Группы",
       "groupsTitle": "Группы",
       "tabs": {
         "recent": "Недавние",
@@ -313,6 +321,13 @@
       "retryOpen": "Попробуйте перезапустить RiceCall",
       "loading": "Начинаем...",
       "unsupported": "Ваша платформа в настоящее время не поддерживается."
+    },
+    "notFound": {
+      "badge": "Страница не найдена",
+      "title": "Мы не можем найти эту страницу",
+      "description": "Страница, которую вы ищете, не существует, была удалена или адрес указан неверно.",
+      "hint": "Проверьте адрес или вернитесь на главную страницу.",
+      "backHome": "На главную"
     }
   },
   "site": {
