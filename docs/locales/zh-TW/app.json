@@ -502,6 +502,7 @@
   "required-xp": "升級仍需積分",
   "restore": "還原",
   "right-click-to-process": "右鍵可以進行處理",
+  "rtc-disconnect": "語音連線中斷",
   "rtc-disconnect-message": "我們偵測到 {{0}} 次斷線，我們已經蒐集了連線資訊，正在盡力分析，請耐心等待我們修復。",
   "russia-groups": "俄羅斯語音群",
   "russia-servers": "俄羅斯語音群",

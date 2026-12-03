@@ -502,6 +502,7 @@
   "required-xp": "Yükseltme hala puan gerektiriyor",
   "restore": "Geri yükle",
   "right-click-to-process": "İşlemek için sağ tıklayın",
+  "rtc-disconnect": "Ses bağlantısı kesildi",
   "rtc-disconnect-message": "{{0}} bağlantı kesintisi tespit ettik. Bağlantı bilgilerini topladık ve analiz ediyoruz. Lütfen düzeltme üzerinde çalışırken sabırla bekleyin.",
   "russia-groups": "Rus Ses Grubu",
   "russia-servers": "Rus Ses Grubu",

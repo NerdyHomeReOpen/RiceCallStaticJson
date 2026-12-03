@@ -502,6 +502,7 @@
   "required-xp": "升级仍需积分",
   "restore": "还原",
   "right-click-to-process": "右键可以进行处理",
+  "rtc-disconnect": "语音连接中断",
   "rtc-disconnect-message": "我们检测到 {{0}} 次断线，我们已收集了连接信息，正在努力分析，请耐心等待我们修复。",
   "russia-groups": "俄罗斯语音群",
   "russia-servers": "俄罗斯语音群",
