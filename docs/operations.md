@@ -10,7 +10,7 @@
 | `docs/country.json`、`docs/staff.json` | 公開的國家與人員資料 |
 | `docs/CNAME` | 網域設定，不要刪 |
 
-- 語系：`en-US`、`es-ES`、`fa-IR`、`ja-JP`、`pt-BR`、`ru-RU`、`tr-TR`、`zh-CN`、`zh-TW`。`show.json` 只有前面八個（不含 `ja-JP`）。
+- 語系：`en-US`、`es-ES`、`fa-IR`、`ja-JP`、`pt-BR`、`ru-RU`、`tr-TR`、`zh-CN`、`zh-TW`。每個語系都有 `show.json`，但 Show 只讀取不含 `ja-JP` 的八個；`ja-JP/show.json` 只是讓各語系的 key 集合一致。
 - 檔案：`app`、`badge`、`country`、`message`、`position`、`privacy`、`rpc`、`rules`、`show`、`system`、`terms`、`website`（`.json`）。
 - `zh-TW` 是來源語系，Crowdin 從它翻出其他語系（見 `crowdin.yml`）。
 
