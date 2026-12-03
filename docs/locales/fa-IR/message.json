@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "این کانال توسط مدیر 【{{operator}}】 برای قرار گرفتن در صف میکروفون ممنوع شد.",
   "voice-change-to-free": "صدای چنل روی حالت گفت و گو آزاد تنظیم شده است",
   "voice-change-to-queue": "چنل روی حالت صف تنظیم شده است، لطفاً روی «صحبت کردن» کلیک کنید و منتظر بمانید تا نوبتتان شود",
-  "wrong-password": "رمز عبور اشتباه است."
+  "wrong-password": "رمز عبور اشتباه است.",
+  "account-suspended": "این حساب تعلیق شده است و امکان ورود وجود ندارد",
+  "account-temporarily-suspended": "حساب شما به مدت {{time}} دقیقه تعلیق شده است. دلیل: {{reason}}",
+  "account-permanently-suspended": "حساب شما برای همیشه تعلیق شده است. دلیل: {{reason}}",
+  "server-not-found": "گروه صوتی پیدا نشد",
+  "channel-not-found": "کانال پیدا نشد",
+  "suspend-user-failed": "تعلیق کاربر ناموفق بود",
+  "unsuspend-user-failed": "رفع تعلیق ناموفق بود",
+  "block-user-from-channel-failed": "مسدود کردن کاربر در کانال ناموفق بود",
+  "unblock-user-from-channel-failed": "رفع انسداد کاربر در کانال ناموفق بود"
 }

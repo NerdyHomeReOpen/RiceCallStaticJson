@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "Администратор [{{operator}}] закрыл очередь в этом канале.",
   "voice-change-to-free": "Канал в свободном режиме. Пользователи могут говорить в любой момент.",
   "voice-change-to-queue": "Канал в режиме очереди. Говорить может только первый в очереди.",
-  "wrong-password": "Неверный пароль"
+  "wrong-password": "Неверный пароль",
+  "account-suspended": "Этот аккаунт заблокирован, вход невозможен",
+  "account-temporarily-suspended": "Ваш аккаунт заблокирован на {{time}} мин. Причина: {{reason}}",
+  "account-permanently-suspended": "Ваш аккаунт заблокирован навсегда. Причина: {{reason}}",
+  "server-not-found": "Голосовая группа не найдена",
+  "channel-not-found": "Канал не найден",
+  "suspend-user-failed": "Не удалось заблокировать аккаунт пользователя",
+  "unsuspend-user-failed": "Не удалось разблокировать аккаунт пользователя",
+  "block-user-from-channel-failed": "Не удалось заблокировать пользователя в канале",
+  "unblock-user-from-channel-failed": "Не удалось разблокировать пользователя в канале"
 }

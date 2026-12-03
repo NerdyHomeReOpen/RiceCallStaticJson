@@ -7,7 +7,15 @@
   },
   "common": {
     "all": "全部",
-    "closePopup": "关闭弹窗"
+    "closePopup": "关闭弹窗",
+    "upload": {
+      "choose": "点击选择文件",
+      "limit": "最多 {count} 个，每个不超过 {size} MB",
+      "remove": "移除文件",
+      "tooMany": "最多只能添加 {count} 个文件",
+      "tooLarge": "每个文件不能超过 {size} MB",
+      "invalidType": "不支持该文件格式"
+    }
   },
   "footer": {
     "partners": "合作伙伴",
@@ -74,7 +82,8 @@
             "title": "轻量高性能",
             "desc": "低 CPU 与内存占用，游戏中也流畅"
           }
-        }
+        },
+        "badge": "Features"
       },
       "interface": {
         "title": "为游戏而生的多人语音",
@@ -83,7 +92,8 @@
         "close": "关闭",
         "prev": "上一张图片",
         "next": "下一张图片",
-        "toggle": "切换图片"
+        "toggle": "切换图片",
+        "badge": "Interface"
       },
       "faq": {
         "title": "常见问题",
@@ -126,7 +136,8 @@
             "question": "我无法登录怎么办？",
             "answer": "请先确定自己下载的是最新版本，对照版本号，若持续发生请至 Discord 群「问题及建议」回报。"
           }
-        }
+        },
+        "badge": "FAQ"
       }
     },
     "announcement": {
@@ -160,14 +171,17 @@
         "developer": "开发",
         "machine-network": "机器网络",
         "technical-support": "技术支持"
-      }
+      },
+      "badge": "Contact",
+      "error": "无法加载联系信息，请稍后再试"
     },
     "privacy": {
       "title": "隐私政策",
       "lastUpdated": "最后更新"
     },
     "terms": {
-      "title": "服务条款"
+      "title": "服务条款",
+      "lastUpdated": "最后更新"
     },
     "register": {
       "title": "注册",
@@ -184,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "两次输入的密码不一致",
         "registerFailed": "注册失败",
-        "networkError": "网络或服务器异常，请稍后重试"
+        "networkError": "网络或服务器异常，请稍后重试",
+        "invalidEmail": "邮箱格式不正确"
       }
     },
     "login": {
@@ -273,7 +288,14 @@
       "requestFailed": "请求时发生错误",
       "passwordReset": "修改密码",
       "passwordBindAction": "绑定密码",
-      "recaptchaFailed": "reCAPTCHA 验证失败，请稍后再试"
+      "recaptchaFailed": "reCAPTCHA 验证失败，请稍后再试",
+      "emailSuccess": "邮箱已更新",
+      "serverModal": {
+        "announcement": "群公告",
+        "createdAt": "创建时间",
+        "notice": "群通知",
+        "wealth": "财富"
+      }
     },
     "forget": {
       "forgetTitle": "忘记密码",
@@ -309,7 +331,8 @@
       "passwordInvalidFormat": "密码只能包含英文、数字、特殊符号",
       "usernameInvalidFormat": "昵称只能包含中文、英文、数字",
       "usernameMinLength": "用户名长度至少 4 位",
-      "usernameMaxLength": "用户名长度最多 16 位"
+      "usernameMaxLength": "用户名长度最多 16 位",
+      "usernameRequired": "请输入昵称"
     },
     "join": {
       "joinTitle": "进入语音群",
@@ -328,6 +351,141 @@
       "description": "您要访问的页面不存在、已被删除，或网址输入有误。",
       "hint": "请检查网址，或返回首页重新开始。",
       "backHome": "返回首页"
+    },
+    "rules": {
+      "title": "平台规范",
+      "lastUpdated": "最后更新"
+    },
+    "report": {
+      "title": "举报",
+      "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人信息保密。",
+      "loginRequired": "请先登录再举报。",
+      "login": "前往登录",
+      "targetType": "举报对象",
+      "targetUser": "用户",
+      "targetServer": "群",
+      "targetId": "对象 ID",
+      "targetIdPlaceholder": "用户或群的 ID",
+      "targetName": "名称",
+      "targetNotFound": "找不到该对象，请确认 ID",
+      "reason": "原因",
+      "reasons": {
+        "harassment": "辱骂或骚扰",
+        "sexual": "色情或不当内容",
+        "scam": "诈骗",
+        "spam": "广告或刷屏",
+        "impersonation": "冒充他人",
+        "cheating": "外挂或攻击",
+        "other": "其他"
+      },
+      "description": "详细说明",
+      "descriptionPlaceholder": "请描述发生了什么、在哪个频道、大约什么时间",
+      "screenshots": "截图（选填）",
+      "submit": "提交举报",
+      "submitting": "提交中…",
+      "success": "已收到你的举报，感谢你协助维护 RiceCall。",
+      "submitAnother": "继续举报",
+      "requiredField": "请填写“{field}”",
+      "submitError": "提交失败，请稍后再试",
+      "rulesLink": "查看平台规范"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "意见反馈",
+      "intro": "感谢你使用 RiceCall，如果对本软件有任何建议或问题，可以通过这个表单提出。\n提交后请耐心等待回复。如果长时间没有回复，可以尝试直接私信开发者。\n请保持礼貌，文明用语，感谢您的配合。\n开发者联系方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "将以 {name} 的账号提交",
+      "nickname": "RiceCall 昵称/账号",
+      "version": "您当前使用的版本",
+      "versionPlaceholder": "例如：RiceCall 0.X.X、网页版",
+      "content": "反馈内容",
+      "contentPlaceholder": "请描述你的建议或遇到的问题",
+      "attachments": "附件（选填）",
+      "contactConsent": "你是否愿意让我们联系你？",
+      "contactYes": "愿意",
+      "contactNo": "不需要",
+      "contact": "联系方式",
+      "contactPlaceholder": "例如：RiceCall ID、Discord",
+      "submit": "提交",
+      "submitting": "提交中…",
+      "successTitle": "感谢你的反馈！",
+      "successMessage": "我们已收到你的反馈，会尽快处理。",
+      "submitAnother": "再提交一条",
+      "submitError": "提交失败，请稍后再试",
+      "requiredField": "请填写“{field}”"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "省10%",
+          "yearly": "最划算"
+        },
+        "buyNow": "立即购买",
+        "monthly": "月度",
+        "per3Months": "每3个月",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "quarterly": "季度",
+        "yearly": "年度"
+      },
+      "faq": {
+        "title": "常见问题"
+      },
+      "growth": {
+        "calculationTitle": "VIP成长值计算方式",
+        "dailyValues": {
+          "monthly": "月度VIP",
+          "quarterly": "季度VIP",
+          "yearly": "年度VIP"
+        },
+        "formula": {
+          "dailyGrowth": "每日成长值",
+          "eventBonus": "活动赠送成长值",
+          "usageDays": "VIP使用天数",
+          "vipGrowth": "VIP成长值"
+        },
+        "points": "V点",
+        "subtitle": "成长值越高，VIP等级越高，特权就越多！",
+        "title": "VIP成长体系"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "专属名片",
+          "exclusivePopup": "专属弹窗",
+          "friendLimit": "好友人数上限",
+          "rcPoints": "RC等级积分加倍",
+          "redName": "频道列表昵称红名",
+          "vipBadge": "专属VIP标识",
+          "voiceGroupLimit": "创建语音群上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特权",
+        "title": "会员特权一览",
+        "unlimited": "无上限",
+        "voiceGroupExtra": {
+          "vip4": "多建8个语音群",
+          "vip5": "多建10个语音群"
+        }
+      },
+      "subtitle": "开通付费会员，获得更好的使用体验，享受更多增值特权",
+      "title": "VIP 会员系统"
     }
   },
   "site": {

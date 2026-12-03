@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "El administrador [{{operator}}] ha bloqueado el modo cola.",
   "voice-change-to-free": "El canal de voz ha sido configurado para hablar libremente.",
   "voice-change-to-queue": "El canal de voz ha sido configurado en modo cola. Haz clic en \"Subir a la cola\" para hablar.",
-  "wrong-password": "Contraseña incorrecta."
+  "wrong-password": "Contraseña incorrecta.",
+  "account-suspended": "Esta cuenta ha sido suspendida y no puede iniciar sesión",
+  "account-temporarily-suspended": "Tu cuenta ha sido suspendida durante {{time}} minutos. Motivo: {{reason}}",
+  "account-permanently-suspended": "Tu cuenta ha sido suspendida de forma permanente. Motivo: {{reason}}",
+  "server-not-found": "No se encontró el grupo de voz",
+  "channel-not-found": "No se encontró el canal",
+  "suspend-user-failed": "No se pudo suspender al usuario",
+  "unsuspend-user-failed": "No se pudo levantar la suspensión",
+  "block-user-from-channel-failed": "No se pudo bloquear al usuario en el canal",
+  "unblock-user-from-channel-failed": "No se pudo desbloquear al usuario en el canal"
 }

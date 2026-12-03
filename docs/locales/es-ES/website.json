@@ -7,7 +7,15 @@
   },
   "common": {
     "all": "Todos",
-    "closePopup": "Cerrar ventana emergente"
+    "closePopup": "Cerrar ventana emergente",
+    "upload": {
+      "choose": "Haz clic para elegir archivos",
+      "limit": "Hasta {count} archivos, {size} MB cada uno",
+      "remove": "Quitar archivo",
+      "tooMany": "Puedes adjuntar hasta {count} archivos",
+      "tooLarge": "Cada archivo debe ocupar {size} MB o menos",
+      "invalidType": "Este tipo de archivo no es compatible"
+    }
   },
   "footer": {
     "partners": "Socios",
@@ -74,7 +82,8 @@
             "title": "Ligero y rápido",
             "desc": "Bajo uso de CPU y memoria, fluido en juegos"
           }
-        }
+        },
+        "badge": "Funciones"
       },
       "interface": {
         "title": "Voz diseñada para juegos",
@@ -83,7 +92,8 @@
         "close": "Cerrar",
         "prev": "Imagen anterior",
         "next": "Siguiente imagen",
-        "toggle": "Cambiar imágenes"
+        "toggle": "Cambiar imágenes",
+        "badge": "Interfaz"
       },
       "faq": {
         "title": "Preguntas frecuentes",
@@ -126,7 +136,8 @@
             "question": "¿No puedes iniciar sesión?",
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
-        }
+        },
+        "badge": "FAQ"
       }
     },
     "announcement": {
@@ -160,14 +171,17 @@
         "developer": "Desarrollador",
         "machine-network": "Red de máquinas",
         "technical-support": "Soporte técnico"
-      }
+      },
+      "badge": "Contacto",
+      "error": "No se pudo cargar la información de contacto, inténtalo de nuevo más tarde"
     },
     "privacy": {
       "title": "Política de privacidad",
       "lastUpdated": "Última actualización"
     },
     "terms": {
-      "title": "Términos del servicio"
+      "title": "Términos del servicio",
+      "lastUpdated": "Última actualización"
     },
     "register": {
       "title": "Registrarse",
@@ -184,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "Las contraseñas no coinciden",
         "registerFailed": "Error de registro",
-        "networkError": "Error de red o servidor, inténtalo de nuevo más tarde"
+        "networkError": "Error de red o servidor, inténtalo de nuevo más tarde",
+        "invalidEmail": "Introduce un correo electrónico válido"
       }
     },
     "login": {
@@ -273,7 +288,14 @@
       "requestFailed": "Solicitud fallida",
       "passwordReset": "Restablecer",
       "passwordBindAction": "Vincular contraseña",
-      "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde."
+      "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde.",
+      "emailSuccess": "Tu correo electrónico se ha actualizado",
+      "serverModal": {
+        "announcement": "Anuncio del grupo",
+        "createdAt": "Fecha de creación",
+        "notice": "Aviso del grupo",
+        "wealth": "Riqueza"
+      }
     },
     "forget": {
       "forgetTitle": "¿Has olvidado tu contraseña?",
@@ -309,7 +331,8 @@
       "passwordInvalidFormat": "La contraseña solo debe contener letras inglesas, números y caracteres especiales",
       "usernameInvalidFormat": "Los nombres de usuario solo pueden contener chino, inglés y números.",
       "usernameMinLength": "Los nombres de usuario deben tener al menos 4 caracteres.",
-      "usernameMaxLength": "Los nombres de usuario pueden tener hasta 16 caracteres."
+      "usernameMaxLength": "Los nombres de usuario pueden tener hasta 16 caracteres.",
+      "usernameRequired": "Introduce un apodo"
     },
     "join": {
       "joinTitle": "Únete al grupo",
@@ -328,6 +351,141 @@
       "description": "La página que buscas no existe, se ha eliminado o la dirección es incorrecta.",
       "hint": "Revisa la dirección o vuelve a la página de inicio para empezar de nuevo.",
       "backHome": "Volver al inicio"
+    },
+    "rules": {
+      "title": "Normas de la comunidad",
+      "lastUpdated": "Última actualización"
+    },
+    "report": {
+      "title": "Reportar",
+      "subtitle": "Cuéntanos si encuentras un usuario o grupo que incumpla las normas de la comunidad. El equipo de moderación lo revisará lo antes posible y tu reporte será confidencial.",
+      "loginRequired": "Inicia sesión antes de enviar un reporte.",
+      "login": "Iniciar sesión",
+      "targetType": "Qué quieres reportar",
+      "targetUser": "Usuario",
+      "targetServer": "Grupo",
+      "targetId": "ID",
+      "targetIdPlaceholder": "El ID del usuario o del grupo",
+      "targetName": "Nombre",
+      "targetNotFound": "Ningún usuario o grupo tiene este ID",
+      "reason": "Motivo",
+      "reasons": {
+        "harassment": "Insultos o acoso",
+        "sexual": "Contenido sexual o inapropiado",
+        "scam": "Estafa",
+        "spam": "Publicidad o spam",
+        "impersonation": "Suplantación de identidad",
+        "cheating": "Trampas o ataques",
+        "other": "Otro"
+      },
+      "description": "Detalles",
+      "descriptionPlaceholder": "Qué pasó, en qué canal y más o menos cuándo",
+      "screenshots": "Capturas de pantalla (opcional)",
+      "submit": "Enviar reporte",
+      "submitting": "Enviando…",
+      "success": "Hemos recibido tu reporte. Gracias por ayudar a mantener RiceCall seguro.",
+      "submitAnother": "Enviar otro reporte",
+      "requiredField": "Rellena el campo «{field}»",
+      "submitError": "No se pudo enviar el reporte, inténtalo de nuevo más tarde",
+      "rulesLink": "Leer las normas de la comunidad"
+    },
+    "feedback": {
+      "badge": "Comentarios",
+      "title": "Comentarios y sugerencias",
+      "intro": "Gracias por usar RiceCall. Si tienes alguna sugerencia o pregunta sobre la aplicación, puedes enviarla con este formulario.\nDespués de enviarlo, espera con paciencia una respuesta. Si tarda más de lo esperado, puedes escribir directamente a los desarrolladores.\nMantén un lenguaje educado y respetuoso. Gracias por tu colaboración.\nContacto de los desarrolladores: Whydog: whydog (RiceCall), whydog (Discord)",
+      "signedInAs": "Se enviará con la cuenta de {name}",
+      "nickname": "Apodo / cuenta de RiceCall",
+      "version": "Versión que usas",
+      "versionPlaceholder": "p. ej., RiceCall 0.X.X, versión web",
+      "content": "Comentario",
+      "contentPlaceholder": "Describe tu sugerencia o el problema que has encontrado",
+      "attachments": "Archivos adjuntos (opcional)",
+      "contactConsent": "¿Aceptas que nos pongamos en contacto contigo?",
+      "contactYes": "Sí",
+      "contactNo": "No es necesario",
+      "contact": "Datos de contacto",
+      "contactPlaceholder": "p. ej., ID de RiceCall, Discord",
+      "submit": "Enviar",
+      "submitting": "Enviando…",
+      "successTitle": "¡Gracias por tus comentarios!",
+      "successMessage": "Hemos recibido tus comentarios y los revisaremos lo antes posible.",
+      "submitAnother": "Enviar otro",
+      "submitError": "No se pudo enviar, inténtalo de nuevo más tarde",
+      "requiredField": "Rellena el campo «{field}»"
+    },
+    "vip": {
+      "badge": {
+        "faq": "Preguntas VIP",
+        "growth": "Crecimiento VIP",
+        "privileges": "Privilegios VIP",
+        "system": "Sistema VIP"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "Ahorra un 10 %",
+          "yearly": "El mejor precio"
+        },
+        "buyNow": "Comprar ahora",
+        "monthly": "Mensual",
+        "per3Months": "cada 3 meses",
+        "perMonth": "al mes",
+        "perYear": "al año",
+        "quarterly": "Trimestral",
+        "yearly": "Anual"
+      },
+      "faq": {
+        "title": "Preguntas frecuentes"
+      },
+      "growth": {
+        "calculationTitle": "Cómo se calcula el crecimiento VIP",
+        "dailyValues": {
+          "monthly": "VIP mensual",
+          "quarterly": "VIP trimestral",
+          "yearly": "VIP anual"
+        },
+        "formula": {
+          "dailyGrowth": "Crecimiento diario",
+          "eventBonus": "Crecimiento extra por eventos",
+          "usageDays": "Días de VIP",
+          "vipGrowth": "Crecimiento VIP"
+        },
+        "points": "VP",
+        "subtitle": "¡Cuanto más crecimiento acumules, mayor será tu nivel VIP y mejores serán tus privilegios!",
+        "title": "Sistema de crecimiento VIP"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "Tarjeta de perfil exclusiva",
+          "exclusivePopup": "Ventana emergente exclusiva",
+          "friendLimit": "Límite de amigos",
+          "rcPoints": "Multiplicador de puntos de nivel RC",
+          "redName": "Apodo en rojo en la lista del canal",
+          "vipBadge": "Distintivo VIP exclusivo",
+          "voiceGroupLimit": "Límite de grupos de voz"
+        },
+        "multiplier": {
+          "vip1": "1,2x",
+          "vip2": "1,4x",
+          "vip3": "1,6x",
+          "vip4": "2x",
+          "vip5": "4x"
+        },
+        "tableHeader": "Privilegio",
+        "title": "Privilegios de miembro",
+        "unlimited": "Ilimitado",
+        "voiceGroupExtra": {
+          "vip4": "8 grupos de voz más",
+          "vip5": "10 grupos de voz más"
+        }
+      },
+      "subtitle": "Paga para disfrutar de una mejor experiencia y de más privilegios exclusivos",
+      "title": "Membresía VIP"
     }
   },
   "site": {

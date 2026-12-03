@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "O administrador 【{{operator}}】 desabilitou novas entradas a fila.",
   "voice-change-to-free": "Este canal foi configurado para permitir a fala de qualquer usuário",
   "voice-change-to-queue": "Este canal foi configurado para permitir a fala na ordem da fila. Clique em \"Pegar microfone\" e aguarde sua vez",
-  "wrong-password": "Senha inválida."
+  "wrong-password": "Senha inválida.",
+  "account-suspended": "Esta conta foi suspensa e não pode entrar",
+  "account-temporarily-suspended": "Sua conta foi suspensa por {{time}} minutos. Motivo: {{reason}}",
+  "account-permanently-suspended": "Sua conta foi suspensa permanentemente. Motivo: {{reason}}",
+  "server-not-found": "Grupo de voz não encontrado",
+  "channel-not-found": "Canal não encontrado",
+  "suspend-user-failed": "Falha ao suspender o usuário",
+  "unsuspend-user-failed": "Falha ao remover a suspensão",
+  "block-user-from-channel-failed": "Falha ao bloquear o usuário no canal",
+  "unblock-user-from-channel-failed": "Falha ao desbloquear o usuário no canal"
 }

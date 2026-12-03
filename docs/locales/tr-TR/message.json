@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "Bu kanal, yönetici 【{{operator}}】 tarafından sesli sohbeti yasaklamak üzere ayarlanmıştır.",
   "voice-change-to-free": "Kanal sesi serbest konuşma olarak ayarlandı",
   "voice-change-to-queue": "Kanal, mikrofonun konuşmasını bekleyecek şekilde ayarlandı, lütfen \"Mikrofonu alıp konuş\"a tıklayın ve konuşmacının konuşmasını bekleyin",
-  "wrong-password": "Yanlış şifre"
+  "wrong-password": "Yanlış şifre",
+  "account-suspended": "Bu hesap askıya alındı, giriş yapılamıyor",
+  "account-temporarily-suspended": "Hesabınız {{time}} dakika süreyle askıya alındı. Neden: {{reason}}",
+  "account-permanently-suspended": "Hesabınız kalıcı olarak askıya alındı. Neden: {{reason}}",
+  "server-not-found": "Ses grubu bulunamadı",
+  "channel-not-found": "Kanal bulunamadı",
+  "suspend-user-failed": "Kullanıcı askıya alınamadı",
+  "unsuspend-user-failed": "Askıya alma kaldırılamadı",
+  "block-user-from-channel-failed": "Kullanıcı kanalda engellenemedi",
+  "unblock-user-from-channel-failed": "Kullanıcının kanaldaki engeli kaldırılamadı"
 }

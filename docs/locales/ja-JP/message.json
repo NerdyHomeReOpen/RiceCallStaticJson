@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "このチャンネルは管理者[{{operator}}]によりキューが禁止されました。",
   "voice-change-to-free": "このチャンネルの音声は自由発言に設定されました。",
   "voice-change-to-queue": "チャンネルがキュー発言モードに設定されました。「マイクを取って発言」をクリックして発言をお待ちください。",
-  "wrong-password": "パスワードが正しくありません。"
+  "wrong-password": "パスワードが正しくありません。",
+  "account-suspended": "このアカウントは利用停止中のため、ログインできません",
+  "account-temporarily-suspended": "あなたのアカウントは {{time}} 分間利用停止になりました。理由：{{reason}}",
+  "account-permanently-suspended": "あなたのアカウントは永久に利用停止になりました。理由：{{reason}}",
+  "server-not-found": "ボイスグループが見つかりません",
+  "channel-not-found": "チャンネルが見つかりません",
+  "suspend-user-failed": "利用停止に失敗しました",
+  "unsuspend-user-failed": "利用停止の解除に失敗しました",
+  "block-user-from-channel-failed": "チャンネルでのブロックに失敗しました",
+  "unblock-user-from-channel-failed": "チャンネルでのブロック解除に失敗しました"
 }

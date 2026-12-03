@@ -185,5 +185,14 @@
   "voice-change-to-forbid-queue": "此频道被管理员【{{operator}}】设置为禁止排麦。",
   "voice-change-to-free": "该频道语音已被设为自由发言。",
   "voice-change-to-queue": "频道被设为排麦才能发言，请点击\"拿麦发言\"等候发言。",
-  "wrong-password": "密码错误。"
+  "wrong-password": "密码错误。",
+  "account-suspended": "该账号已被封禁，无法登录",
+  "account-temporarily-suspended": "你的账号已被封禁 {{time}} 分钟。原因：{{reason}}",
+  "account-permanently-suspended": "你的账号已被永久封禁。原因：{{reason}}",
+  "server-not-found": "找不到语音群",
+  "channel-not-found": "找不到频道",
+  "suspend-user-failed": "封禁失败",
+  "unsuspend-user-failed": "解除封禁失败",
+  "block-user-from-channel-failed": "频道封锁失败",
+  "unblock-user-from-channel-failed": "解除频道封锁失败"
 }
