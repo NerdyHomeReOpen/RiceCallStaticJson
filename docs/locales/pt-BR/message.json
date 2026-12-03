@@ -200,6 +200,8 @@
   "blocked-by-guest-text-max-length": "Você não pode enviar esta mensagem. Ela excede o tamanho máximo permitido para visitantes neste canal.",
   "blocked-by-guest-text-wait-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um pouco depois de entrar neste canal.",
   "blocked-by-guest-text-gap-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um intervalo entre as mensagens neste canal.",
+  "blocked-by-text-muted": "Você não pode enviar mensagens de texto. Você foi proibido de enviar mensagens de texto neste canal.",
+  "blocked-by-text-max-length": "Você não pode enviar esta mensagem. Ela excede o tamanho máximo.",
   "too-many-messages": "Você está enviando mensagens rápido demais. Tente novamente mais tarde.",
   "already-friend": "Vocês já são amigos.",
   "block-user-failed": "Falha ao bloquear o usuário. Tente novamente mais tarde.",

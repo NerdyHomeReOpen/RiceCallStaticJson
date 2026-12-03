@@ -200,6 +200,8 @@
   "blocked-by-guest-text-max-length": "Bu mesajı gönderemezsiniz. Mesaj, bu kanalda ziyaretçiler için izin verilen maksimum uzunluğu aşıyor.",
   "blocked-by-guest-text-wait-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanala katıldıktan sonra bir süre beklemelidir.",
   "blocked-by-guest-text-gap-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanalda mesajlar arasında bir süre beklemelidir.",
+  "blocked-by-text-muted": "Metin mesajı gönderemezsiniz. Bu kanalda metin mesajı göndermeniz yasaklandı.",
+  "blocked-by-text-max-length": "Bu mesajı gönderemezsiniz. Mesaj, izin verilen maksimum uzunluğu aşıyor.",
   "too-many-messages": "Çok hızlı mesaj gönderiyorsunuz. Lütfen daha sonra tekrar deneyin.",
   "already-friend": "Zaten arkadaşsınız.",
   "block-user-failed": "Kullanıcı engellenemedi. Lütfen daha sonra tekrar deneyin.",

@@ -200,6 +200,8 @@
   "blocked-by-guest-text-max-length": "You cannot send this message. It exceeds the maximum length for guests in this channel.",
   "blocked-by-guest-text-wait-time": "You cannot send text messages yet. Guests must wait a while after joining this channel.",
   "blocked-by-guest-text-gap-time": "You cannot send text messages yet. Guests must wait between messages in this channel.",
+  "blocked-by-text-muted": "You cannot send text messages. You have been muted from sending text in this channel.",
+  "blocked-by-text-max-length": "You cannot send this message. It exceeds the maximum length.",
   "too-many-messages": "You are sending messages too quickly. Please try again later.",
   "already-friend": "Already friends.",
   "block-user-failed": "Failed to block the user. Please try again later.",

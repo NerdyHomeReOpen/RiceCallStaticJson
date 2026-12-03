@@ -200,6 +200,8 @@
   "blocked-by-guest-text-max-length": "你不能发送此消息，消息超过该频道游客的最大长度。",
   "blocked-by-guest-text-wait-time": "你还不能发送文字消息，游客加入频道后需等待一段时间才能发送。",
   "blocked-by-guest-text-gap-time": "你还不能发送文字消息，游客每次发送文字消息需间隔一段时间。",
+  "blocked-by-text-muted": "你不能发送文字消息，你已被禁止在该频道发送文字消息。",
+  "blocked-by-text-max-length": "你不能发送此消息，消息超过最大长度。",
   "too-many-messages": "消息发送过于频繁，请稍后再试。",
   "already-friend": "已经是好友。",
   "block-user-failed": "封锁用户失败，请稍后再试。",
