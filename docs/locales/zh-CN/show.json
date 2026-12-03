@@ -1,5 +1,5 @@
 {
-  "ui.loading": "載入中…",
+  "ui.loading": "加载中…",
   "ui.flowerCooldownPrefix": "恢复",
   "ui.heartCooldownTip": "爱心将在 {time} 后恢复",
   "ui.heart": "爱心",

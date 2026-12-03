@@ -92,7 +92,7 @@
   "leave-queue-failed": "Erro ao sair da fila. Tente novamente mais tarde.",
   "login-failed": "Erro ao conectar-se. Tente novamente mais tarde.",
   "login-success": "Login efetuado com sucesso.",
-  "move-channel-failed": "Erro ao se conectar no canal do usuário. Tente novamente mais tarde.",
+  "move-channel-failed": "Erro ao mover o usuário para outro canal. Tente novamente mais tarde.",
   "move-queue-position-failed": "Erro ao mover o item. Tente novamente mais tarde.",
   "moved-to-channel": "Você foi movido para [{{channel}}] pelo administrador [{{operator}}].",
   "mute-member-in-channel-failed": "A tentativa de silenciar os membros do canal falhou. Tente novamente mais tarde.",
