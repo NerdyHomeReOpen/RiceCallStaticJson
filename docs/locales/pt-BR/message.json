@@ -194,5 +194,11 @@
   "suspend-user-failed": "Falha ao suspender o usuário",
   "unsuspend-user-failed": "Falha ao remover a suspensão",
   "block-user-from-channel-failed": "Falha ao bloquear o usuário no canal",
-  "unblock-user-from-channel-failed": "Falha ao desbloquear o usuário no canal"
+  "unblock-user-from-channel-failed": "Falha ao desbloquear o usuário no canal",
+  "blocked-by-forbid-text": "Você não pode enviar mensagens de texto. Neste canal, apenas administradores podem enviar mensagens de texto.",
+  "blocked-by-forbid-guest-text": "Você não pode enviar mensagens de texto. Visitantes não podem enviar mensagens de texto neste canal. Se torne membro para ter acesso a essa função.",
+  "blocked-by-guest-text-max-length": "Você não pode enviar esta mensagem. Ela excede o tamanho máximo permitido para visitantes neste canal.",
+  "blocked-by-guest-text-wait-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um pouco depois de entrar neste canal.",
+  "blocked-by-guest-text-gap-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um intervalo entre as mensagens neste canal.",
+  "too-many-messages": "Você está enviando mensagens rápido demais. Tente novamente mais tarde."
 }

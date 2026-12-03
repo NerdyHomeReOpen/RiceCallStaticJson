@@ -194,5 +194,11 @@
   "suspend-user-failed": "Kullanıcı askıya alınamadı",
   "unsuspend-user-failed": "Askıya alma kaldırılamadı",
   "block-user-from-channel-failed": "Kullanıcı kanalda engellenemedi",
-  "unblock-user-from-channel-failed": "Kullanıcının kanaldaki engeli kaldırılamadı"
+  "unblock-user-from-channel-failed": "Kullanıcının kanaldaki engeli kaldırılamadı",
+  "blocked-by-forbid-text": "Metin mesajı gönderemezsiniz. Bu kanalda yalnızca yöneticiler metin mesajı gönderebilir.",
+  "blocked-by-forbid-guest-text": "Metin mesajı gönderemezsiniz. Bu kanal ziyaretçilerin metin mesajı göndermesini yasaklamaktadır. Lütfen üyelik başvurusunda bulunun.",
+  "blocked-by-guest-text-max-length": "Bu mesajı gönderemezsiniz. Mesaj, bu kanalda ziyaretçiler için izin verilen maksimum uzunluğu aşıyor.",
+  "blocked-by-guest-text-wait-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanala katıldıktan sonra bir süre beklemelidir.",
+  "blocked-by-guest-text-gap-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanalda mesajlar arasında bir süre beklemelidir.",
+  "too-many-messages": "Çok hızlı mesaj gönderiyorsunuz. Lütfen daha sonra tekrar deneyin."
 }

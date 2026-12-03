@@ -8,5 +8,8 @@
   "ui.to": "へ",
   "ui.settingsTitle": "設定",
   "ui.settingsEffects": "花のエフェクト",
-  "ui.settingsGiftLog": "ギフト履歴"
+  "ui.settingsGiftLog": "ギフト履歴",
+  "ui.noAnchorTip": "現在マイクに誰もいません",
+  "ui.noFlowersTip": "バラがなくなりました。回復をお待ちください",
+  "ui.giftFailedTip": "ギフトを贈れませんでした。しばらくしてからもう一度お試しください"
 }

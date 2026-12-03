@@ -194,5 +194,11 @@
   "suspend-user-failed": "停權失敗",
   "unsuspend-user-failed": "解除停權失敗",
   "block-user-from-channel-failed": "頻道封鎖失敗",
-  "unblock-user-from-channel-failed": "解除頻道封鎖失敗"
+  "unblock-user-from-channel-failed": "解除頻道封鎖失敗",
+  "blocked-by-forbid-text": "你不能發送文字訊息，該頻道僅允許管理員發送文字訊息。",
+  "blocked-by-forbid-guest-text": "你不能發送文字訊息，該頻道禁止遊客發送文字訊息，請申請會員。",
+  "blocked-by-guest-text-max-length": "你不能發送此訊息，訊息超過該頻道遊客的最大長度。",
+  "blocked-by-guest-text-wait-time": "你還不能發送文字訊息，遊客加入頻道後需等待一段時間才能發送。",
+  "blocked-by-guest-text-gap-time": "你還不能發送文字訊息，遊客每次發送文字訊息需間隔一段時間。",
+  "too-many-messages": "訊息發送過於頻繁，請稍後再試。"
 }

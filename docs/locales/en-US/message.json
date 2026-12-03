@@ -194,5 +194,11 @@
   "suspend-user-failed": "Failed to suspend the user.",
   "unsuspend-user-failed": "Failed to lift the suspension.",
   "block-user-from-channel-failed": "Failed to block the user from the channel.",
-  "unblock-user-from-channel-failed": "Failed to unblock the user from the channel."
+  "unblock-user-from-channel-failed": "Failed to unblock the user from the channel.",
+  "blocked-by-forbid-text": "You cannot send text messages. Only admins can send text messages in this channel.",
+  "blocked-by-forbid-guest-text": "You cannot send text messages. Guests are not allowed to send text messages in this channel. Please apply for membership.",
+  "blocked-by-guest-text-max-length": "You cannot send this message. It exceeds the maximum length for guests in this channel.",
+  "blocked-by-guest-text-wait-time": "You cannot send text messages yet. Guests must wait a while after joining this channel.",
+  "blocked-by-guest-text-gap-time": "You cannot send text messages yet. Guests must wait between messages in this channel.",
+  "too-many-messages": "You are sending messages too quickly. Please try again later."
 }

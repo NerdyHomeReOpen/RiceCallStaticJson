@@ -194,5 +194,11 @@
   "suspend-user-failed": "利用停止に失敗しました",
   "unsuspend-user-failed": "利用停止の解除に失敗しました",
   "block-user-from-channel-failed": "チャンネルでのブロックに失敗しました",
-  "unblock-user-from-channel-failed": "チャンネルでのブロック解除に失敗しました"
+  "unblock-user-from-channel-failed": "チャンネルでのブロック解除に失敗しました",
+  "blocked-by-forbid-text": "テキストメッセージを送信できません。このチャンネルでは管理者のみがテキストメッセージを送信できます。",
+  "blocked-by-forbid-guest-text": "テキストメッセージを送信できません。このチャンネルではゲストのテキストメッセージ送信は許可されていません。メンバー申請を行ってください。",
+  "blocked-by-guest-text-max-length": "このメッセージは送信できません。このチャンネルでゲストが送信できる最大文字数を超えています。",
+  "blocked-by-guest-text-wait-time": "まだテキストメッセージを送信できません。ゲストはチャンネルに参加してからしばらく待つ必要があります。",
+  "blocked-by-guest-text-gap-time": "まだテキストメッセージを送信できません。ゲストはメッセージごとに一定の間隔を空ける必要があります。",
+  "too-many-messages": "メッセージの送信間隔が短すぎます。しばらくしてからもう一度お試しください。"
 }
