@@ -200,5 +200,22 @@
   "blocked-by-guest-text-max-length": "You cannot send this message. It exceeds the maximum length for guests in this channel.",
   "blocked-by-guest-text-wait-time": "You cannot send text messages yet. Guests must wait a while after joining this channel.",
   "blocked-by-guest-text-gap-time": "You cannot send text messages yet. Guests must wait between messages in this channel.",
-  "too-many-messages": "You are sending messages too quickly. Please try again later."
+  "too-many-messages": "You are sending messages too quickly. Please try again later.",
+  "already-friend": "Already friends.",
+  "block-user-failed": "Failed to block the user. Please try again later.",
+  "clear-queue-failed": "Failed to clear the queue. Please try again later.",
+  "get-show-viewer-failed": "Failed to load your gift status. Please try again later.",
+  "move-user-to-channel-failed": "Failed to move the user to the channel. Please try again later.",
+  "mute-user-in-channel-failed": "Failed to update the user's mute settings in the channel. Please try again later.",
+  "send-show-gift-failed": "Failed to send the gift. Please try again later.",
+  "server-does-not-receive-applications": "This group does not accept member applications.",
+  "show-anchor-unavailable": "Nobody is on the mic, so you can't send a gift.",
+  "show-channel-access-denied": "You are not in this channel, so you can't send gifts here.",
+  "show-heart-already-used": "You have already sent a heart today.",
+  "show-no-flowers": "No roses left. Please wait for a refill.",
+  "show-request-conflict": "This gift request conflicts with an earlier one. Please try again later.",
+  "too-many-accounts-login": "Too many accounts are logged in from this IP address. Please try again later.",
+  "too-many-requests": "Too many requests. Please try again later.",
+  "unblock-user-failed": "Failed to unblock the user. Please try again later.",
+  "user-not-found": "User not found."
 }

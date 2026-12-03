@@ -200,5 +200,22 @@
   "blocked-by-guest-text-max-length": "你不能發送此訊息，訊息超過該頻道遊客的最大長度。",
   "blocked-by-guest-text-wait-time": "你還不能發送文字訊息，遊客加入頻道後需等待一段時間才能發送。",
   "blocked-by-guest-text-gap-time": "你還不能發送文字訊息，遊客每次發送文字訊息需間隔一段時間。",
-  "too-many-messages": "訊息發送過於頻繁，請稍後再試。"
+  "too-many-messages": "訊息發送過於頻繁，請稍後再試。",
+  "already-friend": "已經是好友。",
+  "block-user-failed": "封鎖使用者失敗，請稍後再試。",
+  "clear-queue-failed": "清空麥序失敗，請稍後再試。",
+  "get-show-viewer-failed": "取得送禮狀態失敗，請稍後再試。",
+  "move-user-to-channel-failed": "移動使用者至頻道失敗，請稍後再試。",
+  "mute-user-in-channel-failed": "設定頻道禁言失敗，請稍後再試。",
+  "send-show-gift-failed": "送禮失敗，請稍後再試。",
+  "server-does-not-receive-applications": "該語音群不接受會員申請。",
+  "show-anchor-unavailable": "目前沒有人在麥上，無法送禮。",
+  "show-channel-access-denied": "你不在此頻道中，無法使用送禮功能。",
+  "show-heart-already-used": "你今天已經送過愛心了。",
+  "show-no-flowers": "玫瑰花已用完，請等待恢復。",
+  "show-request-conflict": "送禮請求衝突，請稍後再試。",
+  "too-many-accounts-login": "同一 IP 登入的帳號過多，請稍後再試。",
+  "too-many-requests": "請求過於頻繁，請稍後再試。",
+  "unblock-user-failed": "解除封鎖使用者失敗，請稍後再試。",
+  "user-not-found": "找不到使用者。"
 }

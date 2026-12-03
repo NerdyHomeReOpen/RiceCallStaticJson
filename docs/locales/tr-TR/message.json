@@ -200,5 +200,22 @@
   "blocked-by-guest-text-max-length": "Bu mesajı gönderemezsiniz. Mesaj, bu kanalda ziyaretçiler için izin verilen maksimum uzunluğu aşıyor.",
   "blocked-by-guest-text-wait-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanala katıldıktan sonra bir süre beklemelidir.",
   "blocked-by-guest-text-gap-time": "Henüz metin mesajı gönderemezsiniz. Ziyaretçiler bu kanalda mesajlar arasında bir süre beklemelidir.",
-  "too-many-messages": "Çok hızlı mesaj gönderiyorsunuz. Lütfen daha sonra tekrar deneyin."
+  "too-many-messages": "Çok hızlı mesaj gönderiyorsunuz. Lütfen daha sonra tekrar deneyin.",
+  "already-friend": "Zaten arkadaşsınız.",
+  "block-user-failed": "Kullanıcı engellenemedi. Lütfen daha sonra tekrar deneyin.",
+  "clear-queue-failed": "Mikrofon kuyruğu temizlenemedi. Lütfen daha sonra tekrar deneyin.",
+  "get-show-viewer-failed": "Hediye durumunuz yüklenemedi. Lütfen daha sonra tekrar deneyin.",
+  "move-user-to-channel-failed": "Kullanıcı kanala taşınamadı. Lütfen daha sonra tekrar deneyin.",
+  "mute-user-in-channel-failed": "Kullanıcının kanaldaki susturma ayarı güncellenemedi. Lütfen daha sonra tekrar deneyin.",
+  "send-show-gift-failed": "Hediye gönderilemedi. Lütfen daha sonra tekrar deneyin.",
+  "server-does-not-receive-applications": "Bu ses grubu üyelik başvurularını kabul etmemektedir.",
+  "show-anchor-unavailable": "Mikrofonda kimse olmadığı için hediye gönderemezsiniz.",
+  "show-channel-access-denied": "Bu kanalda olmadığınız için burada hediye gönderemezsiniz.",
+  "show-heart-already-used": "Bugün zaten bir kalp gönderdiniz.",
+  "show-no-flowers": "Gülünüz kalmadı. Lütfen yenilenmesini bekleyin.",
+  "show-request-conflict": "Bu hediye isteği önceki bir istekle çakışıyor. Lütfen daha sonra tekrar deneyin.",
+  "too-many-accounts-login": "Bu IP adresinden çok fazla hesapla giriş yapıldı. Lütfen daha sonra tekrar deneyin.",
+  "too-many-requests": "Çok fazla istek gönderildi. Lütfen daha sonra tekrar deneyin.",
+  "unblock-user-failed": "Kullanıcının engeli kaldırılamadı. Lütfen daha sonra tekrar deneyin.",
+  "user-not-found": "Kullanıcı bulunamadı."
 }

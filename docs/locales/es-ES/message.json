@@ -200,5 +200,22 @@
   "blocked-by-guest-text-max-length": "No puedes enviar este mensaje. Supera la longitud máxima permitida a los visitantes en este canal.",
   "blocked-by-guest-text-wait-time": "Todavía no puedes enviar mensajes de texto. Los visitantes deben esperar un tiempo después de unirse a este canal.",
   "blocked-by-guest-text-gap-time": "Todavía no puedes enviar mensajes de texto. Los visitantes deben esperar un tiempo entre mensajes en este canal.",
-  "too-many-messages": "Estás enviando mensajes demasiado rápido. Inténtalo de nuevo más tarde."
+  "too-many-messages": "Estás enviando mensajes demasiado rápido. Inténtalo de nuevo más tarde.",
+  "already-friend": "Ya sois amigos.",
+  "block-user-failed": "No se pudo bloquear al usuario. Inténtalo de nuevo más tarde.",
+  "clear-queue-failed": "No se pudo vaciar la cola. Inténtalo de nuevo más tarde.",
+  "get-show-viewer-failed": "No se pudo cargar el estado de tus regalos. Inténtalo de nuevo más tarde.",
+  "move-user-to-channel-failed": "No se pudo mover al usuario al canal. Inténtalo de nuevo más tarde.",
+  "mute-user-in-channel-failed": "No se pudo actualizar el silenciamiento del usuario en el canal. Inténtalo de nuevo más tarde.",
+  "send-show-gift-failed": "No se pudo enviar el regalo. Inténtalo de nuevo más tarde.",
+  "server-does-not-receive-applications": "Este grupo de voz no acepta solicitudes de membresía.",
+  "show-anchor-unavailable": "No hay nadie en el micrófono, así que no puedes enviar regalos.",
+  "show-channel-access-denied": "No estás en este canal, así que no puedes enviar regalos aquí.",
+  "show-heart-already-used": "Ya has enviado un corazón hoy.",
+  "show-no-flowers": "No te quedan rosas. Espera a que se recarguen.",
+  "show-request-conflict": "Esta solicitud de regalo entra en conflicto con una anterior. Inténtalo de nuevo más tarde.",
+  "too-many-accounts-login": "Hay demasiadas cuentas conectadas desde esta dirección IP. Inténtalo de nuevo más tarde.",
+  "too-many-requests": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
+  "unblock-user-failed": "No se pudo desbloquear al usuario. Inténtalo de nuevo más tarde.",
+  "user-not-found": "No se encontró el usuario."
 }

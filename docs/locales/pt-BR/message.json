@@ -200,5 +200,22 @@
   "blocked-by-guest-text-max-length": "Você não pode enviar esta mensagem. Ela excede o tamanho máximo permitido para visitantes neste canal.",
   "blocked-by-guest-text-wait-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um pouco depois de entrar neste canal.",
   "blocked-by-guest-text-gap-time": "Você ainda não pode enviar mensagens de texto. Visitantes precisam aguardar um intervalo entre as mensagens neste canal.",
-  "too-many-messages": "Você está enviando mensagens rápido demais. Tente novamente mais tarde."
+  "too-many-messages": "Você está enviando mensagens rápido demais. Tente novamente mais tarde.",
+  "already-friend": "Vocês já são amigos.",
+  "block-user-failed": "Falha ao bloquear o usuário. Tente novamente mais tarde.",
+  "clear-queue-failed": "Falha ao esvaziar a fila. Tente novamente mais tarde.",
+  "get-show-viewer-failed": "Falha ao carregar o status dos seus presentes. Tente novamente mais tarde.",
+  "move-user-to-channel-failed": "Falha ao mover o usuário para o canal. Tente novamente mais tarde.",
+  "mute-user-in-channel-failed": "Falha ao atualizar o silenciamento do usuário no canal. Tente novamente mais tarde.",
+  "send-show-gift-failed": "Falha ao enviar o presente. Tente novamente mais tarde.",
+  "server-does-not-receive-applications": "Esse grupo não aceita pedidos de membro.",
+  "show-anchor-unavailable": "Ninguém está no microfone, então não é possível enviar presentes.",
+  "show-channel-access-denied": "Você não está neste canal, então não pode enviar presentes aqui.",
+  "show-heart-already-used": "Você já enviou um coração hoje.",
+  "show-no-flowers": "Suas rosas acabaram. Aguarde a recarga.",
+  "show-request-conflict": "Este pedido de presente entra em conflito com um anterior. Tente novamente mais tarde.",
+  "too-many-accounts-login": "Há contas demais conectadas a partir deste endereço IP. Tente novamente mais tarde.",
+  "too-many-requests": "Muitas solicitações. Tente novamente mais tarde.",
+  "unblock-user-failed": "Falha ao desbloquear o usuário. Tente novamente mais tarde.",
+  "user-not-found": "Usuário não encontrado."
 }
