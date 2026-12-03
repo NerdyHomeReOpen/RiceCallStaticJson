@@ -1,0 +1,12 @@
+{
+  "ui.loading": "読み込み中…",
+  "ui.flowerCooldownPrefix": "回復",
+  "ui.heartCooldownTip": "ハートは {time} 後に回復します",
+  "ui.heart": "ハート",
+  "ui.flower": "バラ",
+  "ui.gifted": "が贈りました",
+  "ui.to": "へ",
+  "ui.settingsTitle": "設定",
+  "ui.settingsEffects": "花のエフェクト",
+  "ui.settingsGiftLog": "ギフト履歴"
+}
