@@ -536,7 +536,7 @@
   },
   "server-link": "Link do grupo",
   "server-name": "Nome do grupo",
-  "server-name-placeholder": "Tamanho de 6-30 caracteres. Espaços no início e no final são inválidos sendo proibido o uso de palavras obscenas.",
+  "server-name-placeholder": "Tamanho de 1-32 caracteres. Espaços no início e no final são inválidos sendo proibido o uso de palavras obscenas.",
   "server-owner": "Dono do grupo",
   "server-setting": "Configurações do grupo",
   "server-slogan": "Slogan",

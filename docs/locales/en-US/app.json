@@ -536,7 +536,7 @@
   },
   "server-link": "Server link",
   "server-name": "Server name",
-  "server-name-placeholder": "6-30 characters, leading and trailing spaces are invalid, and cannot contain obscene words.",
+  "server-name-placeholder": "1-32 characters, leading and trailing spaces are invalid, and cannot contain obscene words.",
   "server-owner": "Server owner",
   "server-setting": "Server settings",
   "server-slogan": "Slogan",

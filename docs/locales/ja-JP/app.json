@@ -536,7 +536,7 @@
   },
   "server-link": "サーバーリンク",
   "server-name": "サーバー名",
-  "server-name-placeholder": "6-30 文字。先頭と末尾のスペースは無効であり、卑猥な言葉を含めることはできません。",
+  "server-name-placeholder": "1-32 文字。先頭と末尾のスペースは無効であり、卑猥な言葉を含めることはできません。",
   "server-owner": "サーバー所有者",
   "server-setting": "サーバー設定",
   "server-slogan": "スローガン",

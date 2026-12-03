@@ -536,7 +536,7 @@
   },
   "server-link": "Ses grubu bağlantısı",
   "server-name": "Grup adı",
-  "server-name-placeholder": "6-30 karakterden oluşmalı, baştaki ve sondaki boşluklar geçersiz, uygunsuz içerik içeremez.",
+  "server-name-placeholder": "1-32 karakterden oluşmalı, baştaki ve sondaki boşluklar geçersiz, uygunsuz içerik içeremez.",
   "server-owner": "Grup yaratıcısı",
   "server-setting": "Ses grubu ayarları",
   "server-slogan": "slogan",

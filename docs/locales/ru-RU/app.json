@@ -536,7 +536,7 @@
   },
   "server-link": "Ссылка на группу",
   "server-name": "Название группы",
-  "server-name-placeholder": "От 6 до 30 символов, включая пробелы",
+  "server-name-placeholder": "От 1 до 32 символов, включая пробелы",
   "server-owner": "Создатель группы",
   "server-setting": "Настройки группы",
   "server-slogan": "Подпись",

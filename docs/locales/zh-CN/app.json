@@ -536,7 +536,7 @@
   },
   "server-link": "语音群连结",
   "server-name": "群名称",
-  "server-name-placeholder": "6-30个字元组成，首尾输入的空格无效，不能包含不雅词汇。",
+  "server-name-placeholder": "1-32个字元组成，首尾输入的空格无效，不能包含不雅词汇。",
   "server-owner": "群创建者",
   "server-setting": "语音群设置",
   "server-slogan": "口号",

@@ -536,7 +536,7 @@
   },
   "server-link": "語音群連結",
   "server-name": "群名稱",
-  "server-name-placeholder": "6-30個字元組成，首尾輸入的空格無效，不能包含不雅詞彙。",
+  "server-name-placeholder": "1-32個字元組成，首尾輸入的空格無效，不能包含不雅詞彙。",
   "server-owner": "群創建者",
   "server-setting": "語音群設定",
   "server-slogan": "口號",
