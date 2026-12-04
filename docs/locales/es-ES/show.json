@@ -8,5 +8,8 @@
   "ui.to": "a",
   "ui.settingsTitle": "Configuración",
   "ui.settingsEffects": "Efectos de flores",
-  "ui.settingsGiftLog": "Historial de regalos"
+  "ui.settingsGiftLog": "Historial de regalos",
+  "ui.noAnchorTip": "No hay nadie en el micrófono",
+  "ui.noFlowersTip": "No te quedan rosas, espera a que se recarguen",
+  "ui.giftFailedTip": "No se pudo enviar el regalo, inténtalo más tarde"
 }

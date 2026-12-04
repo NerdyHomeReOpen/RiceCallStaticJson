@@ -8,5 +8,8 @@
   "ui.to": "به",
   "ui.settingsTitle": "تنظیمات",
   "ui.settingsEffects": "افکت‌های گل",
-  "ui.settingsGiftLog": "سوابق هدیه‌ها"
+  "ui.settingsGiftLog": "سوابق هدیه‌ها",
+  "ui.noAnchorTip": "کسی روی میکروفون نیست",
+  "ui.noFlowersTip": "گل رز تمام شد، منتظر بازیابی بمانید",
+  "ui.giftFailedTip": "ارسال هدیه ناموفق بود، بعداً دوباره امتحان کنید"
 }

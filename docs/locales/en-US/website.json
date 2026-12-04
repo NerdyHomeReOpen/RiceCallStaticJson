@@ -412,6 +412,80 @@
       "submitAnother": "Send another",
       "submitError": "Could not send, please try again later",
       "requiredField": "Please fill in \"{field}\""
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "Save 10%",
+          "yearly": "Best value"
+        },
+        "buyNow": "Buy now",
+        "monthly": "Monthly",
+        "per3Months": "every 3 months",
+        "perMonth": "per month",
+        "perYear": "per year",
+        "quarterly": "Quarterly",
+        "yearly": "Yearly"
+      },
+      "faq": {
+        "title": "FAQs"
+      },
+      "growth": {
+        "calculationTitle": "How VIP growth is calculated",
+        "dailyValues": {
+          "monthly": "Monthly VIP",
+          "quarterly": "Quarterly VIP",
+          "yearly": "Yearly VIP"
+        },
+        "formula": {
+          "dailyGrowth": "Daily growth",
+          "eventBonus": "Event bonus growth",
+          "usageDays": "VIP days",
+          "vipGrowth": "VIP growth"
+        },
+        "points": "VP",
+        "subtitle": "The more growth you earn, the higher your VIP level and the better your privileges!",
+        "title": "VIP growth system"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "Exclusive profile card",
+          "exclusivePopup": "Exclusive popup",
+          "friendLimit": "Friend limit",
+          "rcPoints": "RC level point multiplier",
+          "redName": "Red nickname in the channel list",
+          "vipBadge": "Exclusive VIP badge",
+          "voiceGroupLimit": "Voice group limit"
+        },
+        "multiplier": {
+          "vip1": "1.2x",
+          "vip2": "1.4x",
+          "vip3": "1.6x",
+          "vip4": "2x",
+          "vip5": "4x"
+        },
+        "tableHeader": "Privilege",
+        "title": "Member privileges",
+        "unlimited": "Unlimited",
+        "voiceGroupExtra": {
+          "vip4": "8 more voice groups",
+          "vip5": "10 more voice groups"
+        }
+      },
+      "subtitle": "Pay for a better experience and enjoy more premium privileges",
+      "title": "VIP membership"
     }
   },
   "site": {

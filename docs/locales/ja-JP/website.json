@@ -7,7 +7,15 @@
   },
   "common": {
     "all": "すべて",
-    "closePopup": "ポップアップを閉じる"
+    "closePopup": "ポップアップを閉じる",
+    "upload": {
+      "choose": "クリックしてファイルを選択",
+      "limit": "最大 {count} 件、1 件あたり {size} MB まで",
+      "remove": "ファイルを削除",
+      "tooMany": "添付できるファイルは最大 {count} 件です",
+      "tooLarge": "各ファイルは {size} MB 以下にしてください",
+      "invalidType": "このファイル形式には対応していません"
+    }
   },
   "footer": {
     "partners": "パートナー",
@@ -74,7 +82,8 @@
             "title": "軽量＆高性能",
             "desc": "低CPU・低メモリで、ゲーム中もスムーズにプレイ可能"
           }
-        }
+        },
+        "badge": "機能"
       },
       "interface": {
         "title": "ゲームのために生まれたマルチボイス",
@@ -83,7 +92,8 @@
         "close": "閉じる",
         "prev": "前の画像",
         "next": "次の写真",
-        "toggle": "画像を切り替える"
+        "toggle": "画像を切り替える",
+        "badge": "インターフェース"
       },
       "faq": {
         "title": "よくある質問",
@@ -126,7 +136,8 @@
             "question": "ログインできない場合はどうすればよいですか？",
             "answer": "まず最新版をダウンロードしているか、バージョン番号を確認してください。問題が続く場合は、Discord の「問題と提案」グループで報告してください。"
           }
-        }
+        },
+        "badge": "FAQ"
       }
     },
     "announcement": {
@@ -160,14 +171,17 @@
         "developer": "開発者",
         "machine-network": "機器ネットワークの管理",
         "technical-support": "技術サポート"
-      }
+      },
+      "badge": "お問い合わせ",
+      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください"
     },
     "privacy": {
       "title": "プライバシーポリシー",
       "lastUpdated": "最終更新"
     },
     "terms": {
-      "title": "利用規約"
+      "title": "利用規約",
+      "lastUpdated": "最終更新"
     },
     "register": {
       "title": "新規登録",
@@ -184,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "パスワードが一致しません",
         "registerFailed": "登録に失敗しました",
-        "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください"
+        "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
+        "invalidEmail": "メールアドレスの形式が正しくありません"
       }
     },
     "login": {
@@ -273,7 +288,14 @@
       "requestFailed": "リクエスト中にエラーが発生しました。",
       "passwordReset": "パスワードを変更する",
       "passwordBindAction": "パスワードをバインドする",
-      "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。"
+      "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。",
+      "emailSuccess": "メールアドレスを更新しました",
+      "serverModal": {
+        "announcement": "グループのお知らせ",
+        "createdAt": "作成日時",
+        "notice": "グループ通知",
+        "wealth": "富の値"
+      }
     },
     "forget": {
       "forgetTitle": "パスワードを忘れた",
@@ -309,7 +331,8 @@
       "passwordInvalidFormat": "パスワードには、英数字、数字、特殊記号のみを含めることができます。",
       "usernameInvalidFormat": "ニックネームには中国語、英語、数字のみ使用できます",
       "usernameMinLength": "ユーザー名は 4 文字以上である必要があります。",
-      "usernameMaxLength": "ユーザー名は最大 16 文字まで使用できます。"
+      "usernameMaxLength": "ユーザー名は最大 16 文字まで使用できます。",
+      "usernameRequired": "ニックネームを入力してください"
     },
     "join": {
       "joinTitle": "ボイスグループに参加する",
@@ -328,6 +351,141 @@
       "description": "お探しのページは存在しないか、削除されたか、アドレスが間違っています。",
       "hint": "アドレスを確認するか、ホームに戻ってやり直してください。",
       "backHome": "ホームに戻る"
+    },
+    "rules": {
+      "title": "コミュニティルール",
+      "lastUpdated": "最終更新"
+    },
+    "report": {
+      "title": "通報",
+      "subtitle": "コミュニティルールに違反しているユーザーやグループを見つけたら、お知らせください。運営チームができるだけ早く対応し、通報者の情報は秘密にします。",
+      "loginRequired": "通報するにはログインしてください。",
+      "login": "ログインする",
+      "targetType": "通報対象",
+      "targetUser": "ユーザー",
+      "targetServer": "グループ",
+      "targetId": "対象 ID",
+      "targetIdPlaceholder": "ユーザーまたはグループの ID",
+      "targetName": "名前",
+      "targetNotFound": "対象が見つかりません。ID をご確認ください",
+      "reason": "理由",
+      "reasons": {
+        "harassment": "暴言・嫌がらせ",
+        "sexual": "性的・不適切なコンテンツ",
+        "scam": "詐欺",
+        "spam": "広告・スパム",
+        "impersonation": "なりすまし",
+        "cheating": "チート・攻撃",
+        "other": "その他"
+      },
+      "description": "詳細",
+      "descriptionPlaceholder": "何が起きたか、どのチャンネルで、おおよそいつ頃かを記入してください",
+      "screenshots": "スクリーンショット（任意）",
+      "submit": "通報する",
+      "submitting": "送信中…",
+      "success": "通報を受け付けました。RiceCall の安全維持にご協力いただきありがとうございます。",
+      "submitAnother": "続けて通報する",
+      "requiredField": "「{field}」を入力してください",
+      "submitError": "送信に失敗しました。しばらくしてからもう一度お試しください",
+      "rulesLink": "コミュニティルールを見る"
+    },
+    "feedback": {
+      "badge": "フィードバック",
+      "title": "ご意見・ご要望",
+      "intro": "RiceCall をご利用いただきありがとうございます。本アプリについてご提案やご質問があれば、このフォームからお寄せください。\n送信後は返信までしばらくお待ちください。長時間返信がない場合は、開発者に直接メッセージを送ってみてください。\n丁寧な言葉遣いにご協力をお願いします。\n開発者の連絡先：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "{name} のアカウントで送信します",
+      "nickname": "RiceCall のニックネーム／アカウント",
+      "version": "ご利用中のバージョン",
+      "versionPlaceholder": "例：RiceCall 0.X.X、Web 版",
+      "content": "フィードバック内容",
+      "contentPlaceholder": "ご提案や発生した問題を記入してください",
+      "attachments": "添付ファイル（任意）",
+      "contactConsent": "こちらからご連絡してもよろしいですか？",
+      "contactYes": "はい",
+      "contactNo": "不要",
+      "contact": "連絡先",
+      "contactPlaceholder": "例：RiceCall ID、Discord",
+      "submit": "送信",
+      "submitting": "送信中…",
+      "successTitle": "フィードバックありがとうございます！",
+      "successMessage": "フィードバックを受け付けました。できるだけ早く対応します。",
+      "submitAnother": "もう一件送信する",
+      "submitError": "送信に失敗しました。しばらくしてからもう一度お試しください",
+      "requiredField": "「{field}」を入力してください"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP 成長",
+        "privileges": "VIP 特典",
+        "system": "VIP システム"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "10%お得",
+          "yearly": "一番お得"
+        },
+        "buyNow": "今すぐ購入",
+        "monthly": "1か月",
+        "per3Months": "3か月ごと",
+        "perMonth": "毎月",
+        "perYear": "毎年",
+        "quarterly": "3か月",
+        "yearly": "1年"
+      },
+      "faq": {
+        "title": "よくある質問"
+      },
+      "growth": {
+        "calculationTitle": "VIP 成長値の計算方法",
+        "dailyValues": {
+          "monthly": "1か月 VIP",
+          "quarterly": "3か月 VIP",
+          "yearly": "1年 VIP"
+        },
+        "formula": {
+          "dailyGrowth": "1日の成長値",
+          "eventBonus": "イベントで付与される成長値",
+          "usageDays": "VIP 利用日数",
+          "vipGrowth": "VIP 成長値"
+        },
+        "points": "Vポイント",
+        "subtitle": "成長値が高いほど VIP レベルが上がり、特典も充実します！",
+        "title": "VIP 成長システム"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "専用プロフィールカード",
+          "exclusivePopup": "専用ポップアップ",
+          "friendLimit": "フレンド数の上限",
+          "rcPoints": "RC レベルポイント倍増",
+          "redName": "チャンネルリストでニックネームを赤く表示",
+          "vipBadge": "専用 VIP マーク",
+          "voiceGroupLimit": "ボイスグループ作成数の上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特典",
+        "title": "会員特典一覧",
+        "unlimited": "無制限",
+        "voiceGroupExtra": {
+          "vip4": "ボイスグループを 8 個追加",
+          "vip5": "ボイスグループを 10 個追加"
+        }
+      },
+      "subtitle": "有料会員になって、より快適な体験とさまざまな特典をお楽しみください",
+      "title": "VIP 会員システム"
     }
   },
   "site": {

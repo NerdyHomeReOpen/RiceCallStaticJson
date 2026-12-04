@@ -7,7 +7,15 @@
   },
   "common": {
     "all": "Tümü",
-    "closePopup": "Açılır pencereyi kapat"
+    "closePopup": "Açılır pencereyi kapat",
+    "upload": {
+      "choose": "Dosya seçmek için tıklayın",
+      "limit": "En fazla {count} dosya, her biri en fazla {size} MB",
+      "remove": "Dosyayı kaldır",
+      "tooMany": "En fazla {count} dosya ekleyebilirsiniz",
+      "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
+      "invalidType": "Bu dosya türü desteklenmiyor"
+    }
   },
   "footer": {
     "partners": "Ortaklar",
@@ -74,7 +82,8 @@
             "title": "Hafif ve hızlı",
             "desc": "Düşük CPU ve bellek kullanımı, oyun içinde akıcı"
           }
-        }
+        },
+        "badge": "Özellikler"
       },
       "interface": {
         "title": "Oyun için tasarlanmış ses",
@@ -83,7 +92,8 @@
         "close": "Kapat",
         "prev": "Önceki görüntü",
         "next": "Sonraki resim",
-        "toggle": "Görüntüleri değiştir"
+        "toggle": "Görüntüleri değiştir",
+        "badge": "Arayüz"
       },
       "faq": {
         "title": "SSS",
@@ -126,7 +136,8 @@
             "question": "Giriş yapamıyor musunuz?",
             "answer": "En son sürüme sahip olduğunuzdan emin olun. Devam ederse, Discord'da bildirin."
           }
-        }
+        },
+        "badge": "SSS"
       }
     },
     "announcement": {
@@ -160,14 +171,17 @@
         "developer": "Geliştirici",
         "machine-network": "Makine Ağı",
         "technical-support": "Teknik Destek"
-      }
+      },
+      "badge": "İletişim",
+      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin"
     },
     "privacy": {
       "title": "Gizlilik Politikası",
       "lastUpdated": "Son güncelleme"
     },
     "terms": {
-      "title": "Hizmet Şartları"
+      "title": "Hizmet Şartları",
+      "lastUpdated": "Son güncelleme"
     },
     "register": {
       "title": "Kayıt ol",
@@ -184,7 +198,8 @@
       "errors": {
         "passwordNotMatch": "Parolalar eşleşmiyor",
         "registerFailed": "Kayıt başarısız",
-        "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin"
+        "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
+        "invalidEmail": "Lütfen geçerli bir e-posta adresi girin"
       }
     },
     "login": {
@@ -273,7 +288,14 @@
       "requestFailed": "İstek başarısız",
       "passwordReset": "Sıfırla",
       "passwordBindAction": "Parolayı bağla",
-      "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin."
+      "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin.",
+      "emailSuccess": "E-posta adresiniz güncellendi",
+      "serverModal": {
+        "announcement": "Grup duyurusu",
+        "createdAt": "Oluşturulma tarihi",
+        "notice": "Grup bildirimi",
+        "wealth": "Varlık"
+      }
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",
@@ -309,7 +331,8 @@
       "passwordInvalidFormat": "Parola yalnızca İngilizce harfler, sayılar ve özel karakterler içermelidir",
       "usernameInvalidFormat": "Takma ad yalnızca İngilizce harfler ve sayılar içermelidir",
       "usernameMinLength": "Kullanıcı adları en az 4 karakter uzunluğunda olmalıdır.",
-      "usernameMaxLength": "Kullanıcı adları en fazla 16 karakter uzunluğunda olabilir."
+      "usernameMaxLength": "Kullanıcı adları en fazla 16 karakter uzunluğunda olabilir.",
+      "usernameRequired": "Lütfen bir takma ad girin"
     },
     "join": {
       "joinTitle": "Ses grubuna katılın",
@@ -328,6 +351,141 @@
       "description": "Aradığınız sayfa mevcut değil, kaldırılmış veya adres yanlış.",
       "hint": "Adresi kontrol edin veya ana sayfaya dönüp yeniden başlayın.",
       "backHome": "Ana sayfaya dön"
+    },
+    "rules": {
+      "title": "Topluluk Kuralları",
+      "lastUpdated": "Son güncelleme"
+    },
+    "report": {
+      "title": "Şikayet",
+      "subtitle": "Topluluk kurallarını ihlal eden bir kullanıcı veya grup görürseniz bize bildirin. Moderasyon ekibi en kısa sürede inceleyecek ve şikayetinizi gizli tutacaktır.",
+      "loginRequired": "Şikayette bulunmak için lütfen önce giriş yapın.",
+      "login": "Giriş yap",
+      "targetType": "Şikayet edilen",
+      "targetUser": "Kullanıcı",
+      "targetServer": "Grup",
+      "targetId": "ID",
+      "targetIdPlaceholder": "Kullanıcının veya grubun ID'si",
+      "targetName": "Ad",
+      "targetNotFound": "Bu ID'ye sahip bir kullanıcı veya grup bulunamadı",
+      "reason": "Neden",
+      "reasons": {
+        "harassment": "Hakaret veya taciz",
+        "sexual": "Cinsel veya uygunsuz içerik",
+        "scam": "Dolandırıcılık",
+        "spam": "Reklam veya spam",
+        "impersonation": "Başkasının kimliğine bürünme",
+        "cheating": "Hile veya saldırı",
+        "other": "Diğer"
+      },
+      "description": "Ayrıntılar",
+      "descriptionPlaceholder": "Ne oldu, hangi kanalda ve yaklaşık ne zaman",
+      "screenshots": "Ekran görüntüleri (isteğe bağlı)",
+      "submit": "Şikayeti gönder",
+      "submitting": "Gönderiliyor…",
+      "success": "Şikayetinizi aldık. RiceCall'ı güvenli tutmaya yardımcı olduğunuz için teşekkür ederiz.",
+      "submitAnother": "Başka bir şikayet gönder",
+      "requiredField": "Lütfen “{field}” alanını doldurun",
+      "submitError": "Şikayet gönderilemedi, lütfen daha sonra tekrar deneyin",
+      "rulesLink": "Topluluk kurallarını oku"
+    },
+    "feedback": {
+      "badge": "Geri bildirim",
+      "title": "Geri Bildirim",
+      "intro": "RiceCall'ı kullandığınız için teşekkür ederiz. Uygulamayla ilgili bir öneriniz veya sorunuz varsa bu formdan iletebilirsiniz.\nGönderdikten sonra lütfen yanıtı sabırla bekleyin. Yanıt beklenenden uzun sürerse geliştiricilere doğrudan mesaj atmayı deneyebilirsiniz.\nLütfen kibar olun ve saygılı bir dil kullanın. İş birliğiniz için teşekkür ederiz.\nGeliştirici iletişim bilgileri: Whydog: whydog (RiceCall), whydog (Discord)",
+      "signedInAs": "{name} hesabıyla gönderilecek",
+      "nickname": "RiceCall takma adı / hesabı",
+      "version": "Kullandığınız sürüm",
+      "versionPlaceholder": "ör. RiceCall 0.X.X, web sürümü",
+      "content": "Geri bildirim",
+      "contentPlaceholder": "Önerinizi veya karşılaştığınız sorunu anlatın",
+      "attachments": "Ekler (isteğe bağlı)",
+      "contactConsent": "Sizinle iletişime geçmemizi ister misiniz?",
+      "contactYes": "Evet",
+      "contactNo": "Gerek yok",
+      "contact": "İletişim bilgileri",
+      "contactPlaceholder": "ör. RiceCall ID, Discord",
+      "submit": "Gönder",
+      "submitting": "Gönderiliyor…",
+      "successTitle": "Geri bildiriminiz için teşekkürler!",
+      "successMessage": "Geri bildiriminizi aldık, en kısa sürede inceleyeceğiz.",
+      "submitAnother": "Bir tane daha gönder",
+      "submitError": "Gönderilemedi, lütfen daha sonra tekrar deneyin",
+      "requiredField": "Lütfen “{field}” alanını doldurun"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP SSS",
+        "growth": "VIP Gelişim",
+        "privileges": "VIP Ayrıcalıkları",
+        "system": "VIP Sistemi"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "%10 tasarruf",
+          "yearly": "En avantajlı"
+        },
+        "buyNow": "Hemen satın al",
+        "monthly": "Aylık",
+        "per3Months": "3 ayda bir",
+        "perMonth": "aylık",
+        "perYear": "yıllık",
+        "quarterly": "3 Aylık",
+        "yearly": "Yıllık"
+      },
+      "faq": {
+        "title": "Sıkça Sorulan Sorular"
+      },
+      "growth": {
+        "calculationTitle": "VIP gelişim puanı nasıl hesaplanır",
+        "dailyValues": {
+          "monthly": "Aylık VIP",
+          "quarterly": "3 Aylık VIP",
+          "yearly": "Yıllık VIP"
+        },
+        "formula": {
+          "dailyGrowth": "Günlük gelişim puanı",
+          "eventBonus": "Etkinlik bonusu",
+          "usageDays": "VIP kullanım günü",
+          "vipGrowth": "VIP gelişim puanı"
+        },
+        "points": "VP",
+        "subtitle": "Gelişim puanınız arttıkça VIP seviyeniz yükselir ve ayrıcalıklarınız artar!",
+        "title": "VIP Gelişim Sistemi"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "Özel profil kartı",
+          "exclusivePopup": "Özel açılır pencere",
+          "friendLimit": "Arkadaş sınırı",
+          "rcPoints": "RC seviye puanı çarpanı",
+          "redName": "Kanal listesinde kırmızı takma ad",
+          "vipBadge": "Özel VIP rozeti",
+          "voiceGroupLimit": "Ses grubu oluşturma sınırı"
+        },
+        "multiplier": {
+          "vip1": "1,2x",
+          "vip2": "1,4x",
+          "vip3": "1,6x",
+          "vip4": "2x",
+          "vip5": "4x"
+        },
+        "tableHeader": "Ayrıcalık",
+        "title": "Üyelik ayrıcalıkları",
+        "unlimited": "Sınırsız",
+        "voiceGroupExtra": {
+          "vip4": "8 ses grubu daha",
+          "vip5": "10 ses grubu daha"
+        }
+      },
+      "subtitle": "Daha iyi bir deneyim ve daha fazla ayrıcalık için VIP olun",
+      "title": "VIP Üyelik Sistemi"
     }
   },
   "site": {

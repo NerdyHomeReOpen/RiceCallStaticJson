@@ -8,5 +8,8 @@
   "ui.to": "to",
   "ui.settingsTitle": "Settings",
   "ui.settingsEffects": "Flower effects",
-  "ui.settingsGiftLog": "Flower log"
+  "ui.settingsGiftLog": "Flower log",
+  "ui.noAnchorTip": "Nobody is on the mic",
+  "ui.noFlowersTip": "No roses left, wait for a refill",
+  "ui.giftFailedTip": "Couldn't send the gift, try again later"
 }

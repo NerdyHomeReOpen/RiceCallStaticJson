@@ -1,38 +1,45 @@
 # RiceCall Static JSON
 
-[English](docs/README.en.md)
+RiceCall 的翻譯與公開 JSON，託管在 `https://docs.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
 
-## 專案概述
+## 設定
 
-此 repository 存放 RiceCall 多語系及其他公開 JSON 資料，建置後由靜態檔託管提供。它沒有常駐 HTTP 程序、資料庫或應用程式 API。Show 使用 `locales/<lang>/show.json`。
+需要 Node.js 與 Yarn 1.22.22（`corepack enable`）；不需要 `.env` 或資料庫。
 
-Show 使用的語言代碼為 `zh-TW`、`zh-CN`、`en-US`、`ru-RU`、`pt-BR`、`es-ES`、`fa-IR`、`tr-TR`；其他語系資料仍可用於 App 或 Website。
+| 位置 | 內容 |
+| --- | --- |
+| `docs/locales/<語系>/*.json` | 翻譯檔，`zh-TW` 是來源語系 |
+| `docs/country.json`、`docs/staff.json` | 國家清單、工作人員清單 |
+| `docs/CNAME` | 網域設定，不要刪 |
+| `crowdin.yml` | Crowdin 從 `zh-TW` 翻出其他語系的路徑設定 |
 
-## 專案架構
+## 開發
 
-可發布原始資料在 `docs/`；`scripts/build.cjs` 複製它們到 `dist/`，並產生包含檔案路徑、SHA-256、版本與時間的 manifest。下游專案經公開網址讀取 `dist/locales/` 的 JSON。
+```bash
+yarn install --frozen-lockfile
+yarn verify       # 建置到 dist/，產生 manifest.json；這個 repo 沒有 PR 檢查，合併前自己跑
+yarn sort-json    # 只在要整理 key 順序時才跑
+```
 
-## 模組與子系統
+不要隨手跑 `yarn format`，它會改寫整批來源檔。
 
-| 類別 | 位置 | 職責 |
-| --- | --- | --- |
-| 語系資料 | `docs/locales/` | App、Website、Show、訊息等翻譯。 |
-| 其他資料 | `docs/country.json`、`docs/staff.json` | 公開國家與人員資料。 |
-| 建置子系統 | `scripts/build.cjs` | 複製資料並建立 manifest 與雜湊。 |
-| 整理與發布 | `scripts/sort-json.cjs`、`.github/workflows/`、`crowdin.yml` | 鍵排序、翻譯平台與部署整合。 |
+新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，其他語系同步補上新 key，`yarn verify` 通過後 PR 到 `dev`。
 
-## 完整建置與執行
+## 部署
 
-1. 安裝 Node.js 與 Yarn 1.22.22；本專案不需要 `.env` 或資料庫。
-2. 安裝依賴並建置：
+開 PR `dev` → `main`，用 merge commit 合併，不要勾刪除分支，否則 `dev` 會被刪掉。合進 `main` 後 `pages.yml` 約 1 分鐘把 `dist/` 部署到 GitHub Pages，**立刻影響正式站**。
 
-   ```bash
-   yarn install --frozen-lockfile
-   yarn build
-   ```
+- 刪除或改名 key 前，先確認正式版的 App、Website、Show 都不再讀舊 key。
+- 部署後檢查：
 
-3. 檢查 `dist/manifest.json` 與 `dist/locales/`，將整個 `dist/` 發布到靜態檔主機。下游使用公開 base URL 讀取，例如 `locales/zh-TW/show.json`。只有要主動整理來源 JSON 鍵順序時才執行 `yarn sort-json`；`yarn format` 會改寫來源檔。
+  ```bash
+  curl -s https://docs.ricecall.com/locales/zh-TW/website.json | jq .
+  curl -s https://docs.ricecall.com/manifest.json | jq '.version, .updatedAt'   # version 是 main 的 commit 前 12 碼
+  for l in en-US es-ES fa-IR pt-BR ru-RU tr-TR zh-CN zh-TW; do
+    curl -s -o /dev/null -w "$l %{http_code}\n" https://docs.ricecall.com/locales/$l/website.json
+  done
+  ```
 
-## 延伸文件
-
-語系檔的鍵是跨專案讀取契約。程式鍵使用 `server` 指 RiceCall 語音群；使用者可見的各語言譯文依當地用語保留 group。舊 `*-groups` 鍵與新 `*-servers` 鍵暫時並存以維持相容。
+- 剛部署完拿到舊內容是快取，最多等 10 分鐘，或在網址後加 `?t=<任意數字>`。
+- `deploy.yml` 是舊的部署流程，會一直顯示 cancelled，可以忽略。
+- Crowdin 的 PR（分支 `l10n_main`）要確認每個檔案都落在 `docs/locales/<語系>/` 底下，也沒有刪掉正式版還在用的 key，才可以合併。

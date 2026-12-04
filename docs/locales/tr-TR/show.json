@@ -8,5 +8,8 @@
   "ui.to": "için",
   "ui.settingsTitle": "Ayarlar",
   "ui.settingsEffects": "Çiçek efektleri",
-  "ui.settingsGiftLog": "Hediye geçmişi"
+  "ui.settingsGiftLog": "Hediye geçmişi",
+  "ui.noAnchorTip": "Mikrofonda kimse yok",
+  "ui.noFlowersTip": "Gülünüz kalmadı, yenilenmesini bekleyin",
+  "ui.giftFailedTip": "Hediye gönderilemedi, daha sonra tekrar deneyin"
 }

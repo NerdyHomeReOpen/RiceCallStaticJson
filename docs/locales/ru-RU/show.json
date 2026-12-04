@@ -8,5 +8,8 @@
   "ui.to": "для",
   "ui.settingsTitle": "Настройки",
   "ui.settingsEffects": "Эффекты цветов",
-  "ui.settingsGiftLog": "История подарков"
+  "ui.settingsGiftLog": "История подарков",
+  "ui.noAnchorTip": "У микрофона никого нет",
+  "ui.noFlowersTip": "Розы закончились, дождитесь восстановления",
+  "ui.giftFailedTip": "Не удалось отправить подарок, попробуйте позже"
 }

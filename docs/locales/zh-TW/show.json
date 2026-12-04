@@ -8,5 +8,8 @@
   "ui.to": "給",
   "ui.settingsTitle": "設定",
   "ui.settingsEffects": "送花特效",
-  "ui.settingsGiftLog": "送花紀錄"
+  "ui.settingsGiftLog": "送花紀錄",
+  "ui.noAnchorTip": "目前沒有人在麥上",
+  "ui.noFlowersTip": "玫瑰花已用完，請等待恢復",
+  "ui.giftFailedTip": "送禮失敗，請稍後再試"
 }
