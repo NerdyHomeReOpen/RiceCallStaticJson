@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "接受会员邀请失败，请稍后再试。",
   "account-already-exists": "账号已存在。",
   "account-not-found": "找不到账号。",
+  "missing-account": "请输入账号。",
   "add-user-to-queue": "管理员【{{operator}}】将【{{target}}】添加到麦序。",
   "add-user-to-queue-failed": "将用户加入麦序失败，请稍后再试。",
   "already-member": "已经是成员。",

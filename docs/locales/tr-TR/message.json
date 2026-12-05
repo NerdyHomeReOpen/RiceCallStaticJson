@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "Üyelik başvurusu kabul edilemedi, lütfen daha sonra tekrar deneyin。",
   "account-already-exists": "Hesap zaten var",
   "account-not-found": "Kullanıcı bulunamadı",
+  "missing-account": "Lütfen hesabınızı girin.",
   "add-user-to-queue": "Yönetici [{{operator}}] mikrofon kuyruğuna [{{target}}] ekledi.",
   "add-user-to-queue-failed": "Sıraya Eklenme Olumsuz",
   "already-member": "Zaten üyeyim.",

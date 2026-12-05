@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "Failed to accept the members invitation, please try again later",
   "account-already-exists": "The account already exists",
   "account-not-found": "Account not found",
+  "missing-account": "Please enter your account.",
   "add-user-to-queue": "Administrator [{{operator}}] has added [{{target}}] to the queue.",
   "add-user-to-queue-failed": "Failed to add the user to the queue, please try again later",
   "already-member": "Already a member.",

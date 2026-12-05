@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "پذیرش دعوت‌نامه عضو شدن ناموفق بود، لطفاً بعداً دوباره امتحان کنید.",
   "account-already-exists": "حساب کاربری از قبل وجود دارد",
   "account-not-found": "حساب کاربری یافت نشد",
+  "missing-account": "لطفاً حساب کاربری خود را وارد کنید.",
   "add-user-to-queue": "مدیر 【{{operator}}】 کاربر 【{{target}}】 را به صف میکروفون اضافه کرد.",
   "add-user-to-queue-failed": "افزودن کاربر به صف میکروفون ناموفق بود، لطفاً بعداً دوباره امتحان کنید.",
   "already-member": "از قبل عضو است.",
