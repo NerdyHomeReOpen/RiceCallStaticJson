@@ -7,6 +7,7 @@ const DOCS = path.join(ROOT, 'docs');
 const DIST = path.join(ROOT, 'dist');
 const TMP = path.join(ROOT, 'dist.tmp');
 const OLD = path.join(ROOT, 'dist.old');
+
 // Cloudflare Pages reads _headers. App and Show read the translations cross-origin, so every file needs the CORS header.
 const PAGES_HEADERS = ['/*', '  Access-Control-Allow-Origin: *', '  Cache-Control: public, max-age=600', ''].join('\n');
 
