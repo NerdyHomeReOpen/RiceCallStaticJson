@@ -488,6 +488,10 @@
       },
       "subtitle": "Assine para ter uma experiência melhor e aproveitar mais privilégios exclusivos",
       "title": "Assinatura VIP"
+    },
+    "status": {
+      "badge": "Status",
+      "title": "Status do servidor"
     }
   },
   "site": {

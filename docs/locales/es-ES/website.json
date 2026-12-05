@@ -488,6 +488,10 @@
       },
       "subtitle": "Paga para disfrutar de una mejor experiencia y de más privilegios exclusivos",
       "title": "Membresía VIP"
+    },
+    "status": {
+      "badge": "Estado",
+      "title": "Estado del servidor"
     }
   },
   "site": {

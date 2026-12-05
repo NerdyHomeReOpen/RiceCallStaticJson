@@ -488,6 +488,10 @@
       },
       "subtitle": "Pay for a better experience and enjoy more premium privileges",
       "title": "VIP membership"
+    },
+    "status": {
+      "badge": "Status",
+      "title": "Server Status"
     }
   },
   "site": {
