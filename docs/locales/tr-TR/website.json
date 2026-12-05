@@ -357,6 +357,7 @@
       "lastUpdated": "Son güncelleme"
     },
     "report": {
+      "badge": "Şikayetler",
       "title": "Şikayet",
       "subtitle": "Topluluk kurallarını ihlal eden bir kullanıcı veya grup görürseniz bize bildirin. Moderasyon ekibi en kısa sürede inceleyecek ve şikayetinizi gizli tutacaktır.",
       "loginRequired": "Şikayette bulunmak için lütfen önce giriş yapın.",

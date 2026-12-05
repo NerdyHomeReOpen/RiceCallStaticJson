@@ -357,6 +357,7 @@
       "lastUpdated": "Última atualização"
     },
     "report": {
+      "badge": "Report",
       "title": "Denunciar",
       "subtitle": "Conte para nós sobre um usuário ou grupo que viole as regras da comunidade. A equipe de moderação vai analisar o caso o quanto antes e manter sua denúncia em sigilo.",
       "loginRequired": "Entre na sua conta antes de fazer uma denúncia.",

@@ -357,6 +357,7 @@
       "lastUpdated": "Última actualización"
     },
     "report": {
+      "badge": "Reportes",
       "title": "Reportar",
       "subtitle": "Cuéntanos si encuentras un usuario o grupo que incumpla las normas de la comunidad. El equipo de moderación lo revisará lo antes posible y tu reporte será confidencial.",
       "loginRequired": "Inicia sesión antes de enviar un reporte.",

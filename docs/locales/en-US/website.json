@@ -357,6 +357,7 @@
       "lastUpdated": "Last updated"
     },
     "report": {
+      "badge": "Report",
       "title": "Report",
       "subtitle": "Tell us about a user or group that breaks the community rules. The moderation team will look into it soon and keep your report confidential.",
       "loginRequired": "Please log in before filing a report.",

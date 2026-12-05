@@ -357,6 +357,7 @@
       "lastUpdated": "最后更新"
     },
     "report": {
+      "badge": "Report",
       "title": "举报",
       "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人信息保密。",
       "loginRequired": "请先登录再举报。",

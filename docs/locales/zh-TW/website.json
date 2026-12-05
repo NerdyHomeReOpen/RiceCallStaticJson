@@ -357,6 +357,7 @@
       "lastUpdated": "最後更新"
     },
     "report": {
+      "badge": "Report",
       "title": "舉報",
       "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
       "loginRequired": "請先登入再舉報。",
