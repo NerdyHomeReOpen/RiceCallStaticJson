@@ -357,6 +357,7 @@
       "lastUpdated": "最后更新"
     },
     "report": {
+      "badge": "Report",
       "title": "举报",
       "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人信息保密。",
       "loginRequired": "请先登录再举报。",
@@ -392,7 +393,8 @@
     "feedback": {
       "badge": "Feedback",
       "title": "意见反馈",
-      "intro": "感谢你使用 RiceCall，如果对本软件有任何建议或问题，可以通过这个表单提出。\n提交后请耐心等待回复。如果长时间没有回复，可以尝试直接私信开发者。\n请保持礼貌，文明用语，感谢您的配合。\n开发者联系方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "subtitle": "对 RiceCall 有任何建议或遇到问题，请告诉我们。开发团队会逐一查看，并尽快回复。",
+      "intro": "对 RiceCall 有任何建议或遇到问题，请告诉我们。开发团队会逐一查看，并尽快回复。",
       "signedInAs": "将以 {name} 的账号提交",
       "nickname": "RiceCall 昵称/账号",
       "version": "您当前使用的版本",

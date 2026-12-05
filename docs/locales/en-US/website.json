@@ -357,6 +357,7 @@
       "lastUpdated": "Last updated"
     },
     "report": {
+      "badge": "Report",
       "title": "Report",
       "subtitle": "Tell us about a user or group that breaks the community rules. The moderation team will look into it soon and keep your report confidential.",
       "loginRequired": "Please log in before filing a report.",
@@ -392,7 +393,8 @@
     "feedback": {
       "badge": "Feedback",
       "title": "Feedback",
-      "intro": "Thank you for using RiceCall. If you have any suggestion or questions, you can provide it in this form.\nAfter submitting, please wait patiently for a response. If it takes longer than expected, you may try to directly message the developers.\nPlease remain polite and use civil language. Thank you for your cooperation.\nDeveloper contact: Whydog: whydog (RiceCall), whydog (Discord)",
+      "subtitle": "Have a suggestion or ran into a problem with RiceCall? Let us know. The development team reads every message and will reply as soon as possible.",
+      "intro": "Have a suggestion or ran into a problem with RiceCall? Let us know. The development team reads every message and will reply as soon as possible.",
       "signedInAs": "Sending as {name}",
       "nickname": "RiceCall nickname / account",
       "version": "Version you are using",

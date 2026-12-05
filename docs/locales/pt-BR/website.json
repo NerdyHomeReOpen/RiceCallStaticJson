@@ -357,6 +357,7 @@
       "lastUpdated": "Última atualização"
     },
     "report": {
+      "badge": "Report",
       "title": "Denunciar",
       "subtitle": "Conte para nós sobre um usuário ou grupo que viole as regras da comunidade. A equipe de moderação vai analisar o caso o quanto antes e manter sua denúncia em sigilo.",
       "loginRequired": "Entre na sua conta antes de fazer uma denúncia.",
@@ -392,7 +393,8 @@
     "feedback": {
       "badge": "Feedback",
       "title": "Feedback",
-      "intro": "Obrigado por usar o RiceCall. Se tiver alguma sugestão ou dúvida sobre o aplicativo, envie por este formulário.\nDepois de enviar, aguarde a resposta com paciência. Se demorar mais do que o esperado, você pode mandar uma mensagem direta para os desenvolvedores.\nSeja educado e use uma linguagem respeitosa. Obrigado pela colaboração.\nContato dos desenvolvedores: Whydog: whydog (RiceCall), whydog (Discord)",
+      "subtitle": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
+      "intro": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
       "signedInAs": "Será enviado como {name}",
       "nickname": "Apelido / conta do RiceCall",
       "version": "Versão que você está usando",
