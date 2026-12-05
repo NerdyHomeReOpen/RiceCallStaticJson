@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "Не удалось принять приглашение участника, повторите попытку позже",
   "account-already-exists": "Учетная запись уже существует",
   "account-not-found": "Учетная запись не найдена",
+  "missing-account": "Введите аккаунт.",
   "add-user-to-queue": "Администратор [{{operator}}] добавил [{{target}}] в очередь.",
   "add-user-to-queue-failed": "Не удалось добавить пользователя в очередь, повторите попытку позже",
   "already-member": "Уже является участником",

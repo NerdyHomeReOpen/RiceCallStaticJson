@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "Falha ao aceitar o convite de membro, por favor, tente novamente mais tarde.",
   "account-already-exists": "Esta conta já existe",
   "account-not-found": "Conta não encontrada",
+  "missing-account": "Digite sua conta.",
   "add-user-to-queue": "O administrador 【{{operator}}】 adicionou 【{{target}}】 à fila.",
   "add-user-to-queue-failed": "Erro ao adicionar o usuário na fila, tente novamente。",
   "already-member": "Já é membro.",

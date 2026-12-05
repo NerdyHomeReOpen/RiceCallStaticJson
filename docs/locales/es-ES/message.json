@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "Error al aceptar la invitación de membresía, inténtalo más tarde.",
   "account-already-exists": "La cuenta ya existe",
   "account-not-found": "Esta cuenta no existe.",
+  "missing-account": "Introduce tu cuenta.",
   "add-user-to-queue": "El administrador [{{operator}}] ha añadido a [{{target}}] a la cola.",
   "add-user-to-queue-failed": "Error al añadir al usuario a la cola, inténtalo más tarde",
   "already-member": "Ya es miembro.",

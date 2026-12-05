@@ -2,6 +2,7 @@
   "accept-member-invitation-failed": "メンバー招待の承諾に失敗しました。しばらくしてからもう一度お試しください。",
   "account-already-exists": "このアカウントは既に存在します。",
   "account-not-found": "アカウントが見つかりません。",
+  "missing-account": "アカウントを入力してください。",
   "add-user-to-queue": "管理者[{{operator}}]が[{{target}}]をキューに追加しました。",
   "add-user-to-queue-failed": "ユーザーのキューへの追加に失敗しました。しばらくしてからもう一度お試しください。",
   "already-member": "既にメンバーです。",
