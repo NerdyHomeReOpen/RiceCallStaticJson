@@ -488,6 +488,10 @@
       },
       "subtitle": "Daha iyi bir deneyim ve daha fazla ayrıcalık için VIP olun",
       "title": "VIP Üyelik Sistemi"
+    },
+    "status": {
+      "badge": "Durum",
+      "title": "Sunucu durumu"
     }
   },
   "site": {

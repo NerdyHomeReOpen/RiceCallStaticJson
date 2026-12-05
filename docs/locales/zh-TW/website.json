@@ -488,6 +488,10 @@
       },
       "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
       "title": "VIP 會員系統"
+    },
+    "status": {
+      "badge": "Status",
+      "title": "伺服器狀態"
     }
   },
   "site": {

@@ -488,6 +488,10 @@
       },
       "subtitle": "开通付费会员，获得更好的使用体验，享受更多增值特权",
       "title": "VIP 会员系统"
+    },
+    "status": {
+      "badge": "Status",
+      "title": "服务器状态"
     }
   },
   "site": {
