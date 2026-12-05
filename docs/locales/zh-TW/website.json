@@ -393,7 +393,8 @@
     "feedback": {
       "badge": "Feedback",
       "title": "意見回饋",
-      "intro": "感謝你使用 RiceCall，如果對於本程式有任何建議或問題，可以在這個表單中提出。\n提交後請耐心等待回覆。如較久無人回覆，可以嘗試主動私訊開發者。\n請保持禮貌與文明用語，感謝您的合作。\n開發者聯絡方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "subtitle": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
+      "intro": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
       "signedInAs": "將以 {name} 的帳號送出",
       "nickname": "RiceCall 暱稱/帳號",
       "version": "您目前使用的版本",
