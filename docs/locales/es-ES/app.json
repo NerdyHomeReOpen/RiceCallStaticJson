@@ -27,7 +27,7 @@
   "anyone-can-access-label": "Cualquiera puede acceder.",
   "app-only-feature": "Esta función solo está disponible en la aplicación",
   "app-update-checking": "Checking for updates…",
-  "app-update-continue": "Continue for now",
+  "app-update-continue": "Continue",
   "app-update-downloaded-in-background": "{{version}} was downloaded in the background and will be installed the next time RiceCall starts",
   "app-update-downloading": "Downloading {{version}} ({{percent}}%)",
   "app-update-failed-major": "This version can no longer be used. Download {{version}} from the [official website]({{url}}) and reinstall.",
