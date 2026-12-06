@@ -15,7 +15,8 @@
       "tooMany": "En fazla {count} dosya ekleyebilirsiniz",
       "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
       "invalidType": "Bu dosya türü desteklenmiyor"
-    }
+    },
+    "ok": "Tamam"
   },
   "footer": {
     "partners": "Ortaklar",
@@ -295,7 +296,8 @@
         "createdAt": "Oluşturulma tarihi",
         "notice": "Grup bildirimi",
         "wealth": "Varlık"
-      }
+      },
+      "birthDateInvalid": "Geçersiz doğum tarihi"
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",

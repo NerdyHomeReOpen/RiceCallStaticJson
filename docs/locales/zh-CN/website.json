@@ -15,7 +15,8 @@
       "tooMany": "最多只能添加 {count} 个文件",
       "tooLarge": "每个文件不能超过 {size} MB",
       "invalidType": "不支持该文件格式"
-    }
+    },
+    "ok": "确定"
   },
   "footer": {
     "partners": "合作伙伴",
@@ -295,7 +296,8 @@
         "createdAt": "创建时间",
         "notice": "群通知",
         "wealth": "财富"
-      }
+      },
+      "birthDateInvalid": "出生日期不正确"
     },
     "forget": {
       "forgetTitle": "忘记密码",

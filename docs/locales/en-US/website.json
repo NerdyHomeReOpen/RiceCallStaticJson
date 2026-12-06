@@ -15,7 +15,8 @@
       "tooMany": "You can attach up to {count} files",
       "tooLarge": "Each file must be {size} MB or smaller",
       "invalidType": "This file type is not supported"
-    }
+    },
+    "ok": "OK"
   },
   "footer": {
     "partners": "Partners",
@@ -295,7 +296,8 @@
         "createdAt": "Created",
         "notice": "Notice",
         "wealth": "Wealth"
-      }
+      },
+      "birthDateInvalid": "Invalid date of birth"
     },
     "forget": {
       "forgetTitle": "Forget the password",
