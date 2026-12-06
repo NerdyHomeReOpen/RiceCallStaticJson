@@ -150,7 +150,6 @@
       "emptyDesc": "このお知らせには、現在表示できる内容がありません。",
       "notFoundDesc": "ご覧の通知は存在しないか、削除されています。お知らせ一覧に戻って最新の通知をご確認ください。",
       "gotoLink": "関連リンクへ移動",
-      "untitled": "お知らせ {number}",
       "badge": "お知らせ",
       "readMore": "もっと見る",
       "preview": "プレビュー：{title}",
@@ -198,7 +197,6 @@
       "submitting": "登録中...",
       "errors": {
         "passwordNotMatch": "パスワードが一致しません",
-        "registerFailed": "登録に失敗しました",
         "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
         "invalidEmail": "メールアドレスの形式が正しくありません"
       }
@@ -215,8 +213,6 @@
       "submitting": "ログイン中...",
       "forgetPassword": "パスワードを忘れた",
       "errors": {
-        "loginFailed": "ログインに失敗しました。もう一度お試しください",
-        "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
         "invalid-account-or-password": "ユーザー名またはパスワードが無効です"
       }
     },
@@ -252,7 +248,6 @@
       "about": "自己紹介",
       "displayId": "ユーザー名",
       "email": "メールアドレス",
-      "error": "プロフィールを取得できませんでした",
       "permission": "権限",
       "uploadCancel": "キャンセル",
       "uploadApplyNoCrop": "切り取らずに適用",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "確認メール",
       "emailBindTitle": "メールをバインド",
       "emailChangeTitle": "メールアドレスを変更する",
-      "emailSendSuccess": "送信に成功しました。メールボックスに移動してクリックし、バインドを完了してください。",
       "emailPageSubmit": "送信",
       "emailChangeSuccess": "メールアドレスが正常に変更されました。",
       "emailBindFailed": "バインドに失敗したか、リンクが無効です。新しいバインドリンクをリクエストしてください。",
       "emailGoProfile": "個人プロフィールに戻る",
       "emailVerifying": "検証中です...",
-      "requestFailed": "リクエスト中にエラーが発生しました。",
       "passwordReset": "パスワードを変更する",
       "passwordBindAction": "パスワードをバインドする",
       "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。",
@@ -396,7 +389,6 @@
       "badge": "フィードバック",
       "title": "ご意見・ご要望",
       "subtitle": "RiceCall へのご提案や不具合があれば、お知らせください。開発チームがすべて確認し、できるだけ早く返信します。",
-      "intro": "RiceCall へのご提案や不具合があれば、お知らせください。開発チームがすべて確認し、できるだけ早く返信します。",
       "signedInAs": "{name} のアカウントで送信します",
       "nickname": "RiceCall のニックネーム／アカウント",
       "version": "ご利用中のバージョン",

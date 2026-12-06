@@ -150,7 +150,6 @@
       "emptyDesc": "Este anúncio não tem conteúdo para exibir.",
       "notFoundDesc": "O anúncio que você procura não existe ou foi removido. Volte à lista para ver os últimos anúncios.",
       "gotoLink": "Ir para o link relacionado",
-      "untitled": "Anúncio {number}",
       "badge": "Anúncio",
       "readMore": "Ver mais",
       "preview": "Pré-visualização: {title}",
@@ -198,7 +197,6 @@
       "submitting": "Cadastrando...",
       "errors": {
         "passwordNotMatch": "As senhas não coincidem",
-        "registerFailed": "Falha no cadastro",
         "networkError": "Erro de rede ou servidor, tente novamente mais tarde",
         "invalidEmail": "Digite um e-mail válido"
       }
@@ -215,8 +213,6 @@
       "submitting": "Entrando...",
       "forgetPassword": "Esqueci minha senha",
       "errors": {
-        "loginFailed": "Falha no login, tente novamente",
-        "networkError": "Erro de rede ou servidor, tente novamente mais tarde",
         "invalid-account-or-password": "Nome de usuário ou senha incorreto"
       }
     },
@@ -252,7 +248,6 @@
       "about": "Sobre",
       "displayId": "Nome de usuário",
       "email": "E-mail",
-      "error": "Falha ao obter o perfil",
       "permission": "Permissão",
       "uploadCancel": "Cancelar",
       "uploadApplyNoCrop": "Aplicar sem recortar",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "Verificar e-mail",
       "emailBindTitle": "Vincular e-mail",
       "emailChangeTitle": "Alterar e-mail",
-      "emailSendSuccess": "Sucesso! Verifique seu e-mail para concluir a verificação.",
       "emailPageSubmit": "Enviar",
       "emailChangeSuccess": "E-mail alterado com sucesso!",
       "emailBindFailed": "Falha ao vincular o e-mail ou link expirado. Solicite novamente.",
       "emailGoProfile": "Voltar ao perfil",
       "emailVerifying": "Verificando...",
-      "requestFailed": "Falha na solicitação",
       "passwordReset": "Redefinir",
       "passwordBindAction": "Vincular senha",
       "recaptchaFailed": "A verificação do reCAPTCHA falhou. Tente novamente mais tarde.",
@@ -396,7 +389,6 @@
       "badge": "Feedback",
       "title": "Feedback",
       "subtitle": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
-      "intro": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
       "signedInAs": "Será enviado como {name}",
       "nickname": "Apelido / conta do RiceCall",
       "version": "Versão que você está usando",

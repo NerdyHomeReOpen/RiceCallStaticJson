@@ -150,7 +150,6 @@
       "emptyDesc": "此公告目前沒有可顯示的內容。",
       "notFoundDesc": "您所查看的公告不存在或已被移除，請返回列表查看最新公告。",
       "gotoLink": "前往相關連結",
-      "untitled": "公告 {number}",
       "badge": "公告",
       "readMore": "查看更多",
       "preview": "預覽：{title}",
@@ -198,7 +197,6 @@
       "submitting": "註冊中...",
       "errors": {
         "passwordNotMatch": "兩次輸入的密碼不一致",
-        "registerFailed": "註冊失敗",
         "networkError": "網路或伺服器異常，請稍後重試",
         "invalidEmail": "電子郵件格式不正確"
       }
@@ -215,8 +213,6 @@
       "submitting": "登入中...",
       "forgetPassword": "忘記密碼",
       "errors": {
-        "loginFailed": "登入失敗，請再試一次",
-        "networkError": "網路或伺服器異常，請稍後重試",
         "invalid-account-or-password": "帳號或密碼不正確"
       }
     },
@@ -252,7 +248,6 @@
       "about": "關於我",
       "displayId": "使用者名稱",
       "email": "信箱",
-      "error": "取得個人檔案失敗",
       "permission": "權限",
       "uploadCancel": "取消",
       "uploadApplyNoCrop": "不裁切直接套用",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "驗證信箱",
       "emailBindTitle": "綁定信箱",
       "emailChangeTitle": "修改信箱",
-      "emailSendSuccess": "發送成功！請至信箱點擊完成綁定。",
       "emailPageSubmit": "送出",
       "emailChangeSuccess": "修改信箱成功！",
       "emailBindFailed": "綁定失敗或連結已失效，請重新請求綁定連結",
       "emailGoProfile": "返回個人檔案",
       "emailVerifying": "驗證中...",
-      "requestFailed": "請求時發生錯誤",
       "passwordReset": "修改密碼",
       "passwordBindAction": "綁定密碼",
       "recaptchaFailed": "reCAPTCHA 驗證失敗，請稍後再試",
@@ -396,7 +389,6 @@
       "badge": "Feedback",
       "title": "意見回饋",
       "subtitle": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
-      "intro": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
       "signedInAs": "將以 {name} 的帳號送出",
       "nickname": "RiceCall 暱稱/帳號",
       "version": "您目前使用的版本",

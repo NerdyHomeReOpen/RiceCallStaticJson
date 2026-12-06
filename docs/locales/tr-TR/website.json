@@ -150,7 +150,6 @@
       "emptyDesc": "Bu duyuruda gösterilecek içerik yok.",
       "notFoundDesc": "Aradığınız duyuru mevcut değil veya kaldırılmış. Lütfen en son duyuruları görmek için listeye dönün.",
       "gotoLink": "İlgili bağlantıya git",
-      "untitled": "Duyuru {number}",
       "badge": "Duyuru",
       "readMore": "Daha fazla",
       "preview": "Önizleme: {title}",
@@ -198,7 +197,6 @@
       "submitting": "Kayıt yapılıyor...",
       "errors": {
         "passwordNotMatch": "Parolalar eşleşmiyor",
-        "registerFailed": "Kayıt başarısız",
         "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
         "invalidEmail": "Lütfen geçerli bir e-posta adresi girin"
       }
@@ -215,8 +213,6 @@
       "submitting": "Giriş yapılıyor...",
       "forgetPassword": "Şifremi unuttum",
       "errors": {
-        "loginFailed": "Giriş başarısız, lütfen tekrar deneyin",
-        "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
         "invalid-account-or-password": "Yanlış kullanıcı adı veya şifre"
       }
     },
@@ -252,7 +248,6 @@
       "about": "Hakkında",
       "displayId": "Kullanıcı Adı",
       "email": "E-posta",
-      "error": "Profil alınamadı",
       "permission": "İzin",
       "uploadCancel": "İptal",
       "uploadApplyNoCrop": "Kırpmadan uygula",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "E-postayı doğrula",
       "emailBindTitle": "E-postayı bağla",
       "emailChangeTitle": "E-postayı değiştir",
-      "emailSendSuccess": "Başarılı! Doğrulamayı tamamlamak için e-postanızı kontrol edin.",
       "emailPageSubmit": "Gönder",
       "emailChangeSuccess": "E-posta başarıyla değiştirildi!",
       "emailBindFailed": "E-posta bağlama başarısız veya bağlantı süresi doldu. Lütfen yeniden isteyin.",
       "emailGoProfile": "Profile dön",
       "emailVerifying": "Doğrulanıyor...",
-      "requestFailed": "İstek başarısız",
       "passwordReset": "Sıfırla",
       "passwordBindAction": "Parolayı bağla",
       "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin.",
@@ -396,7 +389,6 @@
       "badge": "Geri bildirim",
       "title": "Geri Bildirim",
       "subtitle": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
-      "intro": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
       "signedInAs": "{name} hesabıyla gönderilecek",
       "nickname": "RiceCall takma adı / hesabı",
       "version": "Kullandığınız sürüm",
