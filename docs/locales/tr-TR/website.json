@@ -15,7 +15,8 @@
       "tooMany": "En fazla {count} dosya ekleyebilirsiniz",
       "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
       "invalidType": "Bu dosya türü desteklenmiyor"
-    }
+    },
+    "ok": "Tamam"
   },
   "footer": {
     "partners": "Ortaklar",
@@ -295,7 +296,8 @@
         "createdAt": "Oluşturulma tarihi",
         "notice": "Grup bildirimi",
         "wealth": "Varlık"
-      }
+      },
+      "birthDateInvalid": "Geçersiz doğum tarihi"
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",
@@ -357,6 +359,7 @@
       "lastUpdated": "Son güncelleme"
     },
     "report": {
+      "badge": "Şikayetler",
       "title": "Şikayet",
       "subtitle": "Topluluk kurallarını ihlal eden bir kullanıcı veya grup görürseniz bize bildirin. Moderasyon ekibi en kısa sürede inceleyecek ve şikayetinizi gizli tutacaktır.",
       "loginRequired": "Şikayette bulunmak için lütfen önce giriş yapın.",
@@ -392,7 +395,8 @@
     "feedback": {
       "badge": "Geri bildirim",
       "title": "Geri Bildirim",
-      "intro": "RiceCall'ı kullandığınız için teşekkür ederiz. Uygulamayla ilgili bir öneriniz veya sorunuz varsa bu formdan iletebilirsiniz.\nGönderdikten sonra lütfen yanıtı sabırla bekleyin. Yanıt beklenenden uzun sürerse geliştiricilere doğrudan mesaj atmayı deneyebilirsiniz.\nLütfen kibar olun ve saygılı bir dil kullanın. İş birliğiniz için teşekkür ederiz.\nGeliştirici iletişim bilgileri: Whydog: whydog (RiceCall), whydog (Discord)",
+      "subtitle": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
+      "intro": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
       "signedInAs": "{name} hesabıyla gönderilecek",
       "nickname": "RiceCall takma adı / hesabı",
       "version": "Kullandığınız sürüm",
@@ -486,6 +490,10 @@
       },
       "subtitle": "Daha iyi bir deneyim ve daha fazla ayrıcalık için VIP olun",
       "title": "VIP Üyelik Sistemi"
+    },
+    "status": {
+      "badge": "Durum",
+      "title": "Sunucu durumu"
     }
   },
   "site": {

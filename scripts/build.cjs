@@ -8,6 +8,9 @@ const DIST = path.join(ROOT, 'dist');
 const TMP = path.join(ROOT, 'dist.tmp');
 const OLD = path.join(ROOT, 'dist.old');
 
+// Cloudflare Pages reads _headers. App and Show read the translations cross-origin, so every file needs the CORS header.
+const PAGES_HEADERS = ['/*', '  Access-Control-Allow-Origin: *', '  Cache-Control: public, max-age=600', ''].join('\n');
+
 function sha256(buf) {
   return crypto.createHash('sha256').update(buf).digest('hex');
 }
@@ -91,6 +94,7 @@ function main() {
   };
 
   fs.writeFileSync(path.join(TMP, 'manifest.json'), JSON.stringify(manifest, null, 2), 'utf8');
+  fs.writeFileSync(path.join(TMP, '_headers'), PAGES_HEADERS, 'utf8');
   rmrf(OLD);
   if (fs.existsSync(DIST)) fs.renameSync(DIST, OLD);
   fs.renameSync(TMP, DIST);

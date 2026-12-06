@@ -1,6 +1,6 @@
 # RiceCall Static JSON
 
-RiceCall 的翻譯與公開 JSON，託管在 `https://docs.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
+RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `https://docs.ricecall.com`，`dev` 在 `https://docs-dev.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
 
 ## 設定
 
@@ -10,7 +10,6 @@ RiceCall 的翻譯與公開 JSON，託管在 `https://docs.ricecall.com`。有�
 | --- | --- |
 | `docs/locales/<語系>/*.json` | 翻譯檔，`zh-TW` 是來源語系 |
 | `docs/country.json`、`docs/staff.json` | 國家清單、工作人員清單 |
-| `docs/CNAME` | 網域設定，不要刪 |
 | `crowdin.yml` | Crowdin 從 `zh-TW` 翻出其他語系的路徑設定 |
 
 ## 開發
@@ -27,7 +26,9 @@ yarn sort-json    # 只在要整理 key 順序時才跑
 
 ## 部署
 
-開 PR `dev` → `main`，用 merge commit 合併，不要勾刪除分支，否則 `dev` 會被刪掉。合進 `main` 後 `pages.yml` 約 1 分鐘把 `dist/` 部署到 GitHub Pages，**立刻影響正式站**。
+Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/build.cjs`、輸出 `dist`），只差分支與網域。合進 `dev` 約 1 分鐘部署到 `docs-dev.ricecall.com`，Dev 環境的 App、Website、Show 讀這裡，可以先測新 key。
+
+上正式站：開 PR `dev` → `main`，用 merge commit 合併，不要勾刪除分支，否則 `dev` 會被刪掉。合進 `main` 約 1 分鐘部署到 `docs.ricecall.com`，**立刻影響正式站**。
 
 - 刪除或改名 key 前，先確認正式版的 App、Website、Show 都不再讀舊 key。
 - 部署後檢查：
@@ -40,6 +41,5 @@ yarn sort-json    # 只在要整理 key 順序時才跑
   done
   ```
 
-- 剛部署完拿到舊內容是快取，最多等 10 分鐘，或在網址後加 `?t=<任意數字>`。
-- `deploy.yml` 是舊的部署流程，會一直顯示 cancelled，可以忽略。
+- 剛部署完拿到舊內容是快取（`dist/_headers` 設定 10 分鐘），最多等 10 分鐘，或在網址後加 `?t=<任意數字>`。
 - Crowdin 的 PR（分支 `l10n_main`）要確認每個檔案都落在 `docs/locales/<語系>/` 底下，也沒有刪掉正式版還在用的 key，才可以合併。

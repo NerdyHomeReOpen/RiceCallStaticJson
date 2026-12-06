@@ -15,7 +15,8 @@
       "tooMany": "Puedes adjuntar hasta {count} archivos",
       "tooLarge": "Cada archivo debe ocupar {size} MB o menos",
       "invalidType": "Este tipo de archivo no es compatible"
-    }
+    },
+    "ok": "Aceptar"
   },
   "footer": {
     "partners": "Socios",
@@ -295,7 +296,8 @@
         "createdAt": "Fecha de creación",
         "notice": "Aviso del grupo",
         "wealth": "Riqueza"
-      }
+      },
+      "birthDateInvalid": "Fecha de nacimiento no válida"
     },
     "forget": {
       "forgetTitle": "¿Has olvidado tu contraseña?",
@@ -357,6 +359,7 @@
       "lastUpdated": "Última actualización"
     },
     "report": {
+      "badge": "Reportes",
       "title": "Reportar",
       "subtitle": "Cuéntanos si encuentras un usuario o grupo que incumpla las normas de la comunidad. El equipo de moderación lo revisará lo antes posible y tu reporte será confidencial.",
       "loginRequired": "Inicia sesión antes de enviar un reporte.",
@@ -392,7 +395,8 @@
     "feedback": {
       "badge": "Comentarios",
       "title": "Comentarios y sugerencias",
-      "intro": "Gracias por usar RiceCall. Si tienes alguna sugerencia o pregunta sobre la aplicación, puedes enviarla con este formulario.\nDespués de enviarlo, espera con paciencia una respuesta. Si tarda más de lo esperado, puedes escribir directamente a los desarrolladores.\nMantén un lenguaje educado y respetuoso. Gracias por tu colaboración.\nContacto de los desarrolladores: Whydog: whydog (RiceCall), whydog (Discord)",
+      "subtitle": "¿Tienes una sugerencia o un problema con RiceCall? Cuéntanoslo. El equipo de desarrollo lee cada mensaje y responderá lo antes posible.",
+      "intro": "¿Tienes una sugerencia o un problema con RiceCall? Cuéntanoslo. El equipo de desarrollo lee cada mensaje y responderá lo antes posible.",
       "signedInAs": "Se enviará con la cuenta de {name}",
       "nickname": "Apodo / cuenta de RiceCall",
       "version": "Versión que usas",
@@ -486,6 +490,10 @@
       },
       "subtitle": "Paga para disfrutar de una mejor experiencia y de más privilegios exclusivos",
       "title": "Membresía VIP"
+    },
+    "status": {
+      "badge": "Estado",
+      "title": "Estado del servidor"
     }
   },
   "site": {
