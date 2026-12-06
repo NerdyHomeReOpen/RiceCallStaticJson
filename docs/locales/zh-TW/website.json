@@ -15,7 +15,8 @@
       "tooMany": "最多只能附上 {count} 個檔案",
       "tooLarge": "每個檔案須在 {size} MB 以內",
       "invalidType": "不支援這種檔案格式"
-    }
+    },
+    "ok": "確定"
   },
   "footer": {
     "partners": "合作夥伴",
@@ -295,7 +296,8 @@
         "createdAt": "建立時間",
         "notice": "群通知",
         "wealth": "財富"
-      }
+      },
+      "birthDateInvalid": "出生日期不正確"
     },
     "forget": {
       "forgetTitle": "忘記密碼",

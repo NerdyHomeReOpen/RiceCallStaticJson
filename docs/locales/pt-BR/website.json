@@ -15,7 +15,8 @@
       "tooMany": "Você pode anexar até {count} arquivos",
       "tooLarge": "Cada arquivo deve ter no máximo {size} MB",
       "invalidType": "Este tipo de arquivo não é suportado"
-    }
+    },
+    "ok": "OK"
   },
   "footer": {
     "partners": "Parceiros",
@@ -295,7 +296,8 @@
         "createdAt": "Criado em",
         "notice": "Aviso do grupo",
         "wealth": "Fortuna"
-      }
+      },
+      "birthDateInvalid": "Data de nascimento inválida"
     },
     "forget": {
       "forgetTitle": "Esqueci minha senha",

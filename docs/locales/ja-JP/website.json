@@ -15,7 +15,8 @@
       "tooMany": "添付できるファイルは最大 {count} 件です",
       "tooLarge": "各ファイルは {size} MB 以下にしてください",
       "invalidType": "このファイル形式には対応していません"
-    }
+    },
+    "ok": "OK"
   },
   "footer": {
     "partners": "パートナー",
@@ -295,7 +296,8 @@
         "createdAt": "作成日時",
         "notice": "グループ通知",
         "wealth": "富の値"
-      }
+      },
+      "birthDateInvalid": "生年月日が正しくありません"
     },
     "forget": {
       "forgetTitle": "パスワードを忘れた",
