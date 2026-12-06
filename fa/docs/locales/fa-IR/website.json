@@ -1,0 +1,496 @@
+{
+  "announcementCategory": {
+    "update": "به‌روزرسانی",
+    "general": "عمومی",
+    "system": "سیستم",
+    "event": "رویداد"
+  },
+  "common": {
+    "all": "همه",
+    "closePopup": "關閉彈窗",
+    "upload": {
+      "choose": "點擊選擇檔案",
+      "limit": "最多 {count} 個，每個 {size} MB 以內",
+      "remove": "移除檔案",
+      "tooMany": "最多只能附上 {count} 個檔案",
+      "tooLarge": "每個檔案須在 {size} MB 以內",
+      "invalidType": "不支援這種檔案格式"
+    }
+  },
+  "footer": {
+    "partners": "همکاران",
+    "sections": {
+      "about": "درباره",
+      "more": "بیشتر",
+      "social": "شبکه‌های اجتماعی"
+    },
+    "links": {
+      "status": "وضعیت",
+      "announcement": "اطلاعیه‌ها",
+      "contact": "تماس",
+      "privacy": "سیاست حریم خصوصی",
+      "terms": "شرایط استفاده"
+    },
+    "partnerLabel": "合作夥伴：{name}"
+  },
+  "nav": {
+    "home": "صفحه اول",
+    "announcement": "اطلاعیه‌ها",
+    "contact": "تماس",
+    "status": "وضعیت",
+    "login": "ورود",
+    "logout": "خروج",
+    "register": "ثبت‌نام",
+    "account": "حساب من",
+    "closeMenu": "بستن منو",
+    "openMenu": "منوی باز"
+  },
+  "pages": {
+    "home": {
+      "heroTitle": "فراتر از گفت‌وگوی صوتی",
+      "heroSubtitle": "همچنین جامعه‌ای سرگرم‌کننده برای بازی",
+      "download": {
+        "loading": "در حال بارگذاری...",
+        "now": "اکنون دانلود کنید",
+        "unsupported": "پلتفرم شما پشتیبانی نمی‌شود"
+      },
+      "features": {
+        "title": "ویژگی‌ها",
+        "subtitle": "قابلیت‌ها",
+        "items": {
+          "multiCall": {
+            "title": "تماس‌های گروهی",
+            "desc": "تاخیر کم و اتصال پایدار برای چند گوینده"
+          },
+          "voiceChat": {
+            "title": "گفت‌وگوی صوتی",
+            "desc": "کاهش نویز، حذف اکو و تقویت خودکار برای وضوح بیشتر"
+          },
+          "screenShare": {
+            "title": "اشتراک‌گذاری صفحه (به‌زودی)",
+            "desc": "اشتراک پنجره یا کل صفحه با کیفیت 720p/1080p"
+          },
+          "roomPerms": {
+            "title": "اتاق‌ها و مجوزها",
+            "desc": "کنترل‌های میزبان، مجوز صحبت، بی‌صدا و اخراج"
+          },
+          "crossPlatform": {
+            "title": "چندسکویی",
+            "desc": "Windows / macOS / Linux، نصب با یک کلیک"
+          },
+          "lightweight": {
+            "title": "سبک و سریع",
+            "desc": "مصرف کم CPU و حافظه، روان در حین بازی"
+          }
+        },
+        "badge": "Features"
+      },
+      "interface": {
+        "title": "صدا برای بازی ساخته شده",
+        "desc": "RiceCall صدای شفاف با تاخیر کم و تماس‌های گروهی ارائه می‌دهد",
+        "imageAlt": "تصویر رابط RiceCall",
+        "close": "بسته شدن",
+        "prev": "تصویر قبلی",
+        "next": "تصویر بعدی",
+        "toggle": "تغییر تصاویر",
+        "badge": "Interface"
+      },
+      "faq": {
+        "title": "سوالات متداول",
+        "subtitle": "سوالات متداول",
+        "items": {
+          "q1": {
+            "question": "چگونه امتیاز تجربه کسب کنم؟",
+            "answer": "تجربه بر اساس زمان آنلاین بودن محاسبه می‌شود.\nپس از ورود، هر ساعت آنلاین 1 امتیاز می‌دهد، حداکثر 24 در روز.\nکسری ساعت به محاسبه بعدی منتقل می‌شود.\nسیستم هر روز ساعت ۸:۰۰ صبح به‌روزرسانی می‌شود.\nاگر مشکلی غیرمنتظره مانع به‌روزرسانی شود، امتیازها روز بعد افزوده می‌شوند."
+          },
+          "q2": {
+            "question": "دیگران را نمی‌شنوم / دیگران صدای من را نمی‌شنوند؟",
+            "answer": "اگر صدای دیگران را نمی‌شنوید، موارد زیر را بررسی کنید:\n\n◎ مطمئن شوید هدست متصل و سالم است (از تست RiceCall استفاده کنید).\n  مسیر: RC Voice → تنظیمات → صوت → تنظیمات دستگاه\n\n◎ انتخاب دستگاه را بررسی کنید:\n  ◆ نمی‌شنوید: دستگاه خروجی را در همان صفحه تغییر دهید\n  ◆ دیگران صدای شما را نمی‌شنوند: دستگاه ورودی را در همان صفحه تغییر دهید",
+            "image": "/img/faqs/1.png"
+          },
+          "q3": {
+            "question": "آیا این RC Voice رسمیِ اصلی است؟",
+            "answer": "خیر. ما تیمی مستقل هستیم و ارتباطی با نسخه اصلی نداریم."
+          },
+          "q4": {
+            "question": "چرا گروه‌های صوتی نیست؟",
+            "answer": "هنوز گروه پیشنهادی وجود ندارد. می‌توانید برای سرگرمی به 10 یا 2000000 سر بزنید."
+          },
+          "q5": {
+            "question": "چطور VIP بگیرم؟",
+            "answer": "هنوز در دسترس نیست. در نسخه رسمی ارائه خواهد شد."
+          },
+          "q6": {
+            "question": "ارتقاء سطح چقدر طول می‌کشد؟",
+            "answer": "請在 [這裡](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) 查看。"
+          },
+          "q7": {
+            "question": "اگر بعد از ورود همچنان در حال بارگذاری بود چه کنم؟",
+            "answer": "خروج و دوباره ورود کنید. اگر زیاد رخ می‌دهد، در دیسکورد 'Issues' گزارش دهید."
+          },
+          "q8": {
+            "question": "پیام‌های خطا؟",
+            "answer": "اسکرین‌شات بگیرید و مراحل بازتولید را در دیسکورد 'Issues' توضیح دهید."
+          },
+          "q9": {
+            "question": "نمی‌توانید وارد شوید؟",
+            "answer": "از داشتن آخرین نسخه مطمئن شوید. اگر ادامه داشت، در دیسکورد گزارش کنید."
+          }
+        },
+        "badge": "FAQ"
+      }
+    },
+    "announcement": {
+      "title": "اطلاعیه‌ها",
+      "empty": "بدون اطلاعیه",
+      "error": "بارگیری اطلاعیه‌ها ناموفق بود",
+      "backToList": "بازگشت به فهرست اطلاعیه‌ها",
+      "notFound": "اطلاعیه پیدا نشد",
+      "emptyDesc": "این اطلاعیه محتوایی برای نمایش ندارد.",
+      "notFoundDesc": "اطلاعیه مورد نظر وجود ندارد یا حذف شده است. برای مشاهده آخرین اطلاعیه‌ها به فهرست برگردید.",
+      "gotoLink": "رفتن به لینک مرتبط",
+      "untitled": "公告 {number}",
+      "badge": "公告",
+      "readMore": "查看更多",
+      "preview": "預覽：{title}",
+      "noContent": "暫無內容"
+    },
+    "contact": {
+      "title": "تماس",
+      "empty": "اطلاعاتی در دسترس نیست.",
+      "jobs": {
+        "CEO": "مدیرعامل",
+        "CTO": "مدیر ارشد فنی",
+        "COO-taiwan": "COO, Taiwan",
+        "COO-russia": "COO, Russia",
+        "COO-brazil": "COO, Brazil",
+        "COO-iran": "مدیر ارشد عملیاتی ایرانی",
+        "COO-turkey": "مدیر ارشد عملیات ترکیه",
+        "COO-spain": "مدیر ارشد عملیاتی اسپانیایی",
+        "customer-service": "خدمات مشتریان",
+        "developer": "توسعه‌دهنده",
+        "machine-network": "شبکه ماشین",
+        "technical-support": "پشتیبانی فنی"
+      },
+      "badge": "Contact",
+      "error": "無法載入聯絡資訊，請稍後再試"
+    },
+    "privacy": {
+      "title": "سیاست حریم خصوصی",
+      "lastUpdated": "آخرین به‌روزرسانی"
+    },
+    "terms": {
+      "title": "شرایط استفاده",
+      "lastUpdated": "最後更新"
+    },
+    "register": {
+      "title": "ثبت‌نام",
+      "subtitle": "برای شروع استفاده از RiceCall اطلاعات زیر را تکمیل کنید.",
+      "fields": {
+        "username": "نام مستعار",
+        "account": "حساب",
+        "password": "گذرواژه",
+        "confirm": "تأیید گذرواژه",
+        "email": "ایمیل"
+      },
+      "submit": "ایجاد حساب",
+      "submitting": "در حال ثبت‌نام...",
+      "errors": {
+        "passwordNotMatch": "گذرواژه‌ها یکسان نیستند",
+        "registerFailed": "ثبت‌نام ناموفق بود",
+        "networkError": "خطای شبکه یا سرور، بعداً دوباره تلاش کنید",
+        "invalidEmail": "電子郵件格式不正確"
+      }
+    },
+    "login": {
+      "backHome": "بازگشت به خانه",
+      "title": "ورود",
+      "subtitle": "برای ادامه، اطلاعات خود را وارد کنید.",
+      "fields": {
+        "account": "ایمیل",
+        "password": "گذرواژه"
+      },
+      "submit": "ورود",
+      "submitting": "در حال ورود...",
+      "forgetPassword": "رمز عبور را فراموش کنید",
+      "errors": {
+        "loginFailed": "ورود ناموفق بود، دوباره تلاش کنید",
+        "networkError": "خطای شبکه یا سرور، بعداً دوباره تلاش کنید",
+        "invalid-account-or-password": "شماره حساب یا رمز عبور نادرست"
+      }
+    },
+    "profile": {
+      "title": "مشخصات",
+      "level": "سطح",
+      "badgesTitle": "نشان‌ها",
+      "serversTitle": "語音群",
+      "groupsTitle": "گروه‌ها",
+      "tabs": {
+        "recent": "اخیر",
+        "joined": "加入的語音群",
+        "managed": "管理的語音群"
+      },
+      "editOpen": "ویرایش",
+      "editClose": "بستن ویرایش",
+      "cancel": "انصراف",
+      "save": "ذخیره",
+      "empty": "بدون داده",
+      "noData": "بدون داده",
+      "clickChangeAvatar": "برای تغییر آواتار کلیک کنید",
+      "badgeShowTime": "نمایش تا:",
+      "permanent": "دائمی",
+      "close": "بستن",
+      "displayName": "نام نمایشی",
+      "birthDate": "تاریخ تولد",
+      "gender": "جنسیت",
+      "genderMale": "مرد",
+      "genderFemale": "زن",
+      "country": "کشور",
+      "select": "انتخاب",
+      "signature": "امضا",
+      "about": "درباره",
+      "displayId": "نام کاربری",
+      "email": "ایمیل",
+      "error": "دریافت پروفایل ناموفق بود",
+      "permission": "مجوز",
+      "uploadCancel": "انصراف",
+      "uploadApplyNoCrop": "اعمال بدون برش",
+      "uploading": "در حال بارگذاری...",
+      "uploadApply": "اعمال",
+      "uploadFailed": "بارگذاری ناموفق بود",
+      "emailTitle": "ایمیل",
+      "newEmailTitle": "ایمیل جدید",
+      "emailNotBound": "ایمیل متصل نشده",
+      "emailBound": "ایمیل متصل است",
+      "emailAction": "اتصال/تغییر ایمیل",
+      "emailBindAction": "اتصال ایمیل",
+      "emailChangeAction": "تغییر",
+      "emailInputPlaceholder": "ایمیل خود را وارد کنید",
+      "emailCode": "کد تأیید",
+      "emailSendCode": "ارسال کد",
+      "emailSending": "در حال ارسال...",
+      "emailBindConfirm": "تأیید اتصال",
+      "emailBinding": "در حال اتصال...",
+      "emailSendLink": "ارسال لینک تأیید",
+      "emailSendingLink": "در حال ارسال...",
+      "emailOld": "ایمیل فعلی",
+      "emailOldPlaceholder": "ایمیل متصل فعلی خود را وارد کنید",
+      "emailOldMismatch": "ایمیل فعلی نادرست است",
+      "emailVerifyTitle": "تأیید ایمیل",
+      "emailBindTitle": "اتصال ایمیل",
+      "emailChangeTitle": "تغییر ایمیل",
+      "emailSendSuccess": "موفقیت! برای تکمیل تأیید، ایمیل خود را بررسی کنید.",
+      "emailPageSubmit": "ارسال",
+      "emailChangeSuccess": "ایمیل با موفقیت تغییر کرد!",
+      "emailBindFailed": "اتصال ایمیل ناموفق بود یا لینک منقضی شده است. دوباره درخواست کنید.",
+      "emailGoProfile": "بازگشت به پروفایل",
+      "emailVerifying": "در حال بررسی...",
+      "requestFailed": "درخواست ناموفق بود",
+      "passwordReset": "بازنشانی",
+      "passwordBindAction": "اتصال گذرواژه",
+      "recaptchaFailed": "تأیید reCAPTCHA ناموفق بود، لطفاً بعداً دوباره امتحان کنید.",
+      "emailSuccess": "電子郵件已更新",
+      "serverModal": {
+        "announcement": "群公告",
+        "createdAt": "建立時間",
+        "notice": "群通知",
+        "wealth": "財富"
+      }
+    },
+    "forget": {
+      "forgetTitle": "رمز عبور را فراموش کنید",
+      "enterAccount": "لطفاً شماره حساب خود را وارد کنید، ما یک لینک بازنشانی رمز عبور به آدرس ایمیل شما ارسال خواهیم کرد.",
+      "account": "شماره حساب",
+      "sendEmail": "ارسال لینک بازیابی",
+      "sendingEmail": "در حال ارسال...",
+      "backLogin": "بازگشت به ورود"
+    },
+    "password": {
+      "resetTitle": "بازنشانی گذرواژه",
+      "verifyProcessing": "در حال بررسی...",
+      "verifyFailed": "بررسی ناموفق بود یا لینک منقضی شده است. دوباره درخواست کنید.",
+      "fields": {
+        "newPassword": "گذرواژه جدید",
+        "confirmPassword": "تأیید گذرواژه جدید"
+      },
+      "submit": "ارسال",
+      "submitting": "در حال ارسال...",
+      "errors": {
+        "passwordMismatch": "گذرواژه‌ها یکسان نیستند",
+        "passwordTooShort": "گذرواژه باید حداقل ۸ کاراکتر باشد"
+      }
+    },
+    "valid": {
+      "accountRequired": "حساب الزامی است",
+      "accountMinLength": "حساب باید حداقل ۴ کاراکتر باشد",
+      "accountMaxLength": "حساب باید حداکثر ۱۶ کاراکتر باشد",
+      "accountInvalidFormat": "حساب باید فقط شامل حروف انگلیسی، اعداد، زیرخط و نقطه باشد",
+      "passwordRequired": "گذرواژه الزامی است",
+      "passwordMinLength": "گذرواژه باید حداقل ۸ کاراکتر باشد",
+      "passwordMaxLength": "گذرواژه باید حداکثر ۲۰ کاراکتر باشد",
+      "passwordInvalidFormat": "گذرواژه باید فقط شامل حروف انگلیسی، اعداد و نویسه‌های ویژه باشد",
+      "usernameInvalidFormat": "نام مستعار باید فقط شامل حروف انگلیسی، اعداد و نویسه‌های ویژه باشد",
+      "usernameMinLength": "نام‌های کاربری باید حداقل ۴ کاراکتر داشته باشند.",
+      "usernameMaxLength": "نام‌های کاربری می‌توانند تا ۱۶ کاراکتر باشند.",
+      "usernameRequired": "請輸入暱稱"
+    },
+    "join": {
+      "joinTitle": "به گروه صدای ما بپیوندید",
+      "readyingOpen": "آماده شدن برای شروع RiceCall...",
+      "invalidSid": "SID نامعتبر",
+      "opening": "آغاز رایس کال...",
+      "warning": "اگر به طور خودکار به صفحه دیگری منتقل نشدید، لطفاً بررسی کنید که آیا RiceCall نصب شده است یا خیر.",
+      "tryConnect": "سعی کنید به شناسه گروه صوتی متصل شوید:",
+      "retryOpen": "RiceCall را دوباره راه‌اندازی کنید",
+      "loading": "شروع ...",
+      "unsupported": "پلتفرم شما در حال حاضر پشتیبانی نمی‌شود."
+    },
+    "notFound": {
+      "badge": "找不到頁面",
+      "title": "找不到這個頁面",
+      "description": "您要瀏覽的頁面不存在、已被移除，或是網址輸入有誤。",
+      "hint": "請檢查網址，或返回首頁重新開始。",
+      "backHome": "返回首頁"
+    },
+    "rules": {
+      "title": "平台規範",
+      "lastUpdated": "最後更新"
+    },
+    "report": {
+      "title": "舉報",
+      "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
+      "loginRequired": "請先登入再舉報。",
+      "login": "前往登入",
+      "targetType": "舉報對象",
+      "targetUser": "使用者",
+      "targetServer": "群",
+      "targetId": "對象 ID",
+      "targetIdPlaceholder": "使用者或群的 ID",
+      "targetName": "名稱",
+      "targetNotFound": "找不到這個對象，請確認 ID",
+      "reason": "原因",
+      "reasons": {
+        "harassment": "辱罵或騷擾",
+        "sexual": "色情或不當內容",
+        "scam": "詐騙",
+        "spam": "廣告或洗版",
+        "impersonation": "冒充他人",
+        "cheating": "外掛或攻擊",
+        "other": "其他"
+      },
+      "description": "詳細說明",
+      "descriptionPlaceholder": "請描述發生了什麼、在哪個頻道、大約什麼時間",
+      "screenshots": "截圖（選填）",
+      "submit": "送出舉報",
+      "submitting": "送出中…",
+      "success": "已收到你的舉報，感謝協助維護 RiceCall。",
+      "submitAnother": "再舉報一筆",
+      "requiredField": "請填寫「{field}」",
+      "submitError": "送出失敗，請稍後再試",
+      "rulesLink": "查看平台規範"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "意見回饋",
+      "intro": "感謝你使用 RiceCall，如果對於本程式有任何建議或問題，可以在這個表單中提出。\n提交後請耐心等待回覆。如較久無人回覆，可以嘗試主動私訊開發者。\n請保持禮貌與文明用語，感謝您的合作。\n開發者聯絡方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "將以 {name} 的帳號送出",
+      "nickname": "RiceCall 暱稱/帳號",
+      "version": "您目前使用的版本",
+      "versionPlaceholder": "例如：RiceCall 0.X.X、網頁版",
+      "content": "回饋內容",
+      "contentPlaceholder": "請描述你的建議或遇到的問題",
+      "attachments": "附件（選填）",
+      "contactConsent": "你是否接受我們聯絡你？",
+      "contactYes": "接受",
+      "contactNo": "不需要",
+      "contact": "聯絡方式",
+      "contactPlaceholder": "例如：RiceCall ID、Discord",
+      "submit": "送出",
+      "submitting": "送出中…",
+      "successTitle": "感謝你的回饋！",
+      "successMessage": "我們已收到你的回饋，會盡快處理。",
+      "submitAnother": "再送一筆",
+      "submitError": "送出失敗，請稍後再試",
+      "requiredField": "請填寫「{field}」"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "省10%",
+          "yearly": "最划算"
+        },
+        "buyNow": "立即購買",
+        "monthly": "月度",
+        "per3Months": "每3個月",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "quarterly": "季度",
+        "yearly": "年度"
+      },
+      "faq": {
+        "title": "常見問題"
+      },
+      "growth": {
+        "calculationTitle": "VIP成長值計算方式",
+        "dailyValues": {
+          "monthly": "月度VIP",
+          "quarterly": "季度VIP",
+          "yearly": "年度VIP"
+        },
+        "formula": {
+          "dailyGrowth": "每日成長值",
+          "eventBonus": "活動贈送成長值",
+          "usageDays": "VIP使用天數",
+          "vipGrowth": "VIP成長值"
+        },
+        "points": "V點",
+        "subtitle": "成長值越高，VIP等級越高，特權就越高！",
+        "title": "VIP成長體系"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "專屬名片",
+          "exclusivePopup": "專屬彈窗",
+          "friendLimit": "好友人數上限",
+          "rcPoints": "RC等級積分加倍",
+          "redName": "頻道列表暱稱紅名",
+          "vipBadge": "專屬VIP標識",
+          "voiceGroupLimit": "建立語音群上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特權",
+        "title": "會員特權顯示",
+        "unlimited": "無上限",
+        "voiceGroupExtra": {
+          "vip4": "多建8個語音群",
+          "vip5": "多建10個語音群"
+        }
+      },
+      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "title": "VIP 會員系統"
+    }
+  },
+  "site": {
+    "title": "RiceCall - پلتفرم چت صوتی جالب",
+    "description": "فراتر از گفت‌وگوی صوتی همچنین جامعه‌ای سرگرم‌کننده برای بازی",
+    "keywords": "صدای RC، RaidCall, RC, RiceCall، دانلود وب‌سایت رسمی RC، نرم‌افزار RC، نرم‌افزار صوتی، چت صوتی، صدای گیلد، مدیریت تیم، چت تیمی، صدای سیاه‌چال، چت صوتی چند نفره، چت صوتی، صدای تیم، صدای بازی، کارائوکه آنلاین، کارائوکه آنلاین، گیلد بازی، آموزش آنلاین"
+  }
+}

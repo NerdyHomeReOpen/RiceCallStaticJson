@@ -1,0 +1,496 @@
+{
+  "announcementCategory": {
+    "update": "Update",
+    "general": "General",
+    "system": "System",
+    "event": "Event"
+  },
+  "common": {
+    "all": "All",
+    "closePopup": "關閉彈窗",
+    "upload": {
+      "choose": "點擊選擇檔案",
+      "limit": "最多 {count} 個，每個 {size} MB 以內",
+      "remove": "移除檔案",
+      "tooMany": "最多只能附上 {count} 個檔案",
+      "tooLarge": "每個檔案須在 {size} MB 以內",
+      "invalidType": "不支援這種檔案格式"
+    }
+  },
+  "footer": {
+    "partners": "Partners",
+    "sections": {
+      "about": "About",
+      "more": "More",
+      "social": "Social"
+    },
+    "links": {
+      "status": "Status",
+      "announcement": "Announcements",
+      "contact": "Contact",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "partnerLabel": "合作夥伴：{name}"
+  },
+  "nav": {
+    "home": "Home",
+    "announcement": "Announcements",
+    "contact": "Contact",
+    "status": "Status",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "account": "My Account",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu"
+  },
+  "pages": {
+    "home": {
+      "heroTitle": "More than voice chat",
+      "heroSubtitle": "It's also a fun gaming community",
+      "download": {
+        "loading": "Loading...",
+        "now": "Download now",
+        "unsupported": "Your platform is not supported"
+      },
+      "features": {
+        "title": "Features",
+        "subtitle": "Capabilities",
+        "items": {
+          "multiCall": {
+            "title": "Group calls",
+            "desc": "Low latency and stable connections for multiple speakers"
+          },
+          "voiceChat": {
+            "title": "Voice chat",
+            "desc": "Noise reduction, echo cancellation, and auto gain for clarity"
+          },
+          "screenShare": {
+            "title": "Screen sharing (coming soon)",
+            "desc": "Share window or entire screen at 720p/1080p"
+          },
+          "roomPerms": {
+            "title": "Rooms & permissions",
+            "desc": "Host controls, speaking permissions, mute and kick"
+          },
+          "crossPlatform": {
+            "title": "Cross-platform",
+            "desc": "Windows / macOS / Linux, one-click install"
+          },
+          "lightweight": {
+            "title": "Lightweight & fast",
+            "desc": "Low CPU and memory usage, smooth in-game"
+          }
+        },
+        "badge": "Features"
+      },
+      "interface": {
+        "title": "Voice built for gaming",
+        "desc": "RiceCall provides low-latency, clear audio and group calls",
+        "imageAlt": "RiceCall interface screenshot",
+        "close": "Close",
+        "prev": "Previous picture",
+        "next": "Next picture",
+        "toggle": "Switch images",
+        "badge": "Interface"
+      },
+      "faq": {
+        "title": "FAQs",
+        "subtitle": "FAQs",
+        "items": {
+          "q1": {
+            "question": "How do I gain experience points?",
+            "answer": "Experience is based on online time.\nAfter logging in, each hour online grants 1 point, up to 24 per day.\nPartial hours accumulate to the next calculation.\nThe system updates daily at 8:00 AM.\nIf an unexpected issue prevents the update, points will be added on the next day."
+          },
+          "q2": {
+            "question": "Can't hear others / others can't hear me?",
+            "answer": "If you can't hear others, check:\n\n◎ Ensure the headset is connected and working (use RiceCall's test).\n  Path: RC Voice → Settings → Audio → Device Settings\n\n◎ Verify device selection:\n  ◆ Can't hear: adjust output device in the same page\n  ◆ Others can't hear you: adjust input device in the same page",
+            "image": "/img/faqs/1.png"
+          },
+          "q3": {
+            "question": "Is this the original RC Voice official?",
+            "answer": "No. We are an independent team with no affiliation to the original."
+          },
+          "q4": {
+            "question": "Why no voice groups?",
+            "answer": "No recommended groups yet. You can visit 10 or 2000000 for fun."
+          },
+          "q5": {
+            "question": "How to get VIP?",
+            "answer": "Not available yet. It will be offered in the official release."
+          },
+          "q6": {
+            "question": "How long to level up?",
+            "answer": "請在 [這裡](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) 查看。"
+          },
+          "q7": {
+            "question": "What if it keeps loading after login?",
+            "answer": "Log out and log in again. If frequent, report in Discord 'Issues'."
+          },
+          "q8": {
+            "question": "Error popups?",
+            "answer": "Screenshot and describe steps to reproduce in Discord 'Issues'."
+          },
+          "q9": {
+            "question": "Can't log in?",
+            "answer": "Ensure you have the latest version. If it persists, report in Discord."
+          }
+        },
+        "badge": "FAQ"
+      }
+    },
+    "announcement": {
+      "title": "Announcements",
+      "empty": "No announcements",
+      "error": "Failed to load announcements",
+      "backToList": "Back to announcement list",
+      "notFound": "Announcement not found",
+      "emptyDesc": "This announcement has no content to display.",
+      "notFoundDesc": "The announcement you are looking for does not exist or has been removed. Please return to the list to view the latest announcements.",
+      "gotoLink": "Go to related link",
+      "untitled": "公告 {number}",
+      "badge": "公告",
+      "readMore": "查看更多",
+      "preview": "預覽：{title}",
+      "noContent": "暫無內容"
+    },
+    "contact": {
+      "title": "Contact",
+      "empty": "No information available.",
+      "jobs": {
+        "CEO": "CEO",
+        "CTO": "CTO",
+        "COO-taiwan": "COO, Taiwan",
+        "COO-russia": "COO, Russia",
+        "COO-brazil": "COO, Brazil",
+        "COO-iran": "Iranian Chief Operating Officer",
+        "COO-turkey": "Turkish Chief Operating Officer",
+        "COO-spain": "Spanish Chief Operating Officer",
+        "customer-service": "Customer Service",
+        "developer": "Developer",
+        "machine-network": "Machine Network",
+        "technical-support": "Technical Support"
+      },
+      "badge": "Contact",
+      "error": "無法載入聯絡資訊，請稍後再試"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated"
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "lastUpdated": "最後更新"
+    },
+    "register": {
+      "title": "Register",
+      "subtitle": "Fill in the information below to start using RiceCall.",
+      "fields": {
+        "username": "Nickname",
+        "account": "Account",
+        "password": "Password",
+        "confirm": "Confirm password",
+        "email": "Email"
+      },
+      "submit": "Create account",
+      "submitting": "Registering...",
+      "errors": {
+        "passwordNotMatch": "Passwords do not match",
+        "registerFailed": "Registration failed",
+        "networkError": "Network or server error, please try again later",
+        "invalidEmail": "電子郵件格式不正確"
+      }
+    },
+    "login": {
+      "backHome": "Back to Home",
+      "title": "Login",
+      "subtitle": "Enter your details to continue.",
+      "fields": {
+        "account": "Email",
+        "password": "Password"
+      },
+      "submit": "Log in",
+      "submitting": "Logging in...",
+      "forgetPassword": "Forget the password",
+      "errors": {
+        "loginFailed": "Login failed, please try again",
+        "networkError": "Network or server error, please try again later",
+        "invalid-account-or-password": "Invalid username or password"
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "level": "Level",
+      "badgesTitle": "Badges",
+      "serversTitle": "語音群",
+      "groupsTitle": "Groups",
+      "tabs": {
+        "recent": "Recent",
+        "joined": "加入的語音群",
+        "managed": "管理的語音群"
+      },
+      "editOpen": "Edit",
+      "editClose": "Close Edit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "empty": "No data",
+      "noData": "No data",
+      "clickChangeAvatar": "Click to change avatar",
+      "badgeShowTime": "Show to:",
+      "permanent": "Permanent",
+      "close": "Close",
+      "displayName": "Display Name",
+      "birthDate": "Birth Date",
+      "gender": "Gender",
+      "genderMale": "Male",
+      "genderFemale": "Female",
+      "country": "Country",
+      "select": "Select",
+      "signature": "Signature",
+      "about": "About",
+      "displayId": "User Name",
+      "email": "Email",
+      "error": "Failed to get profile",
+      "permission": "Permission",
+      "uploadCancel": "Cancel",
+      "uploadApplyNoCrop": "Apply without cropping",
+      "uploading": "Uploading...",
+      "uploadApply": "Apply",
+      "uploadFailed": "Upload failed",
+      "emailTitle": "Email",
+      "newEmailTitle": "New email",
+      "emailNotBound": "Email not bound",
+      "emailBound": "Email bound",
+      "emailAction": "Bind/Change email",
+      "emailBindAction": "Bind email",
+      "emailChangeAction": "Change",
+      "emailInputPlaceholder": "Enter your email",
+      "emailCode": "Verification code",
+      "emailSendCode": "Send code",
+      "emailSending": "Sending...",
+      "emailBindConfirm": "Confirm bind",
+      "emailBinding": "Binding...",
+      "emailSendLink": "Send verification link",
+      "emailSendingLink": "Sending...",
+      "emailOld": "Current email",
+      "emailOldPlaceholder": "Enter your currently bound email",
+      "emailOldMismatch": "Current email is incorrect",
+      "emailVerifyTitle": "Verify Email",
+      "emailBindTitle": "Bind Email",
+      "emailChangeTitle": "Change Email",
+      "emailSendSuccess": "Success! Please check your email to complete the verification.",
+      "emailPageSubmit": "Submit",
+      "emailChangeSuccess": "Email changed successfully!",
+      "emailBindFailed": "Email bound failed or link expired. Please request again.",
+      "emailGoProfile": "Back to Profile",
+      "emailVerifying": "Verifying...",
+      "requestFailed": "Request failed",
+      "passwordReset": "Reset",
+      "passwordBindAction": "Bind Password",
+      "recaptchaFailed": "reCAPTCHA verification failed, please try again later.",
+      "emailSuccess": "電子郵件已更新",
+      "serverModal": {
+        "announcement": "群公告",
+        "createdAt": "建立時間",
+        "notice": "群通知",
+        "wealth": "財富"
+      }
+    },
+    "forget": {
+      "forgetTitle": "Forget the password",
+      "enterAccount": "Please enter your account number, and we will send a password reset link to your linked email address.",
+      "account": "Account number",
+      "sendEmail": "Send Reset Link",
+      "sendingEmail": "link",
+      "backLogin": "Return to Login"
+    },
+    "password": {
+      "resetTitle": "Reset Password",
+      "verifyProcessing": "Verifying...",
+      "verifyFailed": "Verification failed or link expired. Please request again.",
+      "fields": {
+        "newPassword": "New password",
+        "confirmPassword": "Confirm new password"
+      },
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "errors": {
+        "passwordMismatch": "Passwords do not match",
+        "passwordTooShort": "Password must be at least 8 characters"
+      }
+    },
+    "valid": {
+      "accountRequired": "Account is required",
+      "accountMinLength": "Account must be at least 4 characters",
+      "accountMaxLength": "Account must be at most 16 characters",
+      "accountInvalidFormat": "Account must contain only English, numbers, underscores, and dots",
+      "passwordRequired": "Password is required",
+      "passwordMinLength": "Password must be at least 8 characters",
+      "passwordMaxLength": "Password must be at most 20 characters",
+      "passwordInvalidFormat": "Password must contain only English, numbers, and special characters",
+      "usernameInvalidFormat": "Nicknames can only contain Chinese characters, English letters, and numbers.",
+      "usernameMinLength": "Usernames must be at least 4 characters long.",
+      "usernameMaxLength": "Usernames must be at least 4 characters long....",
+      "usernameRequired": "請輸入暱稱"
+    },
+    "join": {
+      "joinTitle": "Join the voice group",
+      "readyingOpen": "Preparing to start RiceCall...",
+      "invalidSid": "Invalid SID",
+      "opening": "Initiating RiceCall...",
+      "warning": "If you are not automatically redirected, please check if RiceCall is installed.",
+      "tryConnect": "Try connecting to the voice group ID:",
+      "retryOpen": "Try restarting RiceCall",
+      "loading": "Starting...",
+      "unsupported": "Your platform is currently unsupported."
+    },
+    "notFound": {
+      "badge": "找不到頁面",
+      "title": "找不到這個頁面",
+      "description": "您要瀏覽的頁面不存在、已被移除，或是網址輸入有誤。",
+      "hint": "請檢查網址，或返回首頁重新開始。",
+      "backHome": "返回首頁"
+    },
+    "rules": {
+      "title": "平台規範",
+      "lastUpdated": "最後更新"
+    },
+    "report": {
+      "title": "舉報",
+      "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
+      "loginRequired": "請先登入再舉報。",
+      "login": "前往登入",
+      "targetType": "舉報對象",
+      "targetUser": "使用者",
+      "targetServer": "群",
+      "targetId": "對象 ID",
+      "targetIdPlaceholder": "使用者或群的 ID",
+      "targetName": "名稱",
+      "targetNotFound": "找不到這個對象，請確認 ID",
+      "reason": "原因",
+      "reasons": {
+        "harassment": "辱罵或騷擾",
+        "sexual": "色情或不當內容",
+        "scam": "詐騙",
+        "spam": "廣告或洗版",
+        "impersonation": "冒充他人",
+        "cheating": "外掛或攻擊",
+        "other": "其他"
+      },
+      "description": "詳細說明",
+      "descriptionPlaceholder": "請描述發生了什麼、在哪個頻道、大約什麼時間",
+      "screenshots": "截圖（選填）",
+      "submit": "送出舉報",
+      "submitting": "送出中…",
+      "success": "已收到你的舉報，感謝協助維護 RiceCall。",
+      "submitAnother": "再舉報一筆",
+      "requiredField": "請填寫「{field}」",
+      "submitError": "送出失敗，請稍後再試",
+      "rulesLink": "查看平台規範"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "意見回饋",
+      "intro": "感謝你使用 RiceCall，如果對於本程式有任何建議或問題，可以在這個表單中提出。\n提交後請耐心等待回覆。如較久無人回覆，可以嘗試主動私訊開發者。\n請保持禮貌與文明用語，感謝您的合作。\n開發者聯絡方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "將以 {name} 的帳號送出",
+      "nickname": "RiceCall 暱稱/帳號",
+      "version": "您目前使用的版本",
+      "versionPlaceholder": "例如：RiceCall 0.X.X、網頁版",
+      "content": "回饋內容",
+      "contentPlaceholder": "請描述你的建議或遇到的問題",
+      "attachments": "附件（選填）",
+      "contactConsent": "你是否接受我們聯絡你？",
+      "contactYes": "接受",
+      "contactNo": "不需要",
+      "contact": "聯絡方式",
+      "contactPlaceholder": "例如：RiceCall ID、Discord",
+      "submit": "送出",
+      "submitting": "送出中…",
+      "successTitle": "感謝你的回饋！",
+      "successMessage": "我們已收到你的回饋，會盡快處理。",
+      "submitAnother": "再送一筆",
+      "submitError": "送出失敗，請稍後再試",
+      "requiredField": "請填寫「{field}」"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "省10%",
+          "yearly": "最划算"
+        },
+        "buyNow": "立即購買",
+        "monthly": "月度",
+        "per3Months": "每3個月",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "quarterly": "季度",
+        "yearly": "年度"
+      },
+      "faq": {
+        "title": "常見問題"
+      },
+      "growth": {
+        "calculationTitle": "VIP成長值計算方式",
+        "dailyValues": {
+          "monthly": "月度VIP",
+          "quarterly": "季度VIP",
+          "yearly": "年度VIP"
+        },
+        "formula": {
+          "dailyGrowth": "每日成長值",
+          "eventBonus": "活動贈送成長值",
+          "usageDays": "VIP使用天數",
+          "vipGrowth": "VIP成長值"
+        },
+        "points": "V點",
+        "subtitle": "成長值越高，VIP等級越高，特權就越高！",
+        "title": "VIP成長體系"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "專屬名片",
+          "exclusivePopup": "專屬彈窗",
+          "friendLimit": "好友人數上限",
+          "rcPoints": "RC等級積分加倍",
+          "redName": "頻道列表暱稱紅名",
+          "vipBadge": "專屬VIP標識",
+          "voiceGroupLimit": "建立語音群上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特權",
+        "title": "會員特權顯示",
+        "unlimited": "無上限",
+        "voiceGroupExtra": {
+          "vip4": "多建8個語音群",
+          "vip5": "多建10個語音群"
+        }
+      },
+      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "title": "VIP 會員系統"
+    }
+  },
+  "site": {
+    "title": "RiceCall - voice chat platform",
+    "description": "RiceCall is more than just a voice chat; it's also a fun gaming community.",
+    "keywords": "RC Voice, RiceCall, RC Voice Download, RC Software, Voice Software, Voice Chat, Guild Voice, Team Management, Team Chat, Dungeon Voice, Multi-person Voice Chat, Voice Chat, Team Voice, Game Voice, Online Karaoke, Online Network Karaoke, Game Guild, Online Education, RaidCall, РК, RC, download RaidCall, download RC"
+  }
+}
