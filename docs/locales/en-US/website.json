@@ -150,7 +150,6 @@
       "emptyDesc": "This announcement has no content to display.",
       "notFoundDesc": "The announcement you are looking for does not exist or has been removed. Please return to the list to view the latest announcements.",
       "gotoLink": "Go to related link",
-      "untitled": "Announcement {number}",
       "badge": "Announcement",
       "readMore": "More",
       "preview": "Preview: {title}",
@@ -198,7 +197,6 @@
       "submitting": "Registering...",
       "errors": {
         "passwordNotMatch": "Passwords do not match",
-        "registerFailed": "Registration failed",
         "networkError": "Network or server error, please try again later",
         "invalidEmail": "Please enter a valid email address"
       }
@@ -215,8 +213,6 @@
       "submitting": "Logging in...",
       "forgetPassword": "Forget the password",
       "errors": {
-        "loginFailed": "Login failed, please try again",
-        "networkError": "Network or server error, please try again later",
         "invalid-account-or-password": "Invalid username or password"
       }
     },
@@ -252,7 +248,6 @@
       "about": "About",
       "displayId": "User name",
       "email": "Email",
-      "error": "Failed to get profile",
       "permission": "Permission",
       "uploadCancel": "Cancel",
       "uploadApplyNoCrop": "Apply without cropping",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "Verify email",
       "emailBindTitle": "Bind email",
       "emailChangeTitle": "Change email",
-      "emailSendSuccess": "Success! Please check your email to complete the verification.",
       "emailPageSubmit": "Submit",
       "emailChangeSuccess": "Email changed successfully!",
       "emailBindFailed": "Email bound failed or link expired. Please request again.",
       "emailGoProfile": "Back to profile",
       "emailVerifying": "Verifying...",
-      "requestFailed": "Request failed",
       "passwordReset": "Change password",
       "passwordBindAction": "Bind password",
       "recaptchaFailed": "reCAPTCHA verification failed, please try again later.",
@@ -396,7 +389,6 @@
       "badge": "Feedback",
       "title": "Feedback",
       "subtitle": "Have a suggestion or ran into a problem with RiceCall? Let us know. The development team reads every message and will reply as soon as possible.",
-      "intro": "Have a suggestion or ran into a problem with RiceCall? Let us know. The development team reads every message and will reply as soon as possible.",
       "signedInAs": "Sending as {name}",
       "nickname": "RiceCall nickname / account",
       "version": "Version you are using",

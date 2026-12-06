@@ -150,7 +150,6 @@
       "emptyDesc": "此公告目前没有可显示的内容。",
       "notFoundDesc": "您所查看的公告不存在或已被移除，请返回列表查看最新公告。",
       "gotoLink": "前往相关链接",
-      "untitled": "公告 {number}",
       "badge": "公告",
       "readMore": "查看更多",
       "preview": "预览：{title}",
@@ -198,7 +197,6 @@
       "submitting": "注册中...",
       "errors": {
         "passwordNotMatch": "两次输入的密码不一致",
-        "registerFailed": "注册失败",
         "networkError": "网络或服务器异常，请稍后重试",
         "invalidEmail": "邮箱格式不正确"
       }
@@ -215,8 +213,6 @@
       "submitting": "登录中...",
       "forgetPassword": "忘记密码",
       "errors": {
-        "loginFailed": "登录失败，请再试一次",
-        "networkError": "网络或服务器异常，请稍后重试",
         "invalid-account-or-password": "账号或密码不正确"
       }
     },
@@ -252,7 +248,6 @@
       "about": "关于我",
       "displayId": "用户名",
       "email": "邮箱",
-      "error": "获取个人资料失败",
       "permission": "权限",
       "uploadCancel": "取消",
       "uploadApplyNoCrop": "不裁切直接应用",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "验证邮箱",
       "emailBindTitle": "绑定邮箱",
       "emailChangeTitle": "修改邮箱",
-      "emailSendSuccess": "发送成功！请至邮箱点击完成绑定。",
       "emailPageSubmit": "提交",
       "emailChangeSuccess": "修改邮箱成功！",
       "emailBindFailed": "绑定失败或链接已失效，请重新请求绑定链接",
       "emailGoProfile": "返回个人资料",
       "emailVerifying": "验证中...",
-      "requestFailed": "请求时发生错误",
       "passwordReset": "修改密码",
       "passwordBindAction": "绑定密码",
       "recaptchaFailed": "reCAPTCHA 验证失败，请稍后再试",
@@ -396,7 +389,6 @@
       "badge": "Feedback",
       "title": "意见反馈",
       "subtitle": "对 RiceCall 有任何建议或遇到问题，请告诉我们。开发团队会逐一查看，并尽快回复。",
-      "intro": "对 RiceCall 有任何建议或遇到问题，请告诉我们。开发团队会逐一查看，并尽快回复。",
       "signedInAs": "将以 {name} 的账号提交",
       "nickname": "RiceCall 昵称/账号",
       "version": "您当前使用的版本",

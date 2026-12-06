@@ -150,7 +150,6 @@
       "emptyDesc": "Este anuncio no tiene contenido para mostrar.",
       "notFoundDesc": "El anuncio que buscas no existe o ha sido eliminado. Vuelve a la lista para ver los últimos anuncios.",
       "gotoLink": "Ir al enlace relacionado",
-      "untitled": "Anuncio {number}",
       "badge": "Anuncio",
       "readMore": "Ver más",
       "preview": "Vista previa: {title}",
@@ -198,7 +197,6 @@
       "submitting": "Registrando...",
       "errors": {
         "passwordNotMatch": "Las contraseñas no coinciden",
-        "registerFailed": "Error de registro",
         "networkError": "Error de red o servidor, inténtalo de nuevo más tarde",
         "invalidEmail": "Introduce un correo electrónico válido"
       }
@@ -215,8 +213,6 @@
       "submitting": "Iniciando sesión...",
       "forgetPassword": "¿Has olvidado tu contraseña?",
       "errors": {
-        "loginFailed": "Inicio de sesión fallido, inténtalo de nuevo",
-        "networkError": "Error de red o servidor, inténtalo de nuevo más tarde",
         "invalid-account-or-password": "Nombre de usuario o contraseña incorrectos"
       }
     },
@@ -252,7 +248,6 @@
       "about": "Acerca de",
       "displayId": "Nombre de usuario",
       "email": "Correo electrónico",
-      "error": "Error al obtener el perfil",
       "permission": "Permiso",
       "uploadCancel": "Cancelar",
       "uploadApplyNoCrop": "Aplicar sin recortar",
@@ -280,13 +275,11 @@
       "emailVerifyTitle": "Verificar correo",
       "emailBindTitle": "Vincular correo",
       "emailChangeTitle": "Cambiar correo",
-      "emailSendSuccess": "¡Éxito! Revisa tu correo para completar la verificación.",
       "emailPageSubmit": "Enviar",
       "emailChangeSuccess": "¡Correo cambiado con éxito!",
       "emailBindFailed": "Fallo al vincular el correo o enlace caducado. Solicítalo de nuevo.",
       "emailGoProfile": "Volver al perfil",
       "emailVerifying": "Verificando...",
-      "requestFailed": "Solicitud fallida",
       "passwordReset": "Restablecer",
       "passwordBindAction": "Vincular contraseña",
       "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde.",
@@ -396,7 +389,6 @@
       "badge": "Comentarios",
       "title": "Comentarios y sugerencias",
       "subtitle": "¿Tienes una sugerencia o un problema con RiceCall? Cuéntanoslo. El equipo de desarrollo lee cada mensaje y responderá lo antes posible.",
-      "intro": "¿Tienes una sugerencia o un problema con RiceCall? Cuéntanoslo. El equipo de desarrollo lee cada mensaje y responderá lo antes posible.",
       "signedInAs": "Se enviará con la cuenta de {name}",
       "nickname": "Apodo / cuenta de RiceCall",
       "version": "Versión que usas",
