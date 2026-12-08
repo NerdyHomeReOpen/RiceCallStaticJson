@@ -1,15 +1,15 @@
 {
-  "ui.loading": "Загрузка…",
-  "ui.flowerCooldownPrefix": "Восстановление",
-  "ui.heartCooldownTip": "Сердце восстановится через {time}",
-  "ui.heart": "Сердце",
   "ui.flower": "Роза",
+  "ui.flowerCooldownPrefix": "Восстановление",
+  "ui.giftFailedTip": "Не удалось отправить подарок, попробуйте позже",
   "ui.gifted": "подарил(а)",
-  "ui.to": "для",
-  "ui.settingsTitle": "Настройки",
-  "ui.settingsEffects": "Эффекты цветов",
-  "ui.settingsGiftLog": "История подарков",
+  "ui.heart": "Сердце",
+  "ui.heartCooldownTip": "Сердце восстановится через {time}",
+  "ui.loading": "Загрузка…",
   "ui.noAnchorTip": "У микрофона никого нет",
   "ui.noFlowersTip": "Розы закончились, дождитесь восстановления",
-  "ui.giftFailedTip": "Не удалось отправить подарок, попробуйте позже"
+  "ui.settingsEffects": "Эффекты цветов",
+  "ui.settingsGiftLog": "История подарков",
+  "ui.settingsTitle": "Настройки",
+  "ui.to": "для"
 }
