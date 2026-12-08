@@ -1,5 +1,53 @@
 const fs = require('fs');
 const path = require('path');
+const { isDeepStrictEqual } = require('util');
+const DEFAULT_DIR = path.resolve(__dirname, '..', 'docs', 'locales');
+
+function splitTopLevelMembers(text) {
+  const members = [];
+  let depth = 0;
+  let isInString = false;
+  let isEscaped = false;
+  let start = 0;
+
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+
+    if (isInString) {
+      if (isEscaped) {
+        isEscaped = false;
+      } else if (char === '\\') {
+        isEscaped = true;
+      } else if (char === '"') {
+        isInString = false;
+      }
+
+      continue;
+    }
+
+    if (char === '"') {
+      isInString = true;
+    } else if (char === '{' || char === '[') {
+      depth++;
+
+      if (depth === 1) {
+        start = i + 1;
+      }
+    } else if (char === '}' || char === ']') {
+      depth--;
+
+      if (depth === 0) {
+        members.push(text.slice(start, i));
+        break;
+      }
+    } else if (char === ',' && depth === 1) {
+      members.push(text.slice(start, i));
+      start = i + 1;
+    }
+  }
+
+  return members.map((member) => member.trim()).filter((member) => member !== '');
+}
 
 function sortJsonFile(filePath) {
   try {
@@ -26,17 +74,34 @@ function sortJsonFile(filePath) {
       return true;
     }
 
-    console.log(`Sorting ${filePath} (${Object.keys(jsonData).length} keys)`);
-    const sortedKeys = Object.keys(jsonData).sort();
-    const sortedData = {};
+    const members = splitTopLevelMembers(originalContent).map((text) => ({ key: Object.keys(JSON.parse(`{${text}}`))[0], text }));
 
-    sortedKeys.forEach((key) => {
-      sortedData[key] = jsonData[key];
-    });
+    if (members.length === 0) {
+      console.log(`Skip ${filePath} (empty object)`);
+      return true;
+    }
 
-    const sortedContent = JSON.stringify(sortedData, null, 2);
+    const sortedMembers = [...members].sort((a, b) => (a.key < b.key ? -1 : Number(a.key > b.key)));
+
+    // Values are copied as written so a sort never reformats them, e.g. the one-line arrays prettier keeps.
+    const sortedContent = `{\n  ${sortedMembers.map((member) => member.text).join(',\n  ')}\n}\n`;
+
+    if (sortedContent === originalContent) {
+      console.log(`${filePath} already sorted`);
+      return true;
+    }
+
+    const sortedData = JSON.parse(sortedContent);
+    const isContentKept = isDeepStrictEqual(sortedData, jsonData);
+    const isOrderSorted = isDeepStrictEqual(Object.keys(sortedData), Object.keys(jsonData).sort());
+
+    if (!isContentKept || !isOrderSorted) {
+      console.error(`Error: sorting ${filePath} would change its content or leave it unsorted; file not written`);
+      return false;
+    }
+
     fs.writeFileSync(filePath, sortedContent, 'utf8');
-    console.log(`${filePath} sorted`);
+    console.log(`${filePath} sorted (${members.length} keys)`);
     return true;
   } catch (error) {
     console.error(`Error processing ${filePath}: ${error.message}`);
@@ -74,16 +139,16 @@ function main() {
     console.log('  node sort-json.cjs [directory]');
     console.log('\nExample:');
     console.log('  node sort-json.cjs');
-    console.log('  node sort-json.cjs ./src/locales');
+    console.log('  node sort-json.cjs docs/locales');
     console.log('\nFeatures:');
     console.log('  - Recursively find and sort all JSON files under the given directory');
-    console.log('  - Default to current working directory when none provided');
+    console.log('  - Default to <repo>/docs/locales when none provided, wherever it is run from');
     console.log('  - Skip files whose root is a JSON array');
-    console.log('  - Sort object keys alphabetically');
+    console.log('  - Sort top-level object keys alphabetically; values and nested objects keep their original text');
     return;
   }
 
-  const targetDir = args[0] ? (path.isAbsolute(args[0]) ? args[0] : path.resolve(args[0])) : process.cwd();
+  const targetDir = args[0] ? (path.isAbsolute(args[0]) ? args[0] : path.resolve(args[0])) : DEFAULT_DIR;
 
   if (!fs.existsSync(targetDir)) {
     console.error(`Error: Directory ${targetDir} does not exist`);
