@@ -182,6 +182,7 @@
   "description": "راهنما",
   "diagnosis-api-ws-test": "تست API/WS",
   "diagnosis-finished": "تشخیص کامل شد",
+  "diagnosis-in-progress": "در حال تشخیص...",
   "diagnosis-initialize": "در حال مقداردهی اولیه",
   "diagnosis-logs": "گزارش‌ها",
   "diagnosis-reports": "گزارش‌های تشخیص",

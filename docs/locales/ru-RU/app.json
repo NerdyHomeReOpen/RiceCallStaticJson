@@ -182,6 +182,7 @@
   "description": "Описание",
   "diagnosis-api-ws-test": "Тест API/WS",
   "diagnosis-finished": "Диагностика завершена",
+  "diagnosis-in-progress": "Выполняется диагностика...",
   "diagnosis-initialize": "Инициализация",
   "diagnosis-logs": "Журналы",
   "diagnosis-reports": "Отчёты",
