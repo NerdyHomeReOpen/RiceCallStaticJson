@@ -35,8 +35,8 @@ Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/bui
 
   ```bash
   curl -s https://docs.ricecall.com/locales/zh-TW/website.json | jq .
-  curl -s https://docs.ricecall.com/manifest.json | jq '.version, .updatedAt'   # version 是 main 的 commit 前 12 碼
-  for l in en-US es-ES fa-IR pt-BR ru-RU tr-TR zh-CN zh-TW; do
+  curl -s https://docs.ricecall.com/manifest.json | jq '.version, .updatedAt'   # version 是部署分支的 commit 前 12 碼（正式站 main、dev 站 dev）
+  for l in en-US es-ES fa-IR ja-JP pt-BR ru-RU tr-TR zh-CN zh-TW; do
     curl -s -o /dev/null -w "$l %{http_code}\n" https://docs.ricecall.com/locales/$l/website.json
   done
   ```

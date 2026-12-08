@@ -4,5 +4,3 @@ dist.tmp/
 dist.old/
 .DS_Store
 *.log
-
-.claude/
