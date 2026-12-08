@@ -182,6 +182,7 @@
   "description": "Description",
   "diagnosis-api-ws-test": "API/WS test",
   "diagnosis-finished": "Diagnosis complete",
+  "diagnosis-in-progress": "Diagnosis in progress...",
   "diagnosis-initialize": "Initializing",
   "diagnosis-logs": "Logs",
   "diagnosis-reports": "Reports",

@@ -182,6 +182,7 @@
   "description": "resimlemek",
   "diagnosis-api-ws-test": "API/WS testi",
   "diagnosis-finished": "Tanılama tamamlandı",
+  "diagnosis-in-progress": "Tanılama devam ediyor...",
   "diagnosis-initialize": "Başlatılıyor",
   "diagnosis-logs": "Günlükler",
   "diagnosis-reports": "Raporlar",
