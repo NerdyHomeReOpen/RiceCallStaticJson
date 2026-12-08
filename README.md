@@ -16,11 +16,11 @@ RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `htt
 
 ```bash
 yarn install --frozen-lockfile
-yarn verify       # 建置到 dist/，產生 manifest.json；這個 repo 沒有 PR 檢查，合併前自己跑
+yarn verify       # Prettier 檢查、建置到 dist/（產生 manifest.json）、跑 tests/ 的語系契約測試
 yarn sort-json    # 只在要整理 key 順序時才跑
 ```
 
-不要隨手跑 `yarn format`，它會改寫整批來源檔。
+PR 與推到 `main`、`dev` 時，GitHub Actions（`.github/workflows/verify.yml`）會跑 `yarn verify`。
 
 新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，其他語系同步補上新 key，`yarn verify` 通過後 PR 到 `dev`。
 
