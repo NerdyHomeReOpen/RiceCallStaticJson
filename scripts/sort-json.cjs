@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const DEFAULT_DIR = path.resolve(__dirname, '..', 'docs', 'locales');
 
 function sortJsonFile(filePath) {
   try {
@@ -34,7 +35,7 @@ function sortJsonFile(filePath) {
       sortedData[key] = jsonData[key];
     });
 
-    const sortedContent = JSON.stringify(sortedData, null, 2);
+    const sortedContent = JSON.stringify(sortedData, null, 2) + '\n';
     fs.writeFileSync(filePath, sortedContent, 'utf8');
     console.log(`${filePath} sorted`);
     return true;
@@ -74,16 +75,16 @@ function main() {
     console.log('  node sort-json.cjs [directory]');
     console.log('\nExample:');
     console.log('  node sort-json.cjs');
-    console.log('  node sort-json.cjs ./src/locales');
+    console.log('  node sort-json.cjs docs/locales');
     console.log('\nFeatures:');
     console.log('  - Recursively find and sort all JSON files under the given directory');
-    console.log('  - Default to current working directory when none provided');
+    console.log('  - Default to <repo>/docs/locales when none provided, wherever it is run from');
     console.log('  - Skip files whose root is a JSON array');
-    console.log('  - Sort object keys alphabetically');
+    console.log('  - Sort top-level object keys alphabetically (nested objects keep their order)');
     return;
   }
 
-  const targetDir = args[0] ? (path.isAbsolute(args[0]) ? args[0] : path.resolve(args[0])) : process.cwd();
+  const targetDir = args[0] ? (path.isAbsolute(args[0]) ? args[0] : path.resolve(args[0])) : DEFAULT_DIR;
 
   if (!fs.existsSync(targetDir)) {
     console.error(`Error: Directory ${targetDir} does not exist`);
