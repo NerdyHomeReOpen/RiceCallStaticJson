@@ -1,15 +1,15 @@
 {
-  "ui.loading": "Carregando…",
-  "ui.flowerCooldownPrefix": "Recarregar",
-  "ui.heartCooldownTip": "O coração será recarregado em {time}",
-  "ui.heart": "Coração",
   "ui.flower": "Rosa",
+  "ui.flowerCooldownPrefix": "Recarregar",
+  "ui.giftFailedTip": "Não foi possível enviar o presente, tente mais tarde",
   "ui.gifted": "presenteou",
-  "ui.to": "para",
-  "ui.settingsTitle": "Configurações",
-  "ui.settingsEffects": "Efeitos de flores",
-  "ui.settingsGiftLog": "Histórico de presentes",
+  "ui.heart": "Coração",
+  "ui.heartCooldownTip": "O coração será recarregado em {time}",
+  "ui.loading": "Carregando…",
   "ui.noAnchorTip": "Ninguém está no microfone",
   "ui.noFlowersTip": "Suas rosas acabaram, aguarde a recarga",
-  "ui.giftFailedTip": "Não foi possível enviar o presente, tente mais tarde"
+  "ui.settingsEffects": "Efeitos de flores",
+  "ui.settingsGiftLog": "Histórico de presentes",
+  "ui.settingsTitle": "Configurações",
+  "ui.to": "para"
 }

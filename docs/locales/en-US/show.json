@@ -1,15 +1,15 @@
 {
-  "ui.loading": "Loading…",
-  "ui.flowerCooldownPrefix": "Refill",
-  "ui.heartCooldownTip": "Heart refills in {time}",
-  "ui.heart": "Heart",
   "ui.flower": "Rose",
+  "ui.flowerCooldownPrefix": "Refill",
+  "ui.giftFailedTip": "Couldn't send the gift, try again later",
   "ui.gifted": "gifted",
-  "ui.to": "to",
-  "ui.settingsTitle": "Settings",
-  "ui.settingsEffects": "Flower effects",
-  "ui.settingsGiftLog": "Flower log",
+  "ui.heart": "Heart",
+  "ui.heartCooldownTip": "Heart refills in {time}",
+  "ui.loading": "Loading…",
   "ui.noAnchorTip": "Nobody is on the mic",
   "ui.noFlowersTip": "No roses left, wait for a refill",
-  "ui.giftFailedTip": "Couldn't send the gift, try again later"
+  "ui.settingsEffects": "Flower effects",
+  "ui.settingsGiftLog": "Flower log",
+  "ui.settingsTitle": "Settings",
+  "ui.to": "to"
 }
