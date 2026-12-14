@@ -347,6 +347,13 @@
       "hint": "Verifique o endereço ou volte à página inicial para começar de novo.",
       "backHome": "Voltar ao início"
     },
+    "error": {
+      "badge": "Ocorreu um erro",
+      "title": "Não foi possível exibir esta página agora",
+      "description": "Algo deu errado ao carregar esta página. Isso não foi causado por nada que você fez.",
+      "hint": "Atualize a página daqui a pouco ou volte à página inicial para começar de novo.",
+      "backHome": "Voltar ao início"
+    },
     "rules": {
       "title": "Regras da comunidade",
       "lastUpdated": "Última atualização"
