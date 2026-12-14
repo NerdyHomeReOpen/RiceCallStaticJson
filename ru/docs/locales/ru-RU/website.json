@@ -1,0 +1,496 @@
+{
+  "announcementCategory": {
+    "update": "Обновление",
+    "general": "Общее",
+    "system": "Система",
+    "event": "Событие"
+  },
+  "common": {
+    "all": "Все",
+    "closePopup": "關閉彈窗",
+    "upload": {
+      "choose": "點擊選擇檔案",
+      "limit": "最多 {count} 個，每個 {size} MB 以內",
+      "remove": "移除檔案",
+      "tooMany": "最多只能附上 {count} 個檔案",
+      "tooLarge": "每個檔案須在 {size} MB 以內",
+      "invalidType": "不支援這種檔案格式"
+    }
+  },
+  "footer": {
+    "partners": "Партнёры",
+    "sections": {
+      "about": "О нас",
+      "more": "Ещё",
+      "social": "Соцсети"
+    },
+    "links": {
+      "status": "Статус",
+      "announcement": "Объявления",
+      "contact": "Контакты",
+      "privacy": "Политика конфиденциальности",
+      "terms": "Условия использования"
+    },
+    "partnerLabel": "合作夥伴：{name}"
+  },
+  "nav": {
+    "home": "первая страница",
+    "announcement": "Объявления",
+    "contact": "Контакты",
+    "status": "Статус",
+    "login": "Войти",
+    "logout": "Выйти",
+    "register": "Зарегистрироваться",
+    "account": "Моя учетная запись",
+    "closeMenu": "Закрыть меню",
+    "openMenu": "Открыть меню"
+  },
+  "pages": {
+    "home": {
+      "heroTitle": "Больше, чем голосовой чат",
+      "heroSubtitle": "Это также веселое игровое сообщество",
+      "download": {
+        "loading": "Загрузка...",
+        "now": "Скачать сейчас",
+        "unsupported": "Ваша платформа не поддерживается"
+      },
+      "features": {
+        "title": "Функции",
+        "subtitle": "Возможности",
+        "items": {
+          "multiCall": {
+            "title": "Групповые звонки",
+            "desc": "Низкая задержка и стабильные соединения для нескольких участников"
+          },
+          "voiceChat": {
+            "title": "Голосовой чат",
+            "desc": "Шумоподавление, подавление эха и автоусиление для чистого звука"
+          },
+          "screenShare": {
+            "title": "Демонстрация экрана (скоро)",
+            "desc": "Делитесь окном или всем экраном в 720p/1080p"
+          },
+          "roomPerms": {
+            "title": "Комнаты и разрешения",
+            "desc": "Контроль ведущего, права на выступление, отключение звука и исключение"
+          },
+          "crossPlatform": {
+            "title": "Кроссплатформенность",
+            "desc": "Windows / macOS / Linux, установка в один клик"
+          },
+          "lightweight": {
+            "title": "Лёгкий и быстрый",
+            "desc": "Низкая загрузка CPU и памяти, плавная работа в игре"
+          }
+        },
+        "badge": "Features"
+      },
+      "interface": {
+        "title": "Голос, созданный для игр",
+        "desc": "RiceCall обеспечивает низкую задержку, чистый звук и групповые звонки",
+        "imageAlt": "Скриншот интерфейса RiceCall",
+        "close": "закрытие",
+        "prev": "Предыдущее изображение",
+        "next": "Следующая фотография",
+        "toggle": "Сменить изображение",
+        "badge": "Interface"
+      },
+      "faq": {
+        "title": "Частые вопросы",
+        "subtitle": "Частые вопросы",
+        "items": {
+          "q1": {
+            "question": "Как получить очки опыта?",
+            "answer": "Опыт начисляется за время онлайн.\nПосле входа каждый час онлайн даёт 1 очко, максимум 24 в день.\nНеполные часы суммируются к следующему расчёту.\nСистема обновляется ежедневно в 8:00.\nЕсли из‑за непредвиденной ошибки обновление не прошло, очки будут добавлены на следующий день."
+          },
+          "q2": {
+            "question": "Не слышу других / другие не слышат меня?",
+            "answer": "Если вы не слышите других, проверьте:\n\n◎ Убедитесь, что гарнитура подключена и работает (используйте тест RiceCall).\n  Путь: RC Voice → Настройки → Аудио → Устройства\n\n◎ Проверьте выбор устройств:\n  ◆ Не слышно вам: измените устройство вывода на этой же странице\n  ◆ Вас не слышат: измените устройство ввода на этой же странице",
+            "image": "/img/faqs/1.png"
+          },
+          "q3": {
+            "question": "Это официальный оригинальный RC Voice?",
+            "answer": "Нет. Мы независимая команда, не связанная с оригиналом."
+          },
+          "q4": {
+            "question": "Почему нет голосовых групп?",
+            "answer": "Рекомендованных групп пока нет. Можете посетить 10 или 2000000 ради развлечения."
+          },
+          "q5": {
+            "question": "Как получить VIP?",
+            "answer": "Пока недоступно. Будет предложено в официальном релизе."
+          },
+          "q6": {
+            "question": "Сколько времени нужно, чтобы повысить уровень?",
+            "answer": "請在 [這裡](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) 查看。"
+          },
+          "q7": {
+            "question": "Что делать, если после входа всё время идёт загрузка?",
+            "answer": "Выйдите и войдите снова. Если это происходит часто, сообщите в Discord в разделе 'Issues'."
+          },
+          "q8": {
+            "question": "Всплывают ошибки?",
+            "answer": "Сделайте скриншот и опишите шаги воспроизведения в Discord 'Issues'."
+          },
+          "q9": {
+            "question": "Не удаётся войти?",
+            "answer": "Убедитесь, что у вас последняя версия. Если проблема остаётся, сообщите в Discord."
+          }
+        },
+        "badge": "FAQ"
+      }
+    },
+    "announcement": {
+      "title": "Объявления",
+      "empty": "Нет объявлений",
+      "error": "Не удалось загрузить объявления",
+      "backToList": "Назад к списку объявлений",
+      "notFound": "Объявление не найдено",
+      "emptyDesc": "У этого объявления нет содержимого для отображения.",
+      "notFoundDesc": "Искомое объявление не существует или было удалено. Вернитесь к списку, чтобы увидеть последние объявления.",
+      "gotoLink": "Перейти по связанной ссылке",
+      "untitled": "公告 {number}",
+      "badge": "公告",
+      "readMore": "查看更多",
+      "preview": "預覽：{title}",
+      "noContent": "暫無內容"
+    },
+    "contact": {
+      "title": "Контакты",
+      "empty": "Информация отсутствует.",
+      "jobs": {
+        "CEO": "Генеральный директор",
+        "CTO": "Технический директор",
+        "COO-taiwan": "Лидер (Тайвань)",
+        "COO-russia": "Лидер (Россия)",
+        "COO-brazil": "Лидер (Бразилия)",
+        "COO-iran": "Иранский главный операционный директор",
+        "COO-turkey": "Главный операционный директор Турции",
+        "COO-spain": "Главный операционный директор в Испании",
+        "customer-service": "Служба поддержки",
+        "developer": "Разработчик",
+        "machine-network": "Машинная сеть",
+        "technical-support": "Техническая поддержка"
+      },
+      "badge": "Contact",
+      "error": "無法載入聯絡資訊，請稍後再試"
+    },
+    "privacy": {
+      "title": "Политика конфиденциальности",
+      "lastUpdated": "Последнее обновление"
+    },
+    "terms": {
+      "title": "Условия использования",
+      "lastUpdated": "最後更新"
+    },
+    "register": {
+      "title": "Регистрация",
+      "subtitle": "Заполните информацию ниже, чтобы начать использовать RiceCall.",
+      "fields": {
+        "username": "Никнейм",
+        "account": "Аккаунт",
+        "password": "Пароль",
+        "confirm": "Подтвердите пароль",
+        "email": "Эл. почта"
+      },
+      "submit": "Создать аккаунт",
+      "submitting": "Регистрация...",
+      "errors": {
+        "passwordNotMatch": "Пароли не совпадают",
+        "registerFailed": "Не удалось зарегистрироваться",
+        "networkError": "Ошибка сети или сервера, попробуйте позже",
+        "invalidEmail": "電子郵件格式不正確"
+      }
+    },
+    "login": {
+      "backHome": "Назад на главную",
+      "title": "Авторизация",
+      "subtitle": "Введите свои данные, чтобы продолжить.",
+      "fields": {
+        "account": "Имя пользователя",
+        "password": "Пароль"
+      },
+      "submit": "Войти",
+      "submitting": "Вход...",
+      "forgetPassword": "Забыли пароль?",
+      "errors": {
+        "loginFailed": "Не удалось войти, попробуйте ещё раз",
+        "networkError": "Ошибка сети или сервера, попробуйте позже",
+        "invalid-account-or-password": "Неверное имя пользователя или пароль"
+      }
+    },
+    "profile": {
+      "title": "Профиль",
+      "level": "Уровень",
+      "badgesTitle": "Значки",
+      "serversTitle": "語音群",
+      "groupsTitle": "Группы",
+      "tabs": {
+        "recent": "Недавние",
+        "joined": "加入的語音群",
+        "managed": "管理的語音群"
+      },
+      "editOpen": "Редактировать",
+      "editClose": "Закрыть редактирование",
+      "cancel": "Отмена",
+      "save": "Сохранить",
+      "empty": "Нет данных",
+      "noData": "Нет данных",
+      "clickChangeAvatar": "Нажмите, чтобы изменить аватар",
+      "badgeShowTime": "Показывать до:",
+      "permanent": "Постоянно",
+      "close": "Закрыть",
+      "displayName": "Отображаемое имя",
+      "birthDate": "Дата рождения",
+      "gender": "Пол",
+      "genderMale": "Мужской",
+      "genderFemale": "Женский",
+      "country": "Страна",
+      "select": "Выбрать",
+      "signature": "Подпись",
+      "about": "О себе",
+      "displayId": "Имя пользователя",
+      "email": "Эл. почта",
+      "error": "Не удалось получить профиль",
+      "permission": "Разрешение",
+      "uploadCancel": "Отмена",
+      "uploadApplyNoCrop": "Применить без обрезки",
+      "uploading": "Загрузка...",
+      "uploadApply": "Применить",
+      "uploadFailed": "Не удалось загрузить",
+      "emailTitle": "Эл. почта",
+      "newEmailTitle": "Новый e-mail",
+      "emailNotBound": "Эл. почта не привязана",
+      "emailBound": "Эл. почта привязана",
+      "emailAction": "Привязать/изменить эл. почту",
+      "emailBindAction": "Привязать эл. почту",
+      "emailChangeAction": "Изменить",
+      "emailInputPlaceholder": "Введите вашу эл. почту",
+      "emailCode": "Код подтверждения",
+      "emailSendCode": "Отправить код",
+      "emailSending": "Отправка...",
+      "emailBindConfirm": "Подтвердить привязку",
+      "emailBinding": "Привязка...",
+      "emailSendLink": "Отправить ссылку подтверждения",
+      "emailSendingLink": "Отправка...",
+      "emailOld": "Текущая эл. почта",
+      "emailOldPlaceholder": "Введите текущую привязанную эл. почту",
+      "emailOldMismatch": "Текущая эл. почта неверна",
+      "emailVerifyTitle": "Подтвердить e-mail",
+      "emailBindTitle": "Привязка эл. почты",
+      "emailChangeTitle": "Изменение эл. почты",
+      "emailSendSuccess": "Успех! Проверьте эл. почту для завершения подтверждения.",
+      "emailPageSubmit": "Отправить",
+      "emailChangeSuccess": "Эл. почта успешно изменена!",
+      "emailBindFailed": "Не удалось привязать e-mail или ссылка истекла. Запросите новую ссылку.",
+      "emailGoProfile": "Назад к профилю",
+      "emailVerifying": "Проверка...",
+      "requestFailed": "Не удалось выполнить запрос",
+      "passwordReset": "Сброс",
+      "passwordBindAction": "Привязать пароль",
+      "recaptchaFailed": "Проверка reCAPTCHA не пройдена, повторите попытку позже.",
+      "emailSuccess": "電子郵件已更新",
+      "serverModal": {
+        "announcement": "群公告",
+        "createdAt": "建立時間",
+        "notice": "群通知",
+        "wealth": "財富"
+      }
+    },
+    "forget": {
+      "forgetTitle": "Забыли пароль?",
+      "enterAccount": "Введите ваше имя пользователя. Мы отправим ссылку для сброса пароля на ваш адрес электронной почты.",
+      "account": "Имя пользователя",
+      "sendEmail": "Сбросить пароль",
+      "sendingEmail": "Отправка...",
+      "backLogin": "Вернуться ко входу"
+    },
+    "password": {
+      "resetTitle": "Сброс пароля",
+      "verifyProcessing": "Проверка...",
+      "verifyFailed": "Проверка не удалась или ссылка истекла. Повторите запрос.",
+      "fields": {
+        "newPassword": "Новый пароль",
+        "confirmPassword": "Подтвердите новый пароль"
+      },
+      "submit": "Отправить",
+      "submitting": "Отправка...",
+      "errors": {
+        "passwordMismatch": "Пароли не совпадают",
+        "passwordTooShort": "Пароль должен быть не менее 8 символов"
+      }
+    },
+    "valid": {
+      "accountRequired": "Требуется аккаунт",
+      "accountMinLength": "Аккаунт должен содержать не менее 4 символов",
+      "accountMaxLength": "Аккаунт должен содержать не более 16 символов",
+      "accountInvalidFormat": "Аккаунт должен содержать только латиницу, цифры, подчёркивания и точки",
+      "passwordRequired": "Требуется пароль",
+      "passwordMinLength": "Пароль должен быть не менее 8 символов",
+      "passwordMaxLength": "Пароль должен быть не более 20 символов",
+      "passwordInvalidFormat": "Пароль должен содержать только латиницу, цифры и спецсимволы",
+      "usernameInvalidFormat": "Имя пользователя может содержать только китайский, английский языки и цифры",
+      "usernameMinLength": "Имя пользователя должно быть длиной не менее 4 символов.",
+      "usernameMaxLength": "Имя пользователя может содержать до 16 символов.",
+      "usernameRequired": "請輸入暱稱"
+    },
+    "join": {
+      "joinTitle": "Присоединяйтесь",
+      "readyingOpen": "Подготовка к запуску RiceCall...",
+      "invalidSid": "Неверный sid",
+      "opening": "Инициирование RiceCall...",
+      "warning": "Если вы не перенаправлены автоматически, проверьте, установлен ли RiceCall.",
+      "tryConnect": "Попробуйте подключиться к идентификатору голосовой группы:",
+      "retryOpen": "Попробуйте перезапустить RiceCall",
+      "loading": "Начинаем...",
+      "unsupported": "Ваша платформа в настоящее время не поддерживается."
+    },
+    "notFound": {
+      "badge": "找不到頁面",
+      "title": "找不到這個頁面",
+      "description": "您要瀏覽的頁面不存在、已被移除，或是網址輸入有誤。",
+      "hint": "請檢查網址，或返回首頁重新開始。",
+      "backHome": "返回首頁"
+    },
+    "rules": {
+      "title": "平台規範",
+      "lastUpdated": "最後更新"
+    },
+    "report": {
+      "title": "舉報",
+      "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
+      "loginRequired": "請先登入再舉報。",
+      "login": "前往登入",
+      "targetType": "舉報對象",
+      "targetUser": "使用者",
+      "targetServer": "群",
+      "targetId": "對象 ID",
+      "targetIdPlaceholder": "使用者或群的 ID",
+      "targetName": "名稱",
+      "targetNotFound": "找不到這個對象，請確認 ID",
+      "reason": "原因",
+      "reasons": {
+        "harassment": "辱罵或騷擾",
+        "sexual": "色情或不當內容",
+        "scam": "詐騙",
+        "spam": "廣告或洗版",
+        "impersonation": "冒充他人",
+        "cheating": "外掛或攻擊",
+        "other": "其他"
+      },
+      "description": "詳細說明",
+      "descriptionPlaceholder": "請描述發生了什麼、在哪個頻道、大約什麼時間",
+      "screenshots": "截圖（選填）",
+      "submit": "送出舉報",
+      "submitting": "送出中…",
+      "success": "已收到你的舉報，感謝協助維護 RiceCall。",
+      "submitAnother": "再舉報一筆",
+      "requiredField": "請填寫「{field}」",
+      "submitError": "送出失敗，請稍後再試",
+      "rulesLink": "查看平台規範"
+    },
+    "feedback": {
+      "badge": "Feedback",
+      "title": "意見回饋",
+      "intro": "感謝你使用 RiceCall，如果對於本程式有任何建議或問題，可以在這個表單中提出。\n提交後請耐心等待回覆。如較久無人回覆，可以嘗試主動私訊開發者。\n請保持禮貌與文明用語，感謝您的合作。\n開發者聯絡方式：Whydog：whydog (RiceCall)、whydog (Discord)",
+      "signedInAs": "將以 {name} 的帳號送出",
+      "nickname": "RiceCall 暱稱/帳號",
+      "version": "您目前使用的版本",
+      "versionPlaceholder": "例如：RiceCall 0.X.X、網頁版",
+      "content": "回饋內容",
+      "contentPlaceholder": "請描述你的建議或遇到的問題",
+      "attachments": "附件（選填）",
+      "contactConsent": "你是否接受我們聯絡你？",
+      "contactYes": "接受",
+      "contactNo": "不需要",
+      "contact": "聯絡方式",
+      "contactPlaceholder": "例如：RiceCall ID、Discord",
+      "submit": "送出",
+      "submitting": "送出中…",
+      "successTitle": "感謝你的回饋！",
+      "successMessage": "我們已收到你的回饋，會盡快處理。",
+      "submitAnother": "再送一筆",
+      "submitError": "送出失敗，請稍後再試",
+      "requiredField": "請填寫「{field}」"
+    },
+    "vip": {
+      "badge": {
+        "faq": "VIP FAQ",
+        "growth": "VIP Growth",
+        "privileges": "VIP Privileges",
+        "system": "VIP System"
+      },
+      "billing": {
+        "badge": {
+          "quarterly": "省10%",
+          "yearly": "最划算"
+        },
+        "buyNow": "立即購買",
+        "monthly": "月度",
+        "per3Months": "每3個月",
+        "perMonth": "每月",
+        "perYear": "每年",
+        "quarterly": "季度",
+        "yearly": "年度"
+      },
+      "faq": {
+        "title": "常見問題"
+      },
+      "growth": {
+        "calculationTitle": "VIP成長值計算方式",
+        "dailyValues": {
+          "monthly": "月度VIP",
+          "quarterly": "季度VIP",
+          "yearly": "年度VIP"
+        },
+        "formula": {
+          "dailyGrowth": "每日成長值",
+          "eventBonus": "活動贈送成長值",
+          "usageDays": "VIP使用天數",
+          "vipGrowth": "VIP成長值"
+        },
+        "points": "V點",
+        "subtitle": "成長值越高，VIP等級越高，特權就越高！",
+        "title": "VIP成長體系"
+      },
+      "privileges": {
+        "friendLimit": {
+          "vip1": "700",
+          "vip2": "900",
+          "vip3": "1100",
+          "vip4": "1500"
+        },
+        "items": {
+          "exclusiveCard": "專屬名片",
+          "exclusivePopup": "專屬彈窗",
+          "friendLimit": "好友人數上限",
+          "rcPoints": "RC等級積分加倍",
+          "redName": "頻道列表暱稱紅名",
+          "vipBadge": "專屬VIP標識",
+          "voiceGroupLimit": "建立語音群上限"
+        },
+        "multiplier": {
+          "vip1": "1.2倍",
+          "vip2": "1.4倍",
+          "vip3": "1.6倍",
+          "vip4": "2倍",
+          "vip5": "4倍"
+        },
+        "tableHeader": "特權",
+        "title": "會員特權顯示",
+        "unlimited": "無上限",
+        "voiceGroupExtra": {
+          "vip4": "多建8個語音群",
+          "vip5": "多建10個語音群"
+        }
+      },
+      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "title": "VIP 會員系統"
+    }
+  },
+  "site": {
+    "title": "RiceCall - платформа для голосового чата",
+    "description": "RiceCall - больше, чем голосовой чат, это также веселое игровое сообщество",
+    "keywords": "RC Voice, RiceCall, загрузка RC Voice, программное обеспечение RC, голосовое ПО, голосовой чат, голосовой чат гильдии, управление командой, командный чат, голосовой чат подземелья, многопользовательский голосовой чат, голосовой чат, командный голосовой чат, голосовой чат в игре, онлайн-караоке, сетевое онлайн-караоке, игровая гильдия, онлайн-образование, RaidCall, рейдколл, рэйдкалл, РК, скачать РК, скачать RaidCall, скачать RC"
+  }
+}
