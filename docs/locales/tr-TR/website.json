@@ -16,7 +16,9 @@
       "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
       "invalidType": "Bu dosya türü desteklenmiyor"
     },
-    "ok": "Tamam"
+    "ok": "Tamam",
+    "close": "Kapat",
+    "id": "ID"
   },
   "footer": {
     "partners": "Ortaklar",
@@ -32,7 +34,9 @@
       "privacy": "Gizlilik Politikası",
       "terms": "Hizmet Şartları"
     },
-    "partnerLabel": "Ortak: {name}"
+    "partnerLabel": "Ortak: {name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. Tüm hakları saklıdır.",
+    "madeBy": "RiceCall tarafından ♥ ile yapıldı"
   },
   "nav": {
     "home": "Ana sayfa",
@@ -44,7 +48,9 @@
     "register": "Kayıt ol",
     "account": "Hesabım",
     "closeMenu": "Menüyü Kapat",
-    "openMenu": "Menüyü aç"
+    "openMenu": "Menüyü aç",
+    "selectLocale": "Dil seçin",
+    "userAvatar": "Kullanıcı avatarı"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "En son sürüme sahip olduğunuzdan emin olun. Devam ederse, Discord'da bildirin."
           }
         },
-        "badge": "SSS"
+        "badge": "SSS",
+        "imageAlt": "SSS görseli"
       }
     },
     "announcement": {
@@ -173,15 +180,18 @@
         "technical-support": "Teknik Destek"
       },
       "badge": "İletişim",
-      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin"
+      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "Gizlilik Politikası",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Gizlilik"
     },
     "terms": {
       "title": "Hizmet Şartları",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Şartlar"
     },
     "register": {
       "title": "Kayıt ol",
@@ -290,7 +300,11 @@
         "notice": "Grup bildirimi",
         "wealth": "Varlık"
       },
-      "birthDateInvalid": "Geçersiz doğum tarihi"
+      "birthDateInvalid": "Geçersiz doğum tarihi",
+      "cropZoom": "Yakınlaştır",
+      "emailVerifyBadge": "E-posta doğrulama",
+      "emailBindBadge": "E-posta bağlama",
+      "emailChangeBadge": "E-posta değişikliği"
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",
@@ -313,7 +327,8 @@
       "errors": {
         "passwordMismatch": "Parolalar eşleşmiyor",
         "passwordTooShort": "Parola en az 8 karakter olmalıdır"
-      }
+      },
+      "badge": "Parola sıfırlama"
     },
     "valid": {
       "accountRequired": "Hesap zorunludur",
@@ -338,7 +353,8 @@
       "tryConnect": "Ses grubu kimliğine bağlanmayı deneyin:",
       "retryOpen": "RiceCall'ı yeniden başlatmayı deneyin",
       "loading": "Başlangıç...",
-      "unsupported": "Platformunuz şu anda desteklenmiyor."
+      "unsupported": "Platformunuz şu anda desteklenmiyor.",
+      "badge": "Gruba katıl"
     },
     "notFound": {
       "badge": "Sayfa bulunamadı",
@@ -356,7 +372,8 @@
     },
     "rules": {
       "title": "Topluluk Kuralları",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Kurallar"
     },
     "report": {
       "badge": "Şikayetler",
@@ -435,7 +452,8 @@
         "perMonth": "aylık",
         "perYear": "yıllık",
         "quarterly": "3 Aylık",
-        "yearly": "Yıllık"
+        "yearly": "Yıllık",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "Sıkça Sorulan Sorular"
