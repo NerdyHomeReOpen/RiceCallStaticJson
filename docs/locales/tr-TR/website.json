@@ -347,6 +347,13 @@
       "hint": "Adresi kontrol edin veya ana sayfaya dönüp yeniden başlayın.",
       "backHome": "Ana sayfaya dön"
     },
+    "error": {
+      "badge": "Bir hata oluştu",
+      "title": "Bu sayfa şu anda gösterilemiyor",
+      "description": "Sayfa yüklenirken bir sorun oluştu. Bu sizin yaptığınız bir şeyden kaynaklanmıyor.",
+      "hint": "Birazdan sayfayı yenileyin veya ana sayfaya dönüp yeniden başlayın.",
+      "backHome": "Ana sayfaya dön"
+    },
     "rules": {
       "title": "Topluluk Kuralları",
       "lastUpdated": "Son güncelleme"

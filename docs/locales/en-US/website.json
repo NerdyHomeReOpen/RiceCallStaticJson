@@ -347,6 +347,13 @@
       "hint": "Check the address, or go back to the home page and start again.",
       "backHome": "Back to home"
     },
+    "error": {
+      "badge": "Something Went Wrong",
+      "title": "This page can’t be shown right now",
+      "description": "Something went wrong while loading this page. It wasn’t caused by anything you did.",
+      "hint": "Try refreshing in a moment, or go back to the home page and start again.",
+      "backHome": "Back to home"
+    },
     "rules": {
       "title": "Community Rules",
       "lastUpdated": "Last updated"
