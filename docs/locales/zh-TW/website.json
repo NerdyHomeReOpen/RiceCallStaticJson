@@ -16,7 +16,9 @@
       "tooLarge": "每個檔案須在 {size} MB 以內",
       "invalidType": "不支援這種檔案格式"
     },
-    "ok": "確定"
+    "ok": "確定",
+    "close": "關閉",
+    "id": "ID"
   },
   "footer": {
     "partners": "合作夥伴",
@@ -32,7 +34,9 @@
       "privacy": "隱私權政策",
       "terms": "服務條款"
     },
-    "partnerLabel": "合作夥伴：{name}"
+    "partnerLabel": "合作夥伴：{name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. 保留所有權利。",
+    "madeBy": "由 RiceCall 用 ♥ 打造"
   },
   "nav": {
     "home": "首頁",
@@ -44,7 +48,9 @@
     "register": "註冊",
     "account": "我的帳戶",
     "closeMenu": "關閉菜單",
-    "openMenu": "開啟選單"
+    "openMenu": "開啟選單",
+    "selectLocale": "選擇語言",
+    "userAvatar": "使用者頭像"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "請先確定自己下載的是最新版本，對照版本號，若持續發生請至 Discord 群「問題及建議」回報。"
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "常見問題說明圖片"
       }
     },
     "announcement": {
@@ -150,7 +157,6 @@
       "emptyDesc": "此公告目前沒有可顯示的內容。",
       "notFoundDesc": "您所查看的公告不存在或已被移除，請返回列表查看最新公告。",
       "gotoLink": "前往相關連結",
-      "untitled": "公告 {number}",
       "badge": "公告",
       "readMore": "查看更多",
       "preview": "預覽：{title}",
@@ -174,15 +180,18 @@
         "technical-support": "技術支援"
       },
       "badge": "Contact",
-      "error": "無法載入聯絡資訊，請稍後再試"
+      "error": "無法載入聯絡資訊，請稍後再試",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "隱私權政策",
-      "lastUpdated": "最後更新"
+      "lastUpdated": "最後更新",
+      "badge": "隱私保護"
     },
     "terms": {
       "title": "服務條款",
-      "lastUpdated": "最後更新"
+      "lastUpdated": "最後更新",
+      "badge": "使用條款"
     },
     "register": {
       "title": "建立帳號",
@@ -198,7 +207,6 @@
       "submitting": "註冊中...",
       "errors": {
         "passwordNotMatch": "兩次輸入的密碼不一致",
-        "registerFailed": "註冊失敗",
         "networkError": "網路或伺服器異常，請稍後重試",
         "invalidEmail": "電子郵件格式不正確"
       }
@@ -215,8 +223,6 @@
       "submitting": "登入中...",
       "forgetPassword": "忘記密碼",
       "errors": {
-        "loginFailed": "登入失敗，請再試一次",
-        "networkError": "網路或伺服器異常，請稍後重試",
         "invalid-account-or-password": "帳號或密碼不正確"
       }
     },
@@ -252,7 +258,6 @@
       "about": "關於我",
       "displayId": "使用者名稱",
       "email": "信箱",
-      "error": "取得個人檔案失敗",
       "permission": "權限",
       "uploadCancel": "取消",
       "uploadApplyNoCrop": "不裁切直接套用",
@@ -280,13 +285,11 @@
       "emailVerifyTitle": "驗證信箱",
       "emailBindTitle": "綁定信箱",
       "emailChangeTitle": "修改信箱",
-      "emailSendSuccess": "發送成功！請至信箱點擊完成綁定。",
       "emailPageSubmit": "送出",
       "emailChangeSuccess": "修改信箱成功！",
       "emailBindFailed": "綁定失敗或連結已失效，請重新請求綁定連結",
       "emailGoProfile": "返回個人檔案",
       "emailVerifying": "驗證中...",
-      "requestFailed": "請求時發生錯誤",
       "passwordReset": "修改密碼",
       "passwordBindAction": "綁定密碼",
       "recaptchaFailed": "reCAPTCHA 驗證失敗，請稍後再試",
@@ -297,7 +300,11 @@
         "notice": "群通知",
         "wealth": "財富"
       },
-      "birthDateInvalid": "出生日期不正確"
+      "birthDateInvalid": "出生日期不正確",
+      "cropZoom": "縮放",
+      "emailVerifyBadge": "信箱驗證",
+      "emailBindBadge": "信箱綁定",
+      "emailChangeBadge": "信箱變更"
     },
     "forget": {
       "forgetTitle": "忘記密碼",
@@ -320,7 +327,8 @@
       "errors": {
         "passwordMismatch": "兩次輸入的密碼不一致",
         "passwordTooShort": "密碼長度至少 8 碼"
-      }
+      },
+      "badge": "密碼重設"
     },
     "valid": {
       "accountRequired": "帳號不能為空",
@@ -345,7 +353,8 @@
       "tryConnect": "嘗試連線至語音群 ID：",
       "retryOpen": "重新嘗試開啟RiceCall",
       "loading": "正在開啟...",
-      "unsupported": "您的平台目前不受支援"
+      "unsupported": "您的平台目前不受支援",
+      "badge": "加入語音群"
     },
     "notFound": {
       "badge": "找不到頁面",
@@ -354,9 +363,17 @@
       "hint": "請檢查網址，或返回首頁重新開始。",
       "backHome": "返回首頁"
     },
+    "error": {
+      "badge": "發生錯誤",
+      "title": "這個頁面暫時無法顯示",
+      "description": "載入頁面時發生了問題，這不是您的操作造成的。",
+      "hint": "請稍後重新整理，或返回首頁重新開始。",
+      "backHome": "返回首頁"
+    },
     "rules": {
       "title": "平台規範",
-      "lastUpdated": "最後更新"
+      "lastUpdated": "最後更新",
+      "badge": "社群規範"
     },
     "report": {
       "badge": "Report",
@@ -396,7 +413,6 @@
       "badge": "Feedback",
       "title": "意見回饋",
       "subtitle": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
-      "intro": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
       "signedInAs": "將以 {name} 的帳號送出",
       "nickname": "RiceCall 暱稱/帳號",
       "version": "您目前使用的版本",
@@ -430,12 +446,14 @@
           "yearly": "最划算"
         },
         "buyNow": "立即購買",
+        "comingSoon": "即將推出",
         "monthly": "月度",
         "per3Months": "每3個月",
         "perMonth": "每月",
         "perYear": "每年",
         "quarterly": "季度",
-        "yearly": "年度"
+        "yearly": "年度",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "常見問題"

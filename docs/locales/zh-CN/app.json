@@ -182,6 +182,7 @@
   "description": "说明",
   "diagnosis-api-ws-test": "API/WS 测试",
   "diagnosis-finished": "诊断完成",
+  "diagnosis-in-progress": "正在进行诊断...",
   "diagnosis-initialize": "初始化",
   "diagnosis-logs": "日志",
   "diagnosis-reports": "报表",

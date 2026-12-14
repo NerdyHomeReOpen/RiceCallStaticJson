@@ -1,15 +1,15 @@
 {
-  "ui.loading": "در حال بارگذاری…",
-  "ui.flowerCooldownPrefix": "بازیابی",
-  "ui.heartCooldownTip": "قلب در مدت {time} بازیابی می‌شود",
-  "ui.heart": "قلب",
   "ui.flower": "گل رز",
+  "ui.flowerCooldownPrefix": "بازیابی",
+  "ui.giftFailedTip": "ارسال هدیه ناموفق بود، بعداً دوباره امتحان کنید",
   "ui.gifted": "هدیه داد",
-  "ui.to": "به",
-  "ui.settingsTitle": "تنظیمات",
-  "ui.settingsEffects": "افکت‌های گل",
-  "ui.settingsGiftLog": "سوابق هدیه‌ها",
+  "ui.heart": "قلب",
+  "ui.heartCooldownTip": "قلب در مدت {time} بازیابی می‌شود",
+  "ui.loading": "در حال بارگذاری…",
   "ui.noAnchorTip": "کسی روی میکروفون نیست",
   "ui.noFlowersTip": "گل رز تمام شد، منتظر بازیابی بمانید",
-  "ui.giftFailedTip": "ارسال هدیه ناموفق بود، بعداً دوباره امتحان کنید"
+  "ui.settingsEffects": "افکت‌های گل",
+  "ui.settingsGiftLog": "سوابق هدیه‌ها",
+  "ui.settingsTitle": "تنظیمات",
+  "ui.to": "به"
 }

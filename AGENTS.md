@@ -18,6 +18,4 @@ Before a change that departs from the Blueprint or changes one of its rules, sto
 ## Notes for this repository
 
 - Everything under `docs/` is published to `https://docs.ricecall.com`; `scripts/build.cjs` copies it to `dist/`. Put nothing there that must not be public.
-- `main` is the live content: merging into it changes what the released App, Website and Show read within minutes. Never delete or rename a key that a released version still reads; add the new key first.
-- `docs/locales/zh-TW/` is the source locale. A new key goes into every locale folder, with the `zh-TW` or `en-US` text until it is translated.
-- Do not run `yarn format` or `yarn sort-json` as part of an unrelated change; both rewrite every source file.
+- The key contract (when a key may be added, renamed or deleted, and the source locale) is in `RiceCallBlueprint/docs/services/static-json.md` § 契約.

@@ -16,7 +16,9 @@
       "tooLarge": "Cada arquivo deve ter no máximo {size} MB",
       "invalidType": "Este tipo de arquivo não é suportado"
     },
-    "ok": "OK"
+    "ok": "OK",
+    "close": "Fechar",
+    "id": "ID"
   },
   "footer": {
     "partners": "Parceiros",
@@ -32,7 +34,9 @@
       "privacy": "Política de privacidade",
       "terms": "Termos de serviço"
     },
-    "partnerLabel": "Parceiro: {name}"
+    "partnerLabel": "Parceiro: {name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. Todos os direitos reservados.",
+    "madeBy": "Feito com ♥ pela RiceCall"
   },
   "nav": {
     "home": "Início",
@@ -44,7 +48,9 @@
     "register": "Cadastrar-se",
     "account": "Minha conta",
     "closeMenu": "Fechar menu",
-    "openMenu": "Abrir menu"
+    "openMenu": "Abrir menu",
+    "selectLocale": "Selecionar idioma",
+    "userAvatar": "Avatar do usuário"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "Certifique-se de ter a versão mais recente. Se persistir, relate no Discord."
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "Imagem das perguntas frequentes"
       }
     },
     "announcement": {
@@ -150,7 +157,6 @@
       "emptyDesc": "Este anúncio não tem conteúdo para exibir.",
       "notFoundDesc": "O anúncio que você procura não existe ou foi removido. Volte à lista para ver os últimos anúncios.",
       "gotoLink": "Ir para o link relacionado",
-      "untitled": "Anúncio {number}",
       "badge": "Anúncio",
       "readMore": "Ver mais",
       "preview": "Pré-visualização: {title}",
@@ -174,15 +180,18 @@
         "technical-support": "Suporte técnico"
       },
       "badge": "Contato",
-      "error": "Não foi possível carregar as informações de contato. Tente novamente mais tarde"
+      "error": "Não foi possível carregar as informações de contato. Tente novamente mais tarde",
+      "ricecallId": "ID do RiceCall"
     },
     "privacy": {
       "title": "Política de privacidade",
-      "lastUpdated": "Última atualização"
+      "lastUpdated": "Última atualização",
+      "badge": "Privacidade"
     },
     "terms": {
       "title": "Termos de serviço",
-      "lastUpdated": "Última atualização"
+      "lastUpdated": "Última atualização",
+      "badge": "Termos"
     },
     "register": {
       "title": "Cadastrar-se",
@@ -198,7 +207,6 @@
       "submitting": "Cadastrando...",
       "errors": {
         "passwordNotMatch": "As senhas não coincidem",
-        "registerFailed": "Falha no cadastro",
         "networkError": "Erro de rede ou servidor, tente novamente mais tarde",
         "invalidEmail": "Digite um e-mail válido"
       }
@@ -215,8 +223,6 @@
       "submitting": "Entrando...",
       "forgetPassword": "Esqueci minha senha",
       "errors": {
-        "loginFailed": "Falha no login, tente novamente",
-        "networkError": "Erro de rede ou servidor, tente novamente mais tarde",
         "invalid-account-or-password": "Nome de usuário ou senha incorreto"
       }
     },
@@ -252,7 +258,6 @@
       "about": "Sobre",
       "displayId": "Nome de usuário",
       "email": "E-mail",
-      "error": "Falha ao obter o perfil",
       "permission": "Permissão",
       "uploadCancel": "Cancelar",
       "uploadApplyNoCrop": "Aplicar sem recortar",
@@ -280,13 +285,11 @@
       "emailVerifyTitle": "Verificar e-mail",
       "emailBindTitle": "Vincular e-mail",
       "emailChangeTitle": "Alterar e-mail",
-      "emailSendSuccess": "Sucesso! Verifique seu e-mail para concluir a verificação.",
       "emailPageSubmit": "Enviar",
       "emailChangeSuccess": "E-mail alterado com sucesso!",
       "emailBindFailed": "Falha ao vincular o e-mail ou link expirado. Solicite novamente.",
       "emailGoProfile": "Voltar ao perfil",
       "emailVerifying": "Verificando...",
-      "requestFailed": "Falha na solicitação",
       "passwordReset": "Redefinir",
       "passwordBindAction": "Vincular senha",
       "recaptchaFailed": "A verificação do reCAPTCHA falhou. Tente novamente mais tarde.",
@@ -297,7 +300,11 @@
         "notice": "Aviso do grupo",
         "wealth": "Fortuna"
       },
-      "birthDateInvalid": "Data de nascimento inválida"
+      "birthDateInvalid": "Data de nascimento inválida",
+      "cropZoom": "Zoom",
+      "emailVerifyBadge": "Verificação de e-mail",
+      "emailBindBadge": "Vinculação de e-mail",
+      "emailChangeBadge": "Alteração de e-mail"
     },
     "forget": {
       "forgetTitle": "Esqueci minha senha",
@@ -320,7 +327,8 @@
       "errors": {
         "passwordMismatch": "As senhas não coincidem",
         "passwordTooShort": "A senha deve ter pelo menos 8 caracteres"
-      }
+      },
+      "badge": "Redefinição de senha"
     },
     "valid": {
       "accountRequired": "Conta é obrigatória",
@@ -345,7 +353,8 @@
       "tryConnect": "Tente conectar-se ao ID do grupo de voz:",
       "retryOpen": "Tente reiniciar o RiceCall.",
       "loading": "Começando...",
-      "unsupported": "Sua plataforma não é compatível no momento."
+      "unsupported": "Sua plataforma não é compatível no momento.",
+      "badge": "Entrar no grupo"
     },
     "notFound": {
       "badge": "Página não encontrada",
@@ -354,9 +363,17 @@
       "hint": "Verifique o endereço ou volte à página inicial para começar de novo.",
       "backHome": "Voltar ao início"
     },
+    "error": {
+      "badge": "Ocorreu um erro",
+      "title": "Não foi possível exibir esta página agora",
+      "description": "Algo deu errado ao carregar esta página. Isso não foi causado por nada que você fez.",
+      "hint": "Atualize a página daqui a pouco ou volte à página inicial para começar de novo.",
+      "backHome": "Voltar ao início"
+    },
     "rules": {
       "title": "Regras da comunidade",
-      "lastUpdated": "Última atualização"
+      "lastUpdated": "Última atualização",
+      "badge": "Regras"
     },
     "report": {
       "badge": "Report",
@@ -396,7 +413,6 @@
       "badge": "Feedback",
       "title": "Feedback",
       "subtitle": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
-      "intro": "Tem uma sugestão ou encontrou um problema no RiceCall? Conte para nós. A equipe de desenvolvimento lê todas as mensagens e responderá o quanto antes.",
       "signedInAs": "Será enviado como {name}",
       "nickname": "Apelido / conta do RiceCall",
       "version": "Versão que você está usando",
@@ -430,12 +446,14 @@
           "yearly": "Melhor custo-benefício"
         },
         "buyNow": "Comprar agora",
+        "comingSoon": "Em breve",
         "monthly": "Mensal",
         "per3Months": "a cada 3 meses",
         "perMonth": "por mês",
         "perYear": "por ano",
         "quarterly": "Trimestral",
-        "yearly": "Anual"
+        "yearly": "Anual",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "Perguntas frequentes"

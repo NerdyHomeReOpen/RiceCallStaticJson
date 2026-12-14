@@ -16,7 +16,9 @@
       "tooLarge": "各ファイルは {size} MB 以下にしてください",
       "invalidType": "このファイル形式には対応していません"
     },
-    "ok": "OK"
+    "ok": "OK",
+    "close": "閉じる",
+    "id": "ID"
   },
   "footer": {
     "partners": "パートナー",
@@ -32,7 +34,9 @@
       "privacy": "プライバシーポリシー",
       "terms": "利用規約"
     },
-    "partnerLabel": "パートナー：{name}"
+    "partnerLabel": "パートナー：{name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. 無断転載を禁じます。",
+    "madeBy": "RiceCall が ♥ を込めて制作"
   },
   "nav": {
     "home": "ホーム",
@@ -44,7 +48,9 @@
     "register": "新規登録",
     "account": "アカウント情報",
     "closeMenu": "メニューを閉じる",
-    "openMenu": "メニューを開く"
+    "openMenu": "メニューを開く",
+    "selectLocale": "言語を選択",
+    "userAvatar": "ユーザーアバター"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "まず最新版をダウンロードしているか、バージョン番号を確認してください。問題が続く場合は、Discord の「問題と提案」グループで報告してください。"
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "よくある質問の説明画像"
       }
     },
     "announcement": {
@@ -150,7 +157,6 @@
       "emptyDesc": "このお知らせには、現在表示できる内容がありません。",
       "notFoundDesc": "ご覧の通知は存在しないか、削除されています。お知らせ一覧に戻って最新の通知をご確認ください。",
       "gotoLink": "関連リンクへ移動",
-      "untitled": "お知らせ {number}",
       "badge": "お知らせ",
       "readMore": "もっと見る",
       "preview": "プレビュー：{title}",
@@ -174,15 +180,18 @@
         "technical-support": "技術サポート"
       },
       "badge": "お問い合わせ",
-      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください"
+      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "プライバシーポリシー",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "プライバシー"
     },
     "terms": {
       "title": "利用規約",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "規約"
     },
     "register": {
       "title": "新規登録",
@@ -198,7 +207,6 @@
       "submitting": "登録中...",
       "errors": {
         "passwordNotMatch": "パスワードが一致しません",
-        "registerFailed": "登録に失敗しました",
         "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
         "invalidEmail": "メールアドレスの形式が正しくありません"
       }
@@ -215,8 +223,6 @@
       "submitting": "ログイン中...",
       "forgetPassword": "パスワードを忘れた",
       "errors": {
-        "loginFailed": "ログインに失敗しました。もう一度お試しください",
-        "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
         "invalid-account-or-password": "ユーザー名またはパスワードが無効です"
       }
     },
@@ -252,7 +258,6 @@
       "about": "自己紹介",
       "displayId": "ユーザー名",
       "email": "メールアドレス",
-      "error": "プロフィールを取得できませんでした",
       "permission": "権限",
       "uploadCancel": "キャンセル",
       "uploadApplyNoCrop": "切り取らずに適用",
@@ -280,13 +285,11 @@
       "emailVerifyTitle": "確認メール",
       "emailBindTitle": "メールをバインド",
       "emailChangeTitle": "メールアドレスを変更する",
-      "emailSendSuccess": "送信に成功しました。メールボックスに移動してクリックし、バインドを完了してください。",
       "emailPageSubmit": "送信",
       "emailChangeSuccess": "メールアドレスが正常に変更されました。",
       "emailBindFailed": "バインドに失敗したか、リンクが無効です。新しいバインドリンクをリクエストしてください。",
       "emailGoProfile": "個人プロフィールに戻る",
       "emailVerifying": "検証中です...",
-      "requestFailed": "リクエスト中にエラーが発生しました。",
       "passwordReset": "パスワードを変更する",
       "passwordBindAction": "パスワードをバインドする",
       "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。",
@@ -297,7 +300,11 @@
         "notice": "グループ通知",
         "wealth": "富の値"
       },
-      "birthDateInvalid": "生年月日が正しくありません"
+      "birthDateInvalid": "生年月日が正しくありません",
+      "cropZoom": "ズーム",
+      "emailVerifyBadge": "メール認証",
+      "emailBindBadge": "メール連携",
+      "emailChangeBadge": "メール変更"
     },
     "forget": {
       "forgetTitle": "パスワードを忘れた",
@@ -320,7 +327,8 @@
       "errors": {
         "passwordMismatch": "2つのパスワードが一致しませんでした。",
         "passwordTooShort": "パスワードは 8 文字以上である必要があります。"
-      }
+      },
+      "badge": "パスワード再設定"
     },
     "valid": {
       "accountRequired": "アカウントは空にできません",
@@ -345,7 +353,8 @@
       "tryConnect": "音声グループ ID に接続してみます:",
       "retryOpen": "RiceCallを再起動してみてください",
       "loading": "起動...",
-      "unsupported": "お使いのプラットフォームは現在サポートされていません。"
+      "unsupported": "お使いのプラットフォームは現在サポートされていません。",
+      "badge": "グループに参加"
     },
     "notFound": {
       "badge": "ページが見つかりません",
@@ -354,9 +363,17 @@
       "hint": "アドレスを確認するか、ホームに戻ってやり直してください。",
       "backHome": "ホームに戻る"
     },
+    "error": {
+      "badge": "エラーが発生しました",
+      "title": "このページは現在表示できません",
+      "description": "ページの読み込み中に問題が発生しました。お客様の操作が原因ではありません。",
+      "hint": "しばらくしてから再読み込みするか、ホームに戻ってやり直してください。",
+      "backHome": "ホームに戻る"
+    },
     "rules": {
       "title": "コミュニティルール",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "ルール"
     },
     "report": {
       "badge": "レポート",
@@ -396,7 +413,6 @@
       "badge": "フィードバック",
       "title": "ご意見・ご要望",
       "subtitle": "RiceCall へのご提案や不具合があれば、お知らせください。開発チームがすべて確認し、できるだけ早く返信します。",
-      "intro": "RiceCall へのご提案や不具合があれば、お知らせください。開発チームがすべて確認し、できるだけ早く返信します。",
       "signedInAs": "{name} のアカウントで送信します",
       "nickname": "RiceCall のニックネーム／アカウント",
       "version": "ご利用中のバージョン",
@@ -430,12 +446,14 @@
           "yearly": "一番お得"
         },
         "buyNow": "今すぐ購入",
+        "comingSoon": "近日公開",
         "monthly": "1か月",
         "per3Months": "3か月ごと",
         "perMonth": "毎月",
         "perYear": "毎年",
         "quarterly": "3か月",
-        "yearly": "1年"
+        "yearly": "1年",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "よくある質問"

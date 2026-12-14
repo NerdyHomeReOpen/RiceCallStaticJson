@@ -16,11 +16,11 @@ RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `htt
 
 ```bash
 yarn install --frozen-lockfile
-yarn verify       # 建置到 dist/，產生 manifest.json；這個 repo 沒有 PR 檢查，合併前自己跑
+yarn verify       # Prettier 檢查、建置到 dist/（產生 manifest.json）、跑 tests/ 的語系契約測試
 yarn sort-json    # 只在要整理 key 順序時才跑
 ```
 
-不要隨手跑 `yarn format`，它會改寫整批來源檔。
+PR 與推到 `main`、`dev` 時，GitHub Actions（`.github/workflows/verify.yml`）會跑 `yarn verify`。
 
 新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，其他語系同步補上新 key，`yarn verify` 通過後 PR 到 `dev`。
 
@@ -35,8 +35,8 @@ Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/bui
 
   ```bash
   curl -s https://docs.ricecall.com/locales/zh-TW/website.json | jq .
-  curl -s https://docs.ricecall.com/manifest.json | jq '.version, .updatedAt'   # version 是 main 的 commit 前 12 碼
-  for l in en-US es-ES fa-IR pt-BR ru-RU tr-TR zh-CN zh-TW; do
+  curl -s https://docs.ricecall.com/manifest.json | jq '.version, .updatedAt'   # version 是部署分支的 commit 前 12 碼（正式站 main、dev 站 dev）
+  for l in en-US es-ES fa-IR ja-JP pt-BR ru-RU tr-TR zh-CN zh-TW; do
     curl -s -o /dev/null -w "$l %{http_code}\n" https://docs.ricecall.com/locales/$l/website.json
   done
   ```

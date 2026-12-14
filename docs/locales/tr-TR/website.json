@@ -16,7 +16,9 @@
       "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
       "invalidType": "Bu dosya türü desteklenmiyor"
     },
-    "ok": "Tamam"
+    "ok": "Tamam",
+    "close": "Kapat",
+    "id": "ID"
   },
   "footer": {
     "partners": "Ortaklar",
@@ -32,7 +34,9 @@
       "privacy": "Gizlilik Politikası",
       "terms": "Hizmet Şartları"
     },
-    "partnerLabel": "Ortak: {name}"
+    "partnerLabel": "Ortak: {name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. Tüm hakları saklıdır.",
+    "madeBy": "RiceCall tarafından ♥ ile yapıldı"
   },
   "nav": {
     "home": "Ana sayfa",
@@ -44,7 +48,9 @@
     "register": "Kayıt ol",
     "account": "Hesabım",
     "closeMenu": "Menüyü Kapat",
-    "openMenu": "Menüyü aç"
+    "openMenu": "Menüyü aç",
+    "selectLocale": "Dil seçin",
+    "userAvatar": "Kullanıcı avatarı"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "En son sürüme sahip olduğunuzdan emin olun. Devam ederse, Discord'da bildirin."
           }
         },
-        "badge": "SSS"
+        "badge": "SSS",
+        "imageAlt": "SSS görseli"
       }
     },
     "announcement": {
@@ -150,7 +157,6 @@
       "emptyDesc": "Bu duyuruda gösterilecek içerik yok.",
       "notFoundDesc": "Aradığınız duyuru mevcut değil veya kaldırılmış. Lütfen en son duyuruları görmek için listeye dönün.",
       "gotoLink": "İlgili bağlantıya git",
-      "untitled": "Duyuru {number}",
       "badge": "Duyuru",
       "readMore": "Daha fazla",
       "preview": "Önizleme: {title}",
@@ -174,15 +180,18 @@
         "technical-support": "Teknik Destek"
       },
       "badge": "İletişim",
-      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin"
+      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "Gizlilik Politikası",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Gizlilik"
     },
     "terms": {
       "title": "Hizmet Şartları",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Şartlar"
     },
     "register": {
       "title": "Kayıt ol",
@@ -198,7 +207,6 @@
       "submitting": "Kayıt yapılıyor...",
       "errors": {
         "passwordNotMatch": "Parolalar eşleşmiyor",
-        "registerFailed": "Kayıt başarısız",
         "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
         "invalidEmail": "Lütfen geçerli bir e-posta adresi girin"
       }
@@ -215,8 +223,6 @@
       "submitting": "Giriş yapılıyor...",
       "forgetPassword": "Şifremi unuttum",
       "errors": {
-        "loginFailed": "Giriş başarısız, lütfen tekrar deneyin",
-        "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
         "invalid-account-or-password": "Yanlış kullanıcı adı veya şifre"
       }
     },
@@ -252,7 +258,6 @@
       "about": "Hakkında",
       "displayId": "Kullanıcı Adı",
       "email": "E-posta",
-      "error": "Profil alınamadı",
       "permission": "İzin",
       "uploadCancel": "İptal",
       "uploadApplyNoCrop": "Kırpmadan uygula",
@@ -280,13 +285,11 @@
       "emailVerifyTitle": "E-postayı doğrula",
       "emailBindTitle": "E-postayı bağla",
       "emailChangeTitle": "E-postayı değiştir",
-      "emailSendSuccess": "Başarılı! Doğrulamayı tamamlamak için e-postanızı kontrol edin.",
       "emailPageSubmit": "Gönder",
       "emailChangeSuccess": "E-posta başarıyla değiştirildi!",
       "emailBindFailed": "E-posta bağlama başarısız veya bağlantı süresi doldu. Lütfen yeniden isteyin.",
       "emailGoProfile": "Profile dön",
       "emailVerifying": "Doğrulanıyor...",
-      "requestFailed": "İstek başarısız",
       "passwordReset": "Sıfırla",
       "passwordBindAction": "Parolayı bağla",
       "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin.",
@@ -297,7 +300,11 @@
         "notice": "Grup bildirimi",
         "wealth": "Varlık"
       },
-      "birthDateInvalid": "Geçersiz doğum tarihi"
+      "birthDateInvalid": "Geçersiz doğum tarihi",
+      "cropZoom": "Yakınlaştır",
+      "emailVerifyBadge": "E-posta doğrulama",
+      "emailBindBadge": "E-posta bağlama",
+      "emailChangeBadge": "E-posta değişikliği"
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",
@@ -320,7 +327,8 @@
       "errors": {
         "passwordMismatch": "Parolalar eşleşmiyor",
         "passwordTooShort": "Parola en az 8 karakter olmalıdır"
-      }
+      },
+      "badge": "Parola sıfırlama"
     },
     "valid": {
       "accountRequired": "Hesap zorunludur",
@@ -345,7 +353,8 @@
       "tryConnect": "Ses grubu kimliğine bağlanmayı deneyin:",
       "retryOpen": "RiceCall'ı yeniden başlatmayı deneyin",
       "loading": "Başlangıç...",
-      "unsupported": "Platformunuz şu anda desteklenmiyor."
+      "unsupported": "Platformunuz şu anda desteklenmiyor.",
+      "badge": "Gruba katıl"
     },
     "notFound": {
       "badge": "Sayfa bulunamadı",
@@ -354,9 +363,17 @@
       "hint": "Adresi kontrol edin veya ana sayfaya dönüp yeniden başlayın.",
       "backHome": "Ana sayfaya dön"
     },
+    "error": {
+      "badge": "Bir hata oluştu",
+      "title": "Bu sayfa şu anda gösterilemiyor",
+      "description": "Sayfa yüklenirken bir sorun oluştu. Bu sizin yaptığınız bir şeyden kaynaklanmıyor.",
+      "hint": "Birazdan sayfayı yenileyin veya ana sayfaya dönüp yeniden başlayın.",
+      "backHome": "Ana sayfaya dön"
+    },
     "rules": {
       "title": "Topluluk Kuralları",
-      "lastUpdated": "Son güncelleme"
+      "lastUpdated": "Son güncelleme",
+      "badge": "Kurallar"
     },
     "report": {
       "badge": "Şikayetler",
@@ -396,7 +413,6 @@
       "badge": "Geri bildirim",
       "title": "Geri Bildirim",
       "subtitle": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
-      "intro": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
       "signedInAs": "{name} hesabıyla gönderilecek",
       "nickname": "RiceCall takma adı / hesabı",
       "version": "Kullandığınız sürüm",
@@ -430,12 +446,14 @@
           "yearly": "En avantajlı"
         },
         "buyNow": "Hemen satın al",
+        "comingSoon": "Çok yakında",
         "monthly": "Aylık",
         "per3Months": "3 ayda bir",
         "perMonth": "aylık",
         "perYear": "yıllık",
         "quarterly": "3 Aylık",
-        "yearly": "Yıllık"
+        "yearly": "Yıllık",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "Sıkça Sorulan Sorular"

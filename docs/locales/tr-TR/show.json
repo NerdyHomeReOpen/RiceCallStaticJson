@@ -1,15 +1,15 @@
 {
-  "ui.loading": "Yükleniyor…",
-  "ui.flowerCooldownPrefix": "Yenilenme",
-  "ui.heartCooldownTip": "Kalp {time} içinde yenilenecek",
-  "ui.heart": "Kalp",
   "ui.flower": "Gül",
+  "ui.flowerCooldownPrefix": "Yenilenme",
+  "ui.giftFailedTip": "Hediye gönderilemedi, daha sonra tekrar deneyin",
   "ui.gifted": "hediye etti",
-  "ui.to": "için",
-  "ui.settingsTitle": "Ayarlar",
-  "ui.settingsEffects": "Çiçek efektleri",
-  "ui.settingsGiftLog": "Hediye geçmişi",
+  "ui.heart": "Kalp",
+  "ui.heartCooldownTip": "Kalp {time} içinde yenilenecek",
+  "ui.loading": "Yükleniyor…",
   "ui.noAnchorTip": "Mikrofonda kimse yok",
   "ui.noFlowersTip": "Gülünüz kalmadı, yenilenmesini bekleyin",
-  "ui.giftFailedTip": "Hediye gönderilemedi, daha sonra tekrar deneyin"
+  "ui.settingsEffects": "Çiçek efektleri",
+  "ui.settingsGiftLog": "Hediye geçmişi",
+  "ui.settingsTitle": "Ayarlar",
+  "ui.to": "için"
 }

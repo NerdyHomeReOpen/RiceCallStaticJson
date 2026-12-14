@@ -1,15 +1,15 @@
 {
-  "ui.loading": "加载中…",
-  "ui.flowerCooldownPrefix": "恢复",
-  "ui.heartCooldownTip": "爱心将在 {time} 后恢复",
-  "ui.heart": "爱心",
   "ui.flower": "玫瑰花",
+  "ui.flowerCooldownPrefix": "恢复",
+  "ui.giftFailedTip": "送礼失败，请稍后再试",
   "ui.gifted": "赠送了",
-  "ui.to": "给",
-  "ui.settingsTitle": "设置",
-  "ui.settingsEffects": "送花特效",
-  "ui.settingsGiftLog": "送花记录",
+  "ui.heart": "爱心",
+  "ui.heartCooldownTip": "爱心将在 {time} 后恢复",
+  "ui.loading": "加载中…",
   "ui.noAnchorTip": "目前没有人在麦上",
   "ui.noFlowersTip": "玫瑰花已用完，请等待恢复",
-  "ui.giftFailedTip": "送礼失败，请稍后再试"
+  "ui.settingsEffects": "送花特效",
+  "ui.settingsGiftLog": "送花记录",
+  "ui.settingsTitle": "设置",
+  "ui.to": "给"
 }
