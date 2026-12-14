@@ -16,7 +16,9 @@
       "tooLarge": "Cada archivo debe ocupar {size} MB o menos",
       "invalidType": "Este tipo de archivo no es compatible"
     },
-    "ok": "Aceptar"
+    "ok": "Aceptar",
+    "close": "Cerrar",
+    "id": "ID"
   },
   "footer": {
     "partners": "Socios",
@@ -32,7 +34,9 @@
       "privacy": "Política de privacidad",
       "terms": "Términos del servicio"
     },
-    "partnerLabel": "Socio: {name}"
+    "partnerLabel": "Socio: {name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. Todos los derechos reservados.",
+    "madeBy": "Hecho con ♥ por RiceCall"
   },
   "nav": {
     "home": "Página principal",
@@ -44,7 +48,9 @@
     "register": "Registrarse",
     "account": "Mi cuenta",
     "closeMenu": "Cerrar menú",
-    "openMenu": "Abrir menú"
+    "openMenu": "Abrir menú",
+    "selectLocale": "Seleccionar idioma",
+    "userAvatar": "Avatar del usuario"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "Imagen de preguntas frecuentes"
       }
     },
     "announcement": {
@@ -173,15 +180,18 @@
         "technical-support": "Soporte técnico"
       },
       "badge": "Contacto",
-      "error": "No se pudo cargar la información de contacto, inténtalo de nuevo más tarde"
+      "error": "No se pudo cargar la información de contacto, inténtalo de nuevo más tarde",
+      "ricecallId": "ID de RiceCall"
     },
     "privacy": {
       "title": "Política de privacidad",
-      "lastUpdated": "Última actualización"
+      "lastUpdated": "Última actualización",
+      "badge": "Privacidad"
     },
     "terms": {
       "title": "Términos del servicio",
-      "lastUpdated": "Última actualización"
+      "lastUpdated": "Última actualización",
+      "badge": "Términos"
     },
     "register": {
       "title": "Registrarse",
@@ -290,7 +300,11 @@
         "notice": "Aviso del grupo",
         "wealth": "Riqueza"
       },
-      "birthDateInvalid": "Fecha de nacimiento no válida"
+      "birthDateInvalid": "Fecha de nacimiento no válida",
+      "cropZoom": "Zoom",
+      "emailVerifyBadge": "Verificación de correo",
+      "emailBindBadge": "Vinculación de correo",
+      "emailChangeBadge": "Cambio de correo"
     },
     "forget": {
       "forgetTitle": "¿Has olvidado tu contraseña?",
@@ -313,7 +327,8 @@
       "errors": {
         "passwordMismatch": "Las contraseñas no coinciden",
         "passwordTooShort": "La contraseña debe tener al menos 8 caracteres"
-      }
+      },
+      "badge": "Restablecimiento de contraseña"
     },
     "valid": {
       "accountRequired": "La cuenta es obligatoria",
@@ -338,7 +353,8 @@
       "tryConnect": "Intenta conectarte al ID del grupo:",
       "retryOpen": "Intenta reiniciar RiceCall",
       "loading": "Iniciando...",
-      "unsupported": "Tu plataforma no es compatible actualmente."
+      "unsupported": "Tu plataforma no es compatible actualmente.",
+      "badge": "Unirse al grupo"
     },
     "notFound": {
       "badge": "Página no encontrada",
@@ -356,7 +372,8 @@
     },
     "rules": {
       "title": "Normas de la comunidad",
-      "lastUpdated": "Última actualización"
+      "lastUpdated": "Última actualización",
+      "badge": "Normas"
     },
     "report": {
       "badge": "Reportes",
@@ -435,7 +452,8 @@
         "perMonth": "al mes",
         "perYear": "al año",
         "quarterly": "Trimestral",
-        "yearly": "Anual"
+        "yearly": "Anual",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "Preguntas frecuentes"

@@ -16,7 +16,9 @@
       "tooLarge": "各ファイルは {size} MB 以下にしてください",
       "invalidType": "このファイル形式には対応していません"
     },
-    "ok": "OK"
+    "ok": "OK",
+    "close": "閉じる",
+    "id": "ID"
   },
   "footer": {
     "partners": "パートナー",
@@ -32,7 +34,9 @@
       "privacy": "プライバシーポリシー",
       "terms": "利用規約"
     },
-    "partnerLabel": "パートナー：{name}"
+    "partnerLabel": "パートナー：{name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. 無断転載を禁じます。",
+    "madeBy": "RiceCall が ♥ を込めて制作"
   },
   "nav": {
     "home": "ホーム",
@@ -44,7 +48,9 @@
     "register": "新規登録",
     "account": "アカウント情報",
     "closeMenu": "メニューを閉じる",
-    "openMenu": "メニューを開く"
+    "openMenu": "メニューを開く",
+    "selectLocale": "言語を選択",
+    "userAvatar": "ユーザーアバター"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "まず最新版をダウンロードしているか、バージョン番号を確認してください。問題が続く場合は、Discord の「問題と提案」グループで報告してください。"
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "よくある質問の説明画像"
       }
     },
     "announcement": {
@@ -173,15 +180,18 @@
         "technical-support": "技術サポート"
       },
       "badge": "お問い合わせ",
-      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください"
+      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "プライバシーポリシー",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "プライバシー"
     },
     "terms": {
       "title": "利用規約",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "規約"
     },
     "register": {
       "title": "新規登録",
@@ -290,7 +300,11 @@
         "notice": "グループ通知",
         "wealth": "富の値"
       },
-      "birthDateInvalid": "生年月日が正しくありません"
+      "birthDateInvalid": "生年月日が正しくありません",
+      "cropZoom": "ズーム",
+      "emailVerifyBadge": "メール認証",
+      "emailBindBadge": "メール連携",
+      "emailChangeBadge": "メール変更"
     },
     "forget": {
       "forgetTitle": "パスワードを忘れた",
@@ -313,7 +327,8 @@
       "errors": {
         "passwordMismatch": "2つのパスワードが一致しませんでした。",
         "passwordTooShort": "パスワードは 8 文字以上である必要があります。"
-      }
+      },
+      "badge": "パスワード再設定"
     },
     "valid": {
       "accountRequired": "アカウントは空にできません",
@@ -338,7 +353,8 @@
       "tryConnect": "音声グループ ID に接続してみます:",
       "retryOpen": "RiceCallを再起動してみてください",
       "loading": "起動...",
-      "unsupported": "お使いのプラットフォームは現在サポートされていません。"
+      "unsupported": "お使いのプラットフォームは現在サポートされていません。",
+      "badge": "グループに参加"
     },
     "notFound": {
       "badge": "ページが見つかりません",
@@ -356,7 +372,8 @@
     },
     "rules": {
       "title": "コミュニティルール",
-      "lastUpdated": "最終更新"
+      "lastUpdated": "最終更新",
+      "badge": "ルール"
     },
     "report": {
       "badge": "レポート",
@@ -435,7 +452,8 @@
         "perMonth": "毎月",
         "perYear": "毎年",
         "quarterly": "3か月",
-        "yearly": "1年"
+        "yearly": "1年",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "よくある質問"

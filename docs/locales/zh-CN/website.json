@@ -16,7 +16,9 @@
       "tooLarge": "每个文件不能超过 {size} MB",
       "invalidType": "不支持该文件格式"
     },
-    "ok": "确定"
+    "ok": "确定",
+    "close": "关闭",
+    "id": "ID"
   },
   "footer": {
     "partners": "合作伙伴",
@@ -32,7 +34,9 @@
       "privacy": "隐私政策",
       "terms": "服务条款"
     },
-    "partnerLabel": "合作伙伴：{name}"
+    "partnerLabel": "合作伙伴：{name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. 保留所有权利。",
+    "madeBy": "由 RiceCall 用 ♥ 打造"
   },
   "nav": {
     "home": "首页",
@@ -44,7 +48,9 @@
     "register": "注册",
     "account": "我的账户",
     "closeMenu": "关闭菜单",
-    "openMenu": "打开菜单"
+    "openMenu": "打开菜单",
+    "selectLocale": "选择语言",
+    "userAvatar": "用户头像"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "请先确定自己下载的是最新版本，对照版本号，若持续发生请至 Discord 群「问题及建议」回报。"
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "常见问题说明图片"
       }
     },
     "announcement": {
@@ -173,15 +180,18 @@
         "technical-support": "技术支持"
       },
       "badge": "Contact",
-      "error": "无法加载联系信息，请稍后再试"
+      "error": "无法加载联系信息，请稍后再试",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "隐私政策",
-      "lastUpdated": "最后更新"
+      "lastUpdated": "最后更新",
+      "badge": "隐私保护"
     },
     "terms": {
       "title": "服务条款",
-      "lastUpdated": "最后更新"
+      "lastUpdated": "最后更新",
+      "badge": "使用条款"
     },
     "register": {
       "title": "注册",
@@ -290,7 +300,11 @@
         "notice": "群通知",
         "wealth": "财富"
       },
-      "birthDateInvalid": "出生日期不正确"
+      "birthDateInvalid": "出生日期不正确",
+      "cropZoom": "缩放",
+      "emailVerifyBadge": "邮箱验证",
+      "emailBindBadge": "邮箱绑定",
+      "emailChangeBadge": "邮箱变更"
     },
     "forget": {
       "forgetTitle": "忘记密码",
@@ -313,7 +327,8 @@
       "errors": {
         "passwordMismatch": "两次输入的密码不一致",
         "passwordTooShort": "密码长度至少 8 位"
-      }
+      },
+      "badge": "密码重置"
     },
     "valid": {
       "accountRequired": "账号不能为空",
@@ -338,7 +353,8 @@
       "tryConnect": "尝试连接至语音群 ID：",
       "retryOpen": "重新尝试开启RiceCall",
       "loading": "正在开启...",
-      "unsupported": "您的平台目前不受支持"
+      "unsupported": "您的平台目前不受支持",
+      "badge": "加入语音群"
     },
     "notFound": {
       "badge": "找不到页面",
@@ -356,7 +372,8 @@
     },
     "rules": {
       "title": "平台规范",
-      "lastUpdated": "最后更新"
+      "lastUpdated": "最后更新",
+      "badge": "社区规范"
     },
     "report": {
       "badge": "Report",
@@ -435,7 +452,8 @@
         "perMonth": "每月",
         "perYear": "每年",
         "quarterly": "季度",
-        "yearly": "年度"
+        "yearly": "年度",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "常见问题"

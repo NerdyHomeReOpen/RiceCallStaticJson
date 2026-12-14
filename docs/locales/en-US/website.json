@@ -16,7 +16,9 @@
       "tooLarge": "Each file must be {size} MB or smaller",
       "invalidType": "This file type is not supported"
     },
-    "ok": "OK"
+    "ok": "OK",
+    "close": "Close",
+    "id": "ID"
   },
   "footer": {
     "partners": "Partners",
@@ -32,7 +34,9 @@
       "privacy": "Privacy policy",
       "terms": "Terms of service"
     },
-    "partnerLabel": "Partner: {name}"
+    "partnerLabel": "Partner: {name}",
+    "copyright": "Copyright © {year} ricecall.com.tw. All rights reserved.",
+    "madeBy": "Made with ♥ by the RiceCall"
   },
   "nav": {
     "home": "Home",
@@ -44,7 +48,9 @@
     "register": "Register",
     "account": "My account",
     "closeMenu": "Close menu",
-    "openMenu": "Open menu"
+    "openMenu": "Open menu",
+    "selectLocale": "Select language",
+    "userAvatar": "User avatar"
   },
   "pages": {
     "home": {
@@ -138,7 +144,8 @@
             "answer": "Ensure you have the latest version. If it persists, report in Discord."
           }
         },
-        "badge": "FAQ"
+        "badge": "FAQ",
+        "imageAlt": "FAQ illustration"
       }
     },
     "announcement": {
@@ -173,15 +180,18 @@
         "technical-support": "Technical support"
       },
       "badge": "Contact",
-      "error": "Could not load the contacts, please try again later"
+      "error": "Could not load the contacts, please try again later",
+      "ricecallId": "RiceCall ID"
     },
     "privacy": {
       "title": "Privacy policy",
-      "lastUpdated": "Last updated"
+      "lastUpdated": "Last updated",
+      "badge": "Privacy Policy"
     },
     "terms": {
       "title": "Terms of service",
-      "lastUpdated": "Last updated"
+      "lastUpdated": "Last updated",
+      "badge": "Terms of Service"
     },
     "register": {
       "title": "Register",
@@ -290,7 +300,11 @@
         "notice": "Notice",
         "wealth": "Wealth"
       },
-      "birthDateInvalid": "Invalid date of birth"
+      "birthDateInvalid": "Invalid date of birth",
+      "cropZoom": "Zoom",
+      "emailVerifyBadge": "Email Verification",
+      "emailBindBadge": "Email Bind",
+      "emailChangeBadge": "Email Change"
     },
     "forget": {
       "forgetTitle": "Forget the password",
@@ -313,7 +327,8 @@
       "errors": {
         "passwordMismatch": "Passwords do not match",
         "passwordTooShort": "Password must be at least 8 characters"
-      }
+      },
+      "badge": "Password Reset"
     },
     "valid": {
       "accountRequired": "Account is required",
@@ -338,7 +353,8 @@
       "tryConnect": "Try connecting to the voice group ID:",
       "retryOpen": "Try restarting RiceCall",
       "loading": "Starting...",
-      "unsupported": "Your platform is currently unsupported."
+      "unsupported": "Your platform is currently unsupported.",
+      "badge": "Join Group"
     },
     "notFound": {
       "badge": "Page Not Found",
@@ -356,7 +372,8 @@
     },
     "rules": {
       "title": "Community Rules",
-      "lastUpdated": "Last updated"
+      "lastUpdated": "Last updated",
+      "badge": "Community Rules"
     },
     "report": {
       "badge": "Report",
@@ -435,7 +452,8 @@
         "perMonth": "per month",
         "perYear": "per year",
         "quarterly": "Quarterly",
-        "yearly": "Yearly"
+        "yearly": "Yearly",
+        "price": "NT$ {price}"
       },
       "faq": {
         "title": "FAQs"
