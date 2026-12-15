@@ -295,7 +295,6 @@
       "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。",
       "emailSuccess": "メールアドレスを更新しました",
       "serverModal": {
-        "announcement": "グループのお知らせ",
         "createdAt": "作成日時",
         "notice": "グループ通知",
         "wealth": "富の値"

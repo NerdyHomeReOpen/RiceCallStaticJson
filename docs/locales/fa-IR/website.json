@@ -295,7 +295,6 @@
       "recaptchaFailed": "تأیید reCAPTCHA ناموفق بود، لطفاً بعداً دوباره امتحان کنید.",
       "emailSuccess": "ایمیل شما به‌روزرسانی شد",
       "serverModal": {
-        "announcement": "اطلاعیه گروه",
         "createdAt": "تاریخ ایجاد",
         "notice": "اعلان گروه",
         "wealth": "ثروت"

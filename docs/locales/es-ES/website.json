@@ -295,7 +295,6 @@
       "recaptchaFailed": "La verificación reCAPTCHA ha fallado, inténtalo de nuevo más tarde.",
       "emailSuccess": "Tu correo electrónico se ha actualizado",
       "serverModal": {
-        "announcement": "Anuncio del grupo",
         "createdAt": "Fecha de creación",
         "notice": "Aviso del grupo",
         "wealth": "Riqueza"
