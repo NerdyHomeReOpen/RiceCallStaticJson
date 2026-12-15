@@ -295,7 +295,6 @@
       "recaptchaFailed": "reCAPTCHA 验证失败，请稍后再试",
       "emailSuccess": "邮箱已更新",
       "serverModal": {
-        "announcement": "群公告",
         "createdAt": "创建时间",
         "notice": "群通知",
         "wealth": "财富"

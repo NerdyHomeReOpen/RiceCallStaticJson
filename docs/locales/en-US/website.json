@@ -295,7 +295,6 @@
       "recaptchaFailed": "reCAPTCHA verification failed, please try again later.",
       "emailSuccess": "Your email has been updated",
       "serverModal": {
-        "announcement": "Announcement",
         "createdAt": "Created",
         "notice": "Notice",
         "wealth": "Wealth"

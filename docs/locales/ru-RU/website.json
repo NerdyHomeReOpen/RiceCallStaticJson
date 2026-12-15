@@ -295,7 +295,6 @@
       "recaptchaFailed": "Проверка reCAPTCHA не пройдена, повторите попытку позже.",
       "emailSuccess": "Адрес эл. почты обновлён",
       "serverModal": {
-        "announcement": "Объявление группы",
         "createdAt": "Дата создания",
         "notice": "Уведомление группы",
         "wealth": "Вклад"
