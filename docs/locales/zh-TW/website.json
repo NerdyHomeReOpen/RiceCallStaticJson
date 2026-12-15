@@ -50,6 +50,7 @@
     "closeMenu": "關閉菜單",
     "openMenu": "開啟選單",
     "selectLocale": "選擇語言",
+    "darkMode": "深色模式",
     "userAvatar": "使用者頭像"
   },
   "pages": {

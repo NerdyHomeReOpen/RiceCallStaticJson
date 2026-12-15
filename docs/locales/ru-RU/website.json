@@ -50,6 +50,7 @@
     "closeMenu": "Закрыть меню",
     "openMenu": "Открыть меню",
     "selectLocale": "Выбрать язык",
+    "darkMode": "Тёмная тема",
     "userAvatar": "Аватар пользователя"
   },
   "pages": {
