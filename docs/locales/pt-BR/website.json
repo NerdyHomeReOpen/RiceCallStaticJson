@@ -295,7 +295,6 @@
       "recaptchaFailed": "A verificação do reCAPTCHA falhou. Tente novamente mais tarde.",
       "emailSuccess": "Seu e-mail foi atualizado",
       "serverModal": {
-        "announcement": "Anúncio do grupo",
         "createdAt": "Criado em",
         "notice": "Aviso do grupo",
         "wealth": "Fortuna"

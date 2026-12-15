@@ -295,7 +295,6 @@
       "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin.",
       "emailSuccess": "E-posta adresiniz güncellendi",
       "serverModal": {
-        "announcement": "Grup duyurusu",
         "createdAt": "Oluşturulma tarihi",
         "notice": "Grup bildirimi",
         "wealth": "Varlık"
