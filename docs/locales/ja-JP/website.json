@@ -50,6 +50,7 @@
     "closeMenu": "メニューを閉じる",
     "openMenu": "メニューを開く",
     "selectLocale": "言語を選択",
+    "darkMode": "ダークモード",
     "userAvatar": "ユーザーアバター"
   },
   "pages": {
