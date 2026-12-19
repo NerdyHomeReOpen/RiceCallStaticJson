@@ -1,5 +1,5 @@
-<!-- Generated from RiceCallBlueprint/docs/operations/repos/static-json.md by scripts/sync-readmes.mjs. Do not edit; change the source and run the script. -->
-# RiceCall Static JSON
+<!-- Generated from RiceCallBlueprint/docs/readmes/static-json.md by scripts/sync-readmes.mjs. Do not edit; change the source and run the script. -->
+# RiceCall StaticJson
 
 RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `https://docs.ricecall.com`，`dev` 在 `https://docs-dev.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
 
