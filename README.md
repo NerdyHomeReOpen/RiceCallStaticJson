@@ -1,16 +1,17 @@
+<!-- Generated from RiceCallBlueprint/docs/operations/repos/static-json.md by scripts/sync-readmes.mjs. Do not edit; change the source and run the script. -->
 # RiceCall Static JSON
 
 RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `https://docs.ricecall.com`，`dev` 在 `https://docs-dev.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
 
 ## 設定
 
-需要 Node.js 與 Yarn 1.22.22（`corepack enable`）；不需要 `.env` 或資料庫。
+需要 Node.js 26.13.1（`.node-version`）與 Yarn 1.22.22（`corepack enable`）；不需要 `.env` 或資料庫。
 
 | 位置 | 內容 |
 | --- | --- |
 | `docs/locales/<語系>/*.json` | 翻譯檔，`zh-TW` 是來源語系 |
 | `docs/country.json`、`docs/staff.json` | 國家清單、工作人員清單 |
-| `crowdin.yml` | Crowdin 從 `zh-TW` 翻出其他語系的路徑設定 |
+| `crowdin.yml` | Crowdin 的路徑設定；Crowdin 之後會移除 |
 
 ## 開發
 
@@ -42,4 +43,4 @@ Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/bui
   ```
 
 - 剛部署完拿到舊內容是快取（`dist/_headers` 設定 10 分鐘），最多等 10 分鐘，或在網址後加 `?t=<任意數字>`。
-- Crowdin 的 PR（分支 `l10n_main`）要確認每個檔案都落在 `docs/locales/<語系>/` 底下，也沒有刪掉正式版還在用的 key，才可以合併。
+- Crowdin 開的 PR（分支 `l10n_main`、`l10n_dev`）不要合併，翻譯直接改各語系檔。
