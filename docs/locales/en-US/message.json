@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "Your microphone has been disabled by the administrator [{{operator}}]",
   "forbid-user-text-in-channel": "[{{target}}] has been forbidden to send text messages by administrator [{{operator}}].",
   "forbid-user-voice-in-channel": "[{{target}}]'s voice has been disabled by administrator [{{operator}}].",
+  "friend-group-limit-exceeded": "Cannot create the group; you already have the maximum of 20.",
   "get-data-failed": "Couldn't get the data. Please try again later.",
   "get-show-viewer-failed": "Failed to load your gift status. Please try again later.",
   "increase-queue-time": "Administrator [{{operator}}] has doubled the queue time [{{target}}]",

@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "Seu microfone foi desabilitado por 【{{operator}}】.",
   "forbid-user-text-in-channel": "【{{operator}}】 desabilitou as mensagens de 【{{target}}】.",
   "forbid-user-voice-in-channel": "【{{operator}}】 desabilitou o microfone de 【{{target}}】.",
+  "friend-group-limit-exceeded": "Não é possível criar o grupo de amigos; você já tem o máximo de 20.",
   "get-data-failed": "Erro ao obter os dados. Tente novamente mais tarde.",
   "get-show-viewer-failed": "Falha ao carregar o status dos seus presentes. Tente novamente mais tarde.",
   "increase-queue-time": "O administrador 【{{operator}}】 dobrou o tempo de fila de 【{{target}}】.",

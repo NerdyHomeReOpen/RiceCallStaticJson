@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "Ваш голос отключен администратором [{{operator}}].",
   "forbid-user-text-in-channel": "【{{target}}】был заблокирован чат администратором 【{{operator}}】.",
   "forbid-user-voice-in-channel": "【{{target}}】был отключен голос администратором 【{{operator}}】.",
+  "friend-group-limit-exceeded": "Не удалось создать группу друзей: достигнут максимум в 20 групп.",
   "get-data-failed": "Не удалось получить данные. Повторите попытку позже.",
   "get-show-viewer-failed": "Не удалось загрузить данные о подарках. Повторите попытку позже.",
   "increase-queue-time": "Администратор [{{operator}}] удвоил время очереди [{{target}}]",

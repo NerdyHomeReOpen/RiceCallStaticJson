@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "管理者[{{operator}}]により音声が禁止されました。",
   "forbid-user-text-in-channel": "[{{target}}]は管理者[{{operator}}]によりテキストメッセージの送信を禁止されました。",
   "forbid-user-voice-in-channel": "[{{target}}]は管理者[{{operator}}]により音声を禁止されました。",
+  "friend-group-limit-exceeded": "友達グループを作成できません。上限の 20 個に達しています。",
   "get-data-failed": "データの取得に失敗しました。しばらくしてからもう一度お試しください。",
   "get-show-viewer-failed": "ギフト情報の取得に失敗しました。しばらくしてからもう一度お試しください。",
   "increase-queue-time": "管理者[{{operator}}]が[{{target}}]の発言時間を倍に増やしました。",

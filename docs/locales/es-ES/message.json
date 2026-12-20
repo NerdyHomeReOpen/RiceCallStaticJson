@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "El administrador [{{operator}}] te ha bloqueado la voz.",
   "forbid-user-text-in-channel": "El administrador {{operator}} ha bloqueado el chat de texto a {{target}}.",
   "forbid-user-voice-in-channel": "【{{target}}】ha sido bloqueado del chat de voz por el administrador 【{{operator}}】.",
+  "friend-group-limit-exceeded": "No se puede crear el grupo de amigos; ya tienes el máximo de 20.",
   "get-data-failed": "Error al obtener los datos, por favor inténtalo de nuevo más tarde",
   "get-show-viewer-failed": "No se pudo cargar el estado de tus regalos. Inténtalo de nuevo más tarde.",
   "increase-queue-time": "El administrador 【{{operator}}】ha duplicado el tiempo de cola a 【{{target}}】",
