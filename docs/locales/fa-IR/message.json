@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "شما توسط مدیر 【{{operator}}】 از صحبت کردن صوتی منع شده‌اید.",
   "forbid-user-text-in-channel": "کاربر 【{{target}}】 توسط مدیر 【{{operator}}】 از ارسال پیام متنی منع شد.",
   "forbid-user-voice-in-channel": "کاربر 【{{target}}】 توسط مدیر 【{{operator}}】 از صحبت کردن صوتی منع شد.",
+  "friend-group-limit-exceeded": "نمی‌توان گروه دوستان ساخت؛ به حداکثر ۲۰ گروه رسیده‌اید.",
   "get-data-failed": "دریافت اطلاعات ناموفق بود، لطفاً بعداً دوباره امتحان کنید",
   "get-show-viewer-failed": "بارگیری وضعیت هدیه‌های شما ناموفق بود. لطفاً بعداً دوباره امتحان کنید.",
   "increase-queue-time": "مدیر 【{{operator}}】 زمان صحبت کردن 【{{target}}】 را دو برابر کرد.",

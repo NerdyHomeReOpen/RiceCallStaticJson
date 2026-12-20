@@ -93,6 +93,7 @@
   "forbade-voice-in-channel": "您被管理員【{{operator}}】禁止語音。",
   "forbid-user-text-in-channel": "【{{target}}】被管理員【{{operator}}】禁止傳送文字訊息。",
   "forbid-user-voice-in-channel": "【{{target}}】被管理員【{{operator}}】禁止語音。",
+  "friend-group-limit-exceeded": "無法創建好友分組，已達 20 個的上限。",
   "get-data-failed": "獲取資料失敗，請稍後再試。",
   "get-show-viewer-failed": "取得送禮狀態失敗，請稍後再試。",
   "increase-queue-time": "管理員【{{operator}}】將【{{target}}】的發言時間增加一倍。",
