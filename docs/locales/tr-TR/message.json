@@ -157,7 +157,7 @@
   "send-message-failed": "Mesaj gönderilemedi, lütfen daha sonra tekrar deneyin",
   "send-notify-failed": "Sistem bildirimi gönderilemedi, lütfen daha sonra tekrar deneyin.",
   "send-password-forget-mail-failed": "\"Şifremi Unuttum\" isteği başarısız oldu.",
-  "send-password-forget-mail-success": "Size bir e-posta gönderdik. Şifrenizi sıfırlamak için içindeki bağlantıyı açın.",
+  "send-password-forget-mail-success": "Bu hesap varsa ve etkinleştirilmişse ona bir e-posta gönderdik. Şifrenizi sıfırlamak için içindeki bağlantıyı açın.",
   "send-shake-window": "Diğer tarafa bir pencere titreşimi gönderdiniz",
   "send-show-gift-failed": "Hediye gönderilemedi. Lütfen daha sonra tekrar deneyin.",
   "server-alert": "<@{{userName}}-{{userPermissionLevel}}-{{userGender}}> Grup Yayını:",

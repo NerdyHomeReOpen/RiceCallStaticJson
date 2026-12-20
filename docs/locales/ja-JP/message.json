@@ -157,7 +157,7 @@
   "send-message-failed": "メッセージの送信に失敗しました。しばらくしてからもう一度お試しください。",
   "send-notify-failed": "システム通知の送信に失敗しました。しばらくしてからもう一度お試しください。",
   "send-password-forget-mail-failed": "パスワード再設定のリクエストに失敗しました。",
-  "send-password-forget-mail-success": "パスワード再設定のメールを送信しました。メール内のリンクからパスワードを再設定してください。",
+  "send-password-forget-mail-success": "このアカウントが存在し有効化されている場合、パスワード再設定のメールを送信しました。メール内のリンクからパスワードを再設定してください。",
   "send-shake-window": "相手にウィンドウシェイクを送信しました。",
   "send-show-gift-failed": "ギフトの送信に失敗しました。しばらくしてからもう一度お試しください。",
   "server-alert": "<@{{userName}}-{{userPermissionLevel}}-{{userGender}}> からのグループのお知らせ:",

@@ -157,7 +157,7 @@
   "send-message-failed": "Erro ao enviar mensagem. Tente novamente mais tarde.",
   "send-notify-failed": "Falha ao enviar notificação do sistema. Tente novamente mais tarde.",
   "send-password-forget-mail-failed": "A solicitação \"Esqueci minha senha\" falhou.",
-  "send-password-forget-mail-success": "Enviamos um e-mail para você. Abra o link nele para redefinir sua senha.",
+  "send-password-forget-mail-success": "Se esta conta existir e estiver ativada, enviamos um e-mail para ela. Abra o link nele para redefinir sua senha.",
   "send-shake-window": "Você enviou uma vibração de janela",
   "send-show-gift-failed": "Falha ao enviar o presente. Tente novamente mais tarde.",
   "server-alert": "Transmissão do servidor de <@{{userName}}-{{userPermissionLevel}}-{{userGender}}>:",
