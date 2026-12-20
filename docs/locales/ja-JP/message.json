@@ -60,6 +60,7 @@
   "create-channel-failed": "チャンネルを作成できませんでした。しばらくしてからもう一度お試しください。",
   "create-friend-group-failed": "友達グループの作成に失敗しました。しばらくしてからもう一度お試しください。",
   "create-server-failed": "ボイスグループの作成に失敗しました。しばらくしてからもう一度お試しください。",
+  "data-not-found": "データが見つかりません。",
   "delete-channel-failed": "チャンネルの削除に失敗しました。しばらくしてからもう一度お試しください。",
   "delete-friend-application-failed": "友達リクエストの削除に失敗しました。しばらくしてからもう一度お試しください。",
   "delete-friend-failed": "友達の削除に失敗しました。しばらくしてからもう一度お試しください。",

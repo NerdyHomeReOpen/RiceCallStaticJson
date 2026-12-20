@@ -60,6 +60,7 @@
   "create-channel-failed": "The channel could not be created. Please try again later.",
   "create-friend-group-failed": "Failed to create a group. Please try again later.",
   "create-server-failed": "Failed to create a group. Please try again later.",
+  "data-not-found": "Data not found.",
   "delete-channel-failed": "The channel could not be deleted. Please try again later.",
   "delete-friend-application-failed": "Failed to delete a friend. Please try again later.",
   "delete-friend-failed": "Failed to delete a friend. Please try again later.",
