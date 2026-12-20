@@ -60,6 +60,7 @@
   "create-channel-failed": "Kanal oluşturulamadı, lütfen daha sonra tekrar deneyin",
   "create-friend-group-failed": "Arkadaş grubu oluşturulamadı, lütfen daha sonra tekrar deneyin",
   "create-server-failed": "Ses grubu oluşturulamadı, lütfen daha sonra tekrar deneyin",
+  "data-not-found": "Veri bulunamadı",
   "delete-channel-failed": "Kanal silinemedi, lütfen daha sonra tekrar deneyin",
   "delete-friend-application-failed": "Arkadaşlık isteği silinemedi, lütfen daha sonra tekrar deneyin",
   "delete-friend-failed": "Arkadaş silinemedi, lütfen daha sonra tekrar deneyin",

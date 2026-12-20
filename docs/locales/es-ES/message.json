@@ -60,6 +60,7 @@
   "create-channel-failed": "Error al crear el canal, por favor inténtalo de nuevo más tarde",
   "create-friend-group-failed": "Error al crear la categoría, por favor, inténtalo de nuevo más tarde",
   "create-server-failed": "Error al crear grupo, por favor inténtalo de nuevo más tarde",
+  "data-not-found": "No se encontraron los datos.",
   "delete-channel-failed": "Error al eliminar el canal, por favor inténtalo de nuevo más tarde",
   "delete-friend-application-failed": "Error al eliminar solicitud de contacto, por favor, inténtalo de nuevo más tarde",
   "delete-friend-failed": "Error al eliminar el contacto, por favor, inténtalo de nuevo más tarde",

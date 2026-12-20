@@ -60,6 +60,7 @@
   "create-channel-failed": "創建頻道失敗，請稍後再試。",
   "create-friend-group-failed": "創建好友分組失敗，請稍後再試。",
   "create-server-failed": "創建語音群失敗，請稍後再試。",
+  "data-not-found": "找不到資料。",
   "delete-channel-failed": "刪除頻道失敗，請稍後再試。",
   "delete-friend-application-failed": "刪除好友申請失敗，請稍後再試。",
   "delete-friend-failed": "刪除好友失敗，請稍後再試。",
