@@ -157,7 +157,7 @@
   "send-message-failed": "发送消息失败，请稍后再试。",
   "send-notify-failed": "发送系统通知失败，请稍后再试。",
   "send-password-forget-mail-failed": "忘记密码请求失败。",
-  "send-password-forget-mail-success": "已发送重置密码的邮件，请到邮箱点击邮件中的链接重置密码。",
+  "send-password-forget-mail-success": "如果该账号存在且已启用，我们已发送重置密码的邮件，请到邮箱点击邮件中的链接重置密码。",
   "send-shake-window": "您向对方发送了一次窗口震动。",
   "send-show-gift-failed": "送礼失败，请稍后再试。",
   "server-alert": "<@{{userName}}-{{userPermissionLevel}}-{{userGender}}> 群广播:",

@@ -157,7 +157,7 @@
   "send-message-failed": "發送訊息失敗，請稍後再試。",
   "send-notify-failed": "發送系統通知失敗，請稍後再試。",
   "send-password-forget-mail-failed": "忘記密碼請求失敗。",
-  "send-password-forget-mail-success": "已寄出重設密碼的信件，請至信箱點擊信中的連結重設密碼。",
+  "send-password-forget-mail-success": "如果這個帳號存在且已啟用，我們已寄出重設密碼的信件，請至信箱點擊信中的連結重設密碼。",
   "send-shake-window": "您向對方發送了一次視窗震動。",
   "send-show-gift-failed": "送禮失敗，請稍後再試。",
   "server-alert": "<@{{userName}}-{{userPermissionLevel}}-{{userGender}}> 群廣播:",

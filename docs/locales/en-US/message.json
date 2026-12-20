@@ -157,7 +157,7 @@
   "send-message-failed": "Failed to send a message. Please try again later.",
   "send-notify-failed": "Failed to send system notification, please try again later.",
   "send-password-forget-mail-failed": "The \"Forgot Password\" request failed.",
-  "send-password-forget-mail-success": "We sent you an email. Open the link in it to reset your password.",
+  "send-password-forget-mail-success": "If this account exists and is activated, we sent it an email. Open the link in it to reset your password.",
   "send-shake-window": "You have sent a window vibration",
   "send-show-gift-failed": "Failed to send the gift. Please try again later.",
   "server-alert": "Group announcement from <@{{userName}}-{{userPermissionLevel}}-{{userGender}}>:",
