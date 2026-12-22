@@ -417,7 +417,7 @@
   },
   "not-public-recent-servers": {
     "top": "La otra parte no ha revelado la información.",
-    "bottom": "Visitas recientes del público\n"
+    "bottom": "Visitas recientes del público"
   },
   "not-save-message-history-label": "No guardar el historial de mensajes de chat",
   "note": "Nota",

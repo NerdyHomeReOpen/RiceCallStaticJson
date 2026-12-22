@@ -152,7 +152,7 @@
   "join-queue-failed": "Не удалось встать в очередь, повторите попытку позже",
   "kick-user-from-channel": "[{{target}}] удален(а) с канала администратором [{{operator}}]",
   "kick-user-from-server": "[{{target}}] удален(а) из группы администратором [{{operator}}]",
-  "kicked-from-channel": "Вы были выгнаны из канала [{{channel}}] администратором [{{operator}}] ",
+  "kicked-from-channel": "Вы были выгнаны из канала [{{channel}}] администратором [{{operator}}]",
   "kicked-from-server": "Вас выгнали из группы",
   "leave-queue-failed": "Не удалось выйти из очереди, повторите попытку позже",
   "link-preview-unavailable": "Не удалось получить предпросмотр ссылки.",
