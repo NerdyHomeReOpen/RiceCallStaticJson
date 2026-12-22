@@ -91,7 +91,7 @@
             "desc": "低 CPU 与内存占用，游戏中也流畅"
           }
         },
-        "badge": "Features"
+        "badge": "功能"
       },
       "interface": {
         "title": "为游戏而生的多人语音",
@@ -101,11 +101,11 @@
         "prev": "上一张图片",
         "next": "下一张图片",
         "toggle": "切换图片",
-        "badge": "Interface"
+        "badge": "界面"
       },
       "faq": {
         "title": "常见问题",
-        "subtitle": "FAQs",
+        "subtitle": "常见问题",
         "items": {
           "q1": {
             "question": "如何增加个人的经验值？",
@@ -145,7 +145,7 @@
             "answer": "请先确定自己下载的是最新版本，对照版本号，若持续发生请至 Discord 群「问题及建议」回报。"
           }
         },
-        "badge": "FAQ",
+        "badge": "问答",
         "imageAlt": "常见问题说明图片"
       }
     },
@@ -167,9 +167,9 @@
       "title": "联系我们",
       "empty": "暂无资讯",
       "jobs": {
-        "CEO": "CEO",
-        "CTO": "CTO",
-        "COO-taiwan": "COO-台湾",
+        "CEO": "首席执行官",
+        "CTO": "首席技术官",
+        "COO-taiwan": "台湾首席运营官",
         "COO-russia": "COO-俄罗斯",
         "COO-brazil": "COO-巴西",
         "COO-iran": "伊朗营运长",
@@ -180,7 +180,7 @@
         "machine-network": "机器网络",
         "technical-support": "技术支持"
       },
-      "badge": "Contact",
+      "badge": "联系",
       "error": "无法加载联系信息，请稍后再试",
       "ricecallId": "RiceCall ID"
     },
@@ -376,7 +376,7 @@
       "badge": "社区规范"
     },
     "report": {
-      "badge": "Report",
+      "badge": "违规举报",
       "title": "举报",
       "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人信息保密。",
       "loginRequired": "请先登录再举报。",
@@ -410,7 +410,7 @@
       "rulesLink": "查看平台规范"
     },
     "feedback": {
-      "badge": "Feedback",
+      "badge": "反馈",
       "title": "意见反馈",
       "subtitle": "对 RiceCall 有任何建议或遇到问题，请告诉我们。开发团队会逐一查看，并尽快回复。",
       "signedInAs": "将以 {name} 的账号提交",
@@ -435,10 +435,10 @@
     },
     "vip": {
       "badge": {
-        "faq": "VIP FAQ",
-        "growth": "VIP Growth",
-        "privileges": "VIP Privileges",
-        "system": "VIP System"
+        "faq": "VIP 问答",
+        "growth": "VIP 成长",
+        "privileges": "VIP 特权",
+        "system": "VIP 系统"
       },
       "billing": {
         "badge": {
@@ -510,7 +510,7 @@
       "title": "VIP 会员系统"
     },
     "status": {
-      "badge": "Status",
+      "badge": "状态",
       "title": "服务器状态"
     }
   },

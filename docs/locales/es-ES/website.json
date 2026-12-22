@@ -145,7 +145,7 @@
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
         },
-        "badge": "FAQ",
+        "badge": "Preguntas",
         "imageAlt": "Imagen de preguntas frecuentes"
       }
     },
@@ -169,7 +169,7 @@
       "jobs": {
         "CEO": "Director ejecutivo",
         "CTO": "Director técnico",
-        "COO-taiwan": "COO, Taiwán",
+        "COO-taiwan": "Director de operaciones (Taiwán)",
         "COO-russia": "COO, Rusia",
         "COO-brazil": "COO, Brasil",
         "COO-iran": "Director de Operaciones de Irán",

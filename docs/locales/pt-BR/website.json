@@ -169,7 +169,7 @@
       "jobs": {
         "CEO": "Diretor executivo",
         "CTO": "Diretor de Tecnologia",
-        "COO-taiwan": "COO, Taiwan",
+        "COO-taiwan": "Diretor de operações (Taiwan)",
         "COO-russia": "COO, Rússia",
         "COO-brazil": "COO, Brasil",
         "COO-iran": "Diretor de Operações Iraniano",
@@ -376,7 +376,7 @@
       "badge": "Regras"
     },
     "report": {
-      "badge": "Report",
+      "badge": "Denúncias",
       "title": "Denunciar",
       "subtitle": "Conte para nós sobre um usuário ou grupo que viole as regras da comunidade. A equipe de moderação vai analisar o caso o quanto antes e manter sua denúncia em sigilo.",
       "loginRequired": "Entre na sua conta antes de fazer uma denúncia.",
