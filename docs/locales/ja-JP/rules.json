@@ -1,65 +1,69 @@
 {
-  "intro": "RiceCall is a place to chat, sing and make friends together. To keep it safe for everyone, please follow these rules. Accounts or groups that break them may be warned, muted, suspended or disbanded by the moderation team, depending on the case.",
+  "intro": "RiceCall は、みんなでおしゃべりをしたり、歌ったり、友達を作ったりする場所です。誰もが安心して利用できるように、以下のルールを守ってください。ルールに違反したアカウントまたはグループに対して、運営チームは状況に応じて警告、発言禁止、利用停止、解散の処分を行うことがあります。",
   "sections": [
     {
-      "title": "1. Respect others",
+      "title": "1. 他人を尊重する",
       "items": [
-        "Do not insult, harass, threaten or bully other users",
-        "Do not post content that discriminates by race, gender, religion, nationality, sexual orientation or disability",
-        "Do not share other people's personal information (real name, address, phone number, photos and so on)"
+        "他のユーザーへの侮辱、嫌がらせ、脅迫、いじめは禁止です",
+        "人種、性別、宗教、国籍、性的指向、障害を理由に差別する発言は禁止です",
+        "他人の個人情報（本名、住所、電話番号、写真など）を公開することは禁止です"
       ]
     },
     {
-      "title": "2. Content",
+      "title": "2. コンテンツ",
       "items": [
-        "Do not send pornographic, nude or sexually suggestive content; anything involving minors is strictly forbidden and will be reported to the authorities",
-        "Do not send gory or violent content, or content that encourages self-harm or crime",
-        "Do not spread rumours, false information or content that infringes copyright"
+        "ポルノ、裸体、性的な暗示を含むコンテンツの送信は禁止です。未成年者に関わるものは一切禁止し、関係機関に引き渡します",
+        "流血、暴力、自傷、犯罪をあおるコンテンツの送信は禁止です",
+        "デマ、虚偽の情報、他人の著作権を侵害するコンテンツを広めることは禁止です"
       ]
     },
     {
-      "title": "3. Scams and advertising",
+      "title": "3. 詐欺と広告",
       "items": [
-        "Do not scam others or ask for money, items, accounts or passwords",
-        "Do not send unsolicited ads, promotions, floods or repeated messages",
-        "Do not promote gambling, illegal trade or other unlawful activities"
+        "いかなる形の詐欺も、金品やアカウント、パスワードを要求することも禁止です",
+        "許可なく広告や宣伝を送信すること、連投や大量の繰り返しメッセージを送信することは禁止です",
+        "賭博、違法な取引、その他の違法行為の宣伝は禁止です"
       ]
     },
     {
-      "title": "4. Accounts and identity",
-      "items": ["Do not impersonate staff, moderators or other users", "Do not buy, sell, rent or share accounts", "Do not use additional accounts to evade a suspension or penalty"]
+      "title": "4. アカウントと身元",
+      "items": ["公式スタッフ、管理者、他のユーザーになりすますことは禁止です", "アカウントの売買、貸し出し、共有は禁止です", "複数のアカウントを使って利用停止や処分を逃れることは禁止です"]
     },
     {
-      "title": "5. Groups and channels",
+      "title": "5. グループとチャンネル",
       "items": [
-        "Group owners and admins must moderate their groups by these rules and must not allow violations",
-        "Group names, avatars, announcements and channel names are covered by these rules too",
-        "Do not abuse moderation powers to harass or target members"
+        "グループの所有者と管理者は、このルールに従って自分のグループを管理し、違反コンテンツを放置してはいけません",
+        "グループ名、アバター、お知らせ、チャンネル名にもこのルールが適用されます",
+        "管理権限を乱用してメンバーに嫌がらせをしたり、特定のメンバーを狙ったりすることは禁止です"
       ]
     },
     {
-      "title": "6. Voice and streaming",
+      "title": "6. 音声とライブ配信",
       "items": [
-        "Do not play disruptive noise or music in voice channels",
-        "Do not record or rebroadcast other people's voice or video without consent",
-        "Streams and performances are covered by these rules too"
+        "ボイスチャンネルで迷惑な騒音や音楽を流して他人の邪魔をすることは禁止です",
+        "同意なく他人の音声や映像を録音、録画、再配信することは禁止です",
+        "ライブ配信やパフォーマンスの内容にもこのルールが適用されます"
       ]
     },
     {
-      "title": "7. Security",
-      "items": ["Do not use cheats, bots or modified clients", "Do not attack, break into or disrupt RiceCall services", "Report vulnerabilities to us; do not exploit or share them"]
-    },
-    {
-      "title": "8. Reports and appeals",
+      "title": "7. システムの安全",
       "items": [
-        "To report a violation, choose Report in the direct message window or the group settings, and attach screenshots or other evidence",
-        "Do not file false or repeated reports",
-        "To appeal a penalty, use the feedback form"
+        "チートツール、自動化プログラム、改造したクライアントの使用は禁止です",
+        "RiceCall のサービスへの攻撃、侵入、妨害は禁止です",
+        "脆弱性を見つけた場合は運営に報告してください。悪用したり広めたりすることは禁止です"
       ]
     },
     {
-      "title": "9. Changes",
-      "paragraph": "These rules may change at any time; continuing to use RiceCall means you accept the changes. Cases not listed here are decided by the moderation team under the Terms of Service."
+      "title": "8. 通報と異議申し立て",
+      "items": [
+        "違反行為を見つけた場合は、ダイレクトメッセージのウィンドウまたはグループの設定で「報告」を選び、スクリーンショットなどの証拠を添付してください",
+        "悪意のある通報や繰り返しの通報はしないでください",
+        "処分に疑問がある場合は、ご意見・ご要望フォームから異議を申し立てることができます"
+      ]
+    },
+    {
+      "title": "9. ルールの更新",
+      "paragraph": "このルールは随時更新されることがあり、更新後も引き続き利用した場合は同意したものとみなされます。このルールに記載のない事項は、運営チームが利用規約に基づいて判断します。"
     }
   ]
 }
