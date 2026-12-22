@@ -513,7 +513,7 @@
   "restore": "Geri yükle",
   "right-click-to-process": "İşlemek için sağ tıklayın",
   "rtc-disconnect": "Ses bağlantısı kesildi",
-  "rtc-disconnect-message": "{{0}} bağlantı kesintisi tespit ettik. Bağlantı bilgilerini topladık ve analiz ediyoruz. Lütfen düzeltme üzerinde çalışırken sabırla bekleyin.",
+  "rtc-disconnect-message": "{{0}} bağlantı kesintisi tespit ettik. Lütfen ağ bağlantınızı kontrol edin.",
   "russia-groups": "Rus Ses Grubu",
   "russia-servers": "Rus Ses Grubu",
   "save": "Kaydet",

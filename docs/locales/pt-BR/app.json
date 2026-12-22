@@ -513,7 +513,7 @@
   "restore": "Restaurar",
   "right-click-to-process": "Clique com o botão direito para ações",
   "rtc-disconnect": "Conexão de voz perdida",
-  "rtc-disconnect-message": "Detectamos {{0}} desconexão(ões). Coletamos informações de conexão e estamos analisando. Por favor, aguarde enquanto trabalhamos em uma solução.",
+  "rtc-disconnect-message": "Desconexões detectadas: {{0}}. Verifique sua conexão de rede.",
   "russia-groups": "Grupos da Rússia",
   "russia-servers": "Grupos da Rússia",
   "save": "Salvar",
