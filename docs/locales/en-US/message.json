@@ -238,7 +238,7 @@
   "temporary-kicked-by-server": "You have been kicked out of this voice group and cannot rejoin until <t:{{date}}:R>.",
   "temporary-kicked-from-channel": "You were kicked out of channel [{{channel}}] by administrator [{{operator}}] for {{time}} minutes.",
   "temporary-kicked-from-server": "You were kicked out by the administrator [{{operator}}] for {{time}} minutes.",
-  "terminate-member-failed": "Unregistering membership failed. Please try again later.",
+  "terminate-member-failed": "Failed to remove member status. Please try again later.",
   "termination-member-failed": "Unregistering membership failed. Please try again later.",
   "text-change-to-admin": "The channel chat has been set to admin-only speech",
   "text-change-to-allow-guest-text": "This channel has been set to allow guests to send text messages",
