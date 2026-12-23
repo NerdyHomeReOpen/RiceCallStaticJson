@@ -456,6 +456,28 @@
         "price": "NT$ {price}"
       },
       "faq": {
+        "items": {
+          "q1": {
+            "question": "What is RC Voice VIP membership?",
+            "answer": "RC Voice VIP membership is a premium service that the RC Voice platform offers its users. You keep the regular free services, and by paying you get a better experience and more premium privileges beyond the free ones."
+          },
+          "q2": {
+            "question": "What privileges do VIP members have?",
+            "answer": "There are 7 VIP privileges: an exclusive VIP badge, an RC level point multiplier, a higher friend limit, a higher voice group limit, a red nickname in the channel list, an exclusive profile card, and an exclusive popup at login. The privileges you get depend on your VIP level."
+          },
+          "q3": {
+            "question": "When can I use my privileges after becoming a VIP member?",
+            "answer": "Your privileges take effect the moment your VIP membership is activated. A monthly membership lasts 30 days, and three-month, six-month and one-year memberships are also counted as 30 days per month. If you don't renew by the time your VIP membership expires, your VIP privileges end the next day."
+          },
+          "q5": {
+            "question": "What happens if I activate VIP again before my membership expires?",
+            "answer": "If your VIP membership hasn't expired, you can only activate the same VIP level or a higher one, not a lower one. The new period is added to your current expiration date."
+          },
+          "q6": {
+            "question": "How is my friend limit calculated if I don't renew my VIP membership?",
+            "answer": "If your member privileges expire, your friend limit goes back to the default of 500 and you can't add new friends, but your existing friends won't be removed. To add new friends, you must first bring your number of friends below 500."
+          }
+        },
         "title": "FAQs"
       },
       "growth": {

@@ -456,6 +456,28 @@
         "price": "NT$ {price}"
       },
       "faq": {
+        "items": {
+          "q1": {
+            "question": "RC Voice VIP üyeliği nedir?",
+            "answer": "RC Voice VIP üyeliği, RC Voice platformunun kullanıcılarına sunduğu ücretli bir ek hizmettir. Platformun ücretsiz hizmetlerinden yararlanmaya devam eder, ödeme yaparak daha iyi bir deneyim ve ücretsiz ayrıcalıkların ötesinde daha fazla ayrıcalık elde edersiniz."
+          },
+          "q2": {
+            "question": "VIP üyelerin hangi ayrıcalıkları var?",
+            "answer": "Toplam 7 VIP ayrıcalığı vardır: özel VIP rozeti, RC seviye puanı çarpanı, daha yüksek arkadaş sınırı, daha yüksek ses grubu oluşturma sınırı, kanal listesinde kırmızı takma ad, özel profil kartı ve girişte özel açılır pencere. Ayrıcalıklar VIP seviyesine göre değişir."
+          },
+          "q3": {
+            "question": "VIP üye olduktan sonra ayrıcalıklardan ne zaman yararlanabilirim?",
+            "answer": "Ayrıcalıklar, VIP üyeliğiniz etkinleştirildiği anda geçerli olur. Aylık üyelik 30 gün sürer; üç aylık, altı aylık ve bir yıllık üyeliklerde de her ay 30 gün olarak hesaplanır. VIP üyeliğinizi süresi dolana kadar yenilemezseniz VIP ayrıcalıklarınız ertesi gün sona erer."
+          },
+          "q5": {
+            "question": "VIP üyeliğimin süresi dolmadan yeniden VIP alırsam ne olur?",
+            "answer": "VIP üyeliğinizin süresi dolmadıysa yalnızca aynı VIP seviyesini veya daha yüksek bir seviyeyi alabilirsiniz, daha düşük bir seviyeyi alamazsınız. Yeni süre, mevcut bitiş tarihinize eklenir."
+          },
+          "q6": {
+            "question": "VIP üyeliğimi yenilemezsem arkadaş sınırım nasıl hesaplanır?",
+            "answer": "Üyelik ayrıcalıklarınızın süresi dolarsa arkadaş sınırınız varsayılan 500 kişiye döner ve yeni arkadaş ekleyemezsiniz, ancak mevcut arkadaşlarınız silinmez. Yeni arkadaş eklemek için önce arkadaş sayınızı 500 kişinin altına düşürmeniz gerekir."
+          }
+        },
         "title": "Sıkça Sorulan Sorular"
       },
       "growth": {
