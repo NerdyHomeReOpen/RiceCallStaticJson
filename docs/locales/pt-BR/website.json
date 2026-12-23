@@ -456,6 +456,28 @@
         "price": "NT$ {price}"
       },
       "faq": {
+        "items": {
+          "q1": {
+            "question": "O que é a assinatura VIP do RC Voice?",
+            "answer": "A assinatura VIP do RC Voice é um serviço premium que a plataforma RC Voice oferece aos usuários. Você continua com os serviços gratuitos de sempre e, ao pagar, tem uma experiência melhor e mais privilégios exclusivos que não fazem parte dos gratuitos."
+          },
+          "q2": {
+            "question": "Quais privilégios os membros VIP têm?",
+            "answer": "São 7 privilégios VIP: selo VIP exclusivo, multiplicador de pontos de nível RC, maior limite de amigos, maior limite de grupos de voz, apelido em vermelho na lista do canal, cartão de perfil exclusivo e pop-up exclusivo ao entrar. Os privilégios variam conforme o nível VIP."
+          },
+          "q3": {
+            "question": "Quando posso aproveitar os privilégios depois de me tornar membro VIP?",
+            "answer": "Os privilégios valem a partir do momento em que sua assinatura VIP é ativada. A assinatura mensal dura 30 dias, e as de três meses, seis meses e um ano também são calculadas com 30 dias por mês. Se você não renovar até o vencimento, seus privilégios VIP deixam de valer no dia seguinte."
+          },
+          "q5": {
+            "question": "O que acontece se eu ativar o VIP de novo antes de a assinatura vencer?",
+            "answer": "Se a sua assinatura VIP ainda não venceu, você só pode ativar o mesmo nível VIP ou um nível superior, não um inferior. O novo período é somado à sua data de vencimento atual."
+          },
+          "q6": {
+            "question": "Como fica meu limite de amigos se eu não renovar a assinatura VIP?",
+            "answer": "Se os seus privilégios de membro vencerem, seu limite de amigos volta ao padrão de 500 e você não pode adicionar novos amigos, mas os que você já tem não são removidos. Para adicionar novos amigos, primeiro é preciso reduzir seu número de amigos para menos de 500."
+          }
+        },
         "title": "Perguntas frequentes"
       },
       "growth": {
