@@ -164,6 +164,7 @@
   "move-queue-position-failed": "移动麦序位置失败，请稍后再试。",
   "move-user-to-channel-failed": "移动用户到频道失败，请稍后再试。",
   "moved-to-channel": "您被管理员【{{operator}}】移动到【{{channel}}】",
+  "moved-to-lobby": "您被管理员【{{operator}}】移动到大厅",
   "mute-member-in-channel-failed": "在频道静音成员失败，请稍后再试。",
   "mute-user-in-channel-failed": "设置频道禁言失败，请稍后再试。",
   "new-password-same-as-current": "新密码不能与当前密码相同。",
@@ -295,5 +296,6 @@
   "voice-change-to-free": "该频道语音已被设为自由发言。",
   "voice-change-to-queue": "频道被设为排麦才能发言，请点击\"拿麦发言\"等候发言。",
   "weak-password": "密码须为 12～128 个字符，包含大小写英文字母、数字与特殊字符，且不能为简单重复、连续字符或常见密码。",
+  "web-version-too-low": "版本过低，请刷新页面以使用最新版本。",
   "wrong-password": "密码错误。"
 }

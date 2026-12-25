@@ -164,6 +164,7 @@
   "move-queue-position-failed": "Failed to move the item, try again later",
   "move-user-to-channel-failed": "Failed to move the user to the channel. Please try again later.",
   "moved-to-channel": "You have been moved to [{{channel}}] by administrator [{{operator}}].",
+  "moved-to-lobby": "You have been moved to the Lounge by administrator [{{operator}}].",
   "mute-member-in-channel-failed": "The channel failed to mute members. Please try again later.",
   "mute-user-in-channel-failed": "Failed to update the user's mute settings in the channel. Please try again later.",
   "new-password-same-as-current": "The new password cannot be the same as the current password.",
@@ -295,5 +296,6 @@
   "voice-change-to-free": "The channel voice has been set to free speech",
   "voice-change-to-queue": "The channel voice has been set to queue, please click \"Take mic\" to wait for speech",
   "weak-password": "The password must be 12 to 128 characters long and include uppercase and lowercase letters, numbers, and special characters. It cannot be a simple repetition, a sequence of consecutive characters, or a common password.",
+  "web-version-too-low": "Version is too old. Please refresh the page to use the latest version.",
   "wrong-password": "Invalid password"
 }

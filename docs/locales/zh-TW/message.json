@@ -164,6 +164,7 @@
   "move-queue-position-failed": "移動麥序位置失敗，請稍後再試。",
   "move-user-to-channel-failed": "移動使用者至頻道失敗，請稍後再試。",
   "moved-to-channel": "您被管理員【{{operator}}】移動到【{{channel}}】",
+  "moved-to-lobby": "您被管理員【{{operator}}】移動到大廳",
   "mute-member-in-channel-failed": "在頻道靜音成員失敗，請稍後再試。",
   "mute-user-in-channel-failed": "設定頻道禁言失敗，請稍後再試。",
   "new-password-same-as-current": "新密碼不可與目前密碼相同。",
@@ -295,5 +296,6 @@
   "voice-change-to-free": "該頻道語音已被設為自由發言。",
   "voice-change-to-queue": "頻道被設為排麥才能發言，請點擊\"拿麥發言\"等候發言。",
   "weak-password": "密碼須為 12～128 個字元，包含大小寫英文字母、數字與特殊字元，且不可為簡單重複、連續字元或常見密碼。",
+  "web-version-too-low": "版本過低，請重新整理頁面以使用最新版本。",
   "wrong-password": "密碼錯誤。"
 }

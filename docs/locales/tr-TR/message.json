@@ -164,6 +164,7 @@
   "move-queue-position-failed": "Kuyruk konumunu taşıyamadı. Lütfen daha sonra tekrar deneyin.",
   "move-user-to-channel-failed": "Kullanıcı kanala taşınamadı. Lütfen daha sonra tekrar deneyin.",
   "moved-to-channel": "Yönetici [{{operator}}] tarafından [{{channel}}] kanalına taşındınız.",
+  "moved-to-lobby": "Yönetici [{{operator}}] tarafından salona taşındınız.",
   "mute-member-in-channel-failed": "Kanal üyeleri sessize alamadı. Lütfen daha sonra tekrar deneyin.",
   "mute-user-in-channel-failed": "Kullanıcının kanaldaki susturma ayarı güncellenemedi. Lütfen daha sonra tekrar deneyin.",
   "new-password-same-as-current": "Yeni şifre mevcut şifreyle aynı olamaz.",
@@ -295,5 +296,6 @@
   "voice-change-to-free": "Kanal sesi serbest konuşma olarak ayarlandı",
   "voice-change-to-queue": "Kanal, mikrofonun konuşmasını bekleyecek şekilde ayarlandı, lütfen \"Mikrofonu alıp konuş\"a tıklayın ve konuşmacının konuşmasını bekleyin",
   "weak-password": "Şifre 12 ile 128 karakter arasında olmalı; büyük ve küçük harf, rakam ve özel karakter içermelidir. Basit bir tekrar, ardışık karakterler veya yaygın bir şifre olamaz.",
+  "web-version-too-low": "Sürüm çok eski. En son sürümü kullanmak için lütfen sayfayı yenileyin.",
   "wrong-password": "Yanlış şifre"
 }
