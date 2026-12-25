@@ -289,6 +289,7 @@
   "input-announcement": "Duyuru içeriğini girin",
   "input-device": "Giriş aygıtları",
   "input-message": "Mesajınızı girin",
+  "invalid-country": "Lütfen geçerli bir ülke seçin",
   "invite": "Davet et",
   "invite-friend": "Arkadaşları davet et",
   "invite-friend-to-server": "Arkadaşları gruba davet et",
