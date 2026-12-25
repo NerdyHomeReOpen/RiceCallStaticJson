@@ -296,5 +296,6 @@
   "voice-change-to-free": "該頻道語音已被設為自由發言。",
   "voice-change-to-queue": "頻道被設為排麥才能發言，請點擊\"拿麥發言\"等候發言。",
   "weak-password": "密碼須為 12～128 個字元，包含大小寫英文字母、數字與特殊字元，且不可為簡單重複、連續字元或常見密碼。",
+  "web-version-too-low": "版本過低，請重新整理頁面以使用最新版本。",
   "wrong-password": "密碼錯誤。"
 }

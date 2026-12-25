@@ -296,5 +296,6 @@
   "voice-change-to-free": "Este canal foi configurado para permitir a fala de qualquer usuário",
   "voice-change-to-queue": "Este canal foi configurado para permitir a fala na ordem da fila. Clique em \"Pegar microfone\" e aguarde sua vez",
   "weak-password": "A senha deve ter de 12 a 128 caracteres e incluir letras maiúsculas e minúsculas, números e caracteres especiais. Ela não pode ser uma simples repetição, uma sequência de caracteres consecutivos nem uma senha comum.",
+  "web-version-too-low": "A versão é muito antiga. Atualize a página para usar a versão mais recente.",
   "wrong-password": "Senha inválida."
 }

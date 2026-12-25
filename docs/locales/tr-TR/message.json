@@ -296,5 +296,6 @@
   "voice-change-to-free": "Kanal sesi serbest konuşma olarak ayarlandı",
   "voice-change-to-queue": "Kanal, mikrofonun konuşmasını bekleyecek şekilde ayarlandı, lütfen \"Mikrofonu alıp konuş\"a tıklayın ve konuşmacının konuşmasını bekleyin",
   "weak-password": "Şifre 12 ile 128 karakter arasında olmalı; büyük ve küçük harf, rakam ve özel karakter içermelidir. Basit bir tekrar, ardışık karakterler veya yaygın bir şifre olamaz.",
+  "web-version-too-low": "Sürüm çok eski. En son sürümü kullanmak için lütfen sayfayı yenileyin.",
   "wrong-password": "Yanlış şifre"
 }

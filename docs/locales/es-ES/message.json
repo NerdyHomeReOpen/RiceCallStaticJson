@@ -296,5 +296,6 @@
   "voice-change-to-free": "El canal de voz ha sido configurado para hablar libremente.",
   "voice-change-to-queue": "El canal de voz ha sido configurado en modo cola. Haz clic en \"Subir a la cola\" para hablar.",
   "weak-password": "La contraseña debe tener entre 12 y 128 caracteres e incluir letras mayúsculas y minúsculas, números y caracteres especiales. No puede ser una simple repetición, una secuencia de caracteres consecutivos ni una contraseña común.",
+  "web-version-too-low": "La versión es demasiado antigua. Actualiza la página para usar la última versión.",
   "wrong-password": "Contraseña incorrecta."
 }
