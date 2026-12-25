@@ -164,6 +164,7 @@
   "move-queue-position-failed": "Failed to move the item, try again later",
   "move-user-to-channel-failed": "Failed to move the user to the channel. Please try again later.",
   "moved-to-channel": "You have been moved to [{{channel}}] by administrator [{{operator}}].",
+  "moved-to-lobby": "You have been moved to the Lounge by administrator [{{operator}}].",
   "mute-member-in-channel-failed": "The channel failed to mute members. Please try again later.",
   "mute-user-in-channel-failed": "Failed to update the user's mute settings in the channel. Please try again later.",
   "new-password-same-as-current": "The new password cannot be the same as the current password.",

@@ -164,6 +164,7 @@
   "move-queue-position-failed": "移动麦序位置失败，请稍后再试。",
   "move-user-to-channel-failed": "移动用户到频道失败，请稍后再试。",
   "moved-to-channel": "您被管理员【{{operator}}】移动到【{{channel}}】",
+  "moved-to-lobby": "您被管理员【{{operator}}】移动到大厅",
   "mute-member-in-channel-failed": "在频道静音成员失败，请稍后再试。",
   "mute-user-in-channel-failed": "设置频道禁言失败，请稍后再试。",
   "new-password-same-as-current": "新密码不能与当前密码相同。",

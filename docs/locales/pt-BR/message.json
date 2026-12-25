@@ -164,6 +164,7 @@
   "move-queue-position-failed": "Erro ao mover o item. Tente novamente mais tarde.",
   "move-user-to-channel-failed": "Falha ao mover o usuário para o canal. Tente novamente mais tarde.",
   "moved-to-channel": "Você foi movido para [{{channel}}] pelo administrador [{{operator}}].",
+  "moved-to-lobby": "Você foi movido para a Recepção pelo administrador [{{operator}}].",
   "mute-member-in-channel-failed": "A tentativa de silenciar os membros do canal falhou. Tente novamente mais tarde.",
   "mute-user-in-channel-failed": "Falha ao atualizar o silenciamento do usuário no canal. Tente novamente mais tarde.",
   "new-password-same-as-current": "A nova senha não pode ser igual à senha atual.",

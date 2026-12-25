@@ -164,6 +164,7 @@
   "move-queue-position-failed": "キュー位置の移動に失敗しました。しばらくしてからもう一度お試しください。",
   "move-user-to-channel-failed": "ユーザーをチャンネルへ移動できませんでした。しばらくしてからもう一度お試しください。",
   "moved-to-channel": "管理者[{{operator}}]により[{{channel}}]に移動されました。",
+  "moved-to-lobby": "管理者[{{operator}}]によりハブに移動されました。",
   "mute-member-in-channel-failed": "チャンネル内でメンバーをミュートできませんでした。しばらくしてからもう一度お試しください。",
   "mute-user-in-channel-failed": "チャンネルでのミュート設定に失敗しました。しばらくしてからもう一度お試しください。",
   "new-password-same-as-current": "新しいパスワードは現在のパスワードと同じにできません。",

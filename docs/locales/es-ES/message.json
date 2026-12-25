@@ -164,6 +164,7 @@
   "move-queue-position-failed": "Error al cambiar la posición en la cola, inténtalo más tarde",
   "move-user-to-channel-failed": "No se pudo mover al usuario al canal. Inténtalo de nuevo más tarde.",
   "moved-to-channel": "El administrador [{{operator}}] te ha movido a [{{channel}}].",
+  "moved-to-lobby": "El administrador [{{operator}}] te ha movido a la Sala.",
   "mute-member-in-channel-failed": "No se pudo silenciar a los miembros del canal. Inténtalo de nuevo más tarde.",
   "mute-user-in-channel-failed": "No se pudo actualizar el silenciamiento del usuario en el canal. Inténtalo de nuevo más tarde.",
   "new-password-same-as-current": "La nueva contraseña no puede ser igual a la actual.",
