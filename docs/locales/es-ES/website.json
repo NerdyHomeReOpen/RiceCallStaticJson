@@ -145,7 +145,7 @@
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
         },
-        "badge": "FAQ",
+        "badge": "Preguntas",
         "imageAlt": "Imagen de preguntas frecuentes"
       }
     },
@@ -169,7 +169,7 @@
       "jobs": {
         "CEO": "Director ejecutivo",
         "CTO": "Director técnico",
-        "COO-taiwan": "COO, Taiwán",
+        "COO-taiwan": "Director de operaciones (Taiwán)",
         "COO-russia": "COO, Rusia",
         "COO-brazil": "COO, Brasil",
         "COO-iran": "Director de Operaciones de Irán",
@@ -456,6 +456,28 @@
         "price": "NT$ {price}"
       },
       "faq": {
+        "items": {
+          "q1": {
+            "question": "¿Qué es la membresía VIP de RC Voice?",
+            "answer": "La membresía VIP de RC Voice es un servicio de valor añadido que la plataforma RC Voice ofrece a sus usuarios. Conservas los servicios gratuitos habituales y, al pagar, disfrutas de una mejor experiencia y de más privilegios exclusivos que no están incluidos en los gratuitos."
+          },
+          "q2": {
+            "question": "¿Qué privilegios tienen los miembros VIP?",
+            "answer": "Hay 7 privilegios VIP: distintivo VIP exclusivo, multiplicador de puntos de nivel RC, mayor límite de amigos, mayor límite de grupos de voz, apodo en rojo en la lista del canal, tarjeta de perfil exclusiva y ventana emergente exclusiva al iniciar sesión. Los privilegios varían según el nivel VIP."
+          },
+          "q3": {
+            "question": "¿Cuándo puedo disfrutar de los privilegios después de hacerme miembro VIP?",
+            "answer": "Los privilegios se aplican desde el momento en que se activa tu membresía VIP. La membresía mensual dura 30 días, y las de tres meses, seis meses y un año también se calculan a razón de 30 días por mes. Si no la renuevas antes de que venza, tus privilegios VIP dejarán de estar activos al día siguiente."
+          },
+          "q5": {
+            "question": "¿Qué pasa si vuelvo a activar VIP antes de que venza mi membresía?",
+            "answer": "Si tu membresía VIP aún no ha vencido, solo puedes activar el mismo nivel VIP o uno superior, no uno inferior. El nuevo periodo se suma a tu fecha de vencimiento actual."
+          },
+          "q6": {
+            "question": "¿Cómo se calcula mi límite de amigos si no renuevo la membresía VIP?",
+            "answer": "Si tus privilegios de miembro vencen, tu límite de amigos vuelve al valor predeterminado de 500 y no puedes añadir nuevos amigos, pero los que ya tienes no se eliminan. Para añadir nuevos amigos, primero debes reducir tu número de amigos a menos de 500."
+          }
+        },
         "title": "Preguntas frecuentes"
       },
       "growth": {

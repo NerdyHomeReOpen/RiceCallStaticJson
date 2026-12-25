@@ -91,7 +91,7 @@
             "desc": "低 CPU 與記憶體佔用，遊戲中也順暢"
           }
         },
-        "badge": "Features"
+        "badge": "功能"
       },
       "interface": {
         "title": "為遊戲而生的多人語音",
@@ -101,11 +101,11 @@
         "prev": "上一張圖片",
         "next": "下一張圖片",
         "toggle": "切換圖片",
-        "badge": "Interface"
+        "badge": "介面"
       },
       "faq": {
         "title": "常見問題",
-        "subtitle": "FAQs",
+        "subtitle": "常見問題",
         "items": {
           "q1": {
             "question": "如何增加個人的經驗值？",
@@ -145,7 +145,7 @@
             "answer": "請先確定自己下載的是最新版本，對照版本號，若持續發生請至 Discord 群「問題及建議」回報。"
           }
         },
-        "badge": "FAQ",
+        "badge": "問答",
         "imageAlt": "常見問題說明圖片"
       }
     },
@@ -180,7 +180,7 @@
         "machine-network": "機器網路",
         "technical-support": "技術支援"
       },
-      "badge": "Contact",
+      "badge": "聯繫",
       "error": "無法載入聯絡資訊，請稍後再試",
       "ricecallId": "RiceCall ID"
     },
@@ -376,7 +376,7 @@
       "badge": "社群規範"
     },
     "report": {
-      "badge": "Report",
+      "badge": "違規舉報",
       "title": "舉報",
       "subtitle": "發現違反平台規範的使用者或群，請告訴我們。管理團隊會盡快處理，並對舉報人保密。",
       "loginRequired": "請先登入再舉報。",
@@ -410,7 +410,7 @@
       "rulesLink": "查看平台規範"
     },
     "feedback": {
-      "badge": "Feedback",
+      "badge": "回饋",
       "title": "意見回饋",
       "subtitle": "對 RiceCall 有任何建議或遇到問題，請告訴我們。開發團隊會逐一查看，並盡快回覆。",
       "signedInAs": "將以 {name} 的帳號送出",
@@ -435,10 +435,10 @@
     },
     "vip": {
       "badge": {
-        "faq": "VIP FAQ",
-        "growth": "VIP Growth",
-        "privileges": "VIP Privileges",
-        "system": "VIP System"
+        "faq": "VIP 問答",
+        "growth": "VIP 成長",
+        "privileges": "VIP 特權",
+        "system": "VIP 系統"
       },
       "billing": {
         "badge": {
@@ -456,6 +456,28 @@
         "price": "NT$ {price}"
       },
       "faq": {
+        "items": {
+          "q1": {
+            "question": "什麼是 RC語音 VIP 會員？",
+            "answer": "RC語音 VIP 會員是 RC語音平台提供給使用者的增值服務，在享受 RC語音平台一般免費服務的同時，透過付費獲得更好的付費體驗，並享有免費特權以外的更多增值特權。"
+          },
+          "q2": {
+            "question": "VIP 會員擁有什麼特權？",
+            "answer": "VIP 會員特權一共有 7 種，分別為：專屬VIP標識、RC等級積分加倍、好友人數上限增加、建立語音群上限增加、頻道列表暱稱紅名、專屬名片、登入時的專屬彈窗。不同的 VIP 等級擁有的特權也會相應不同。"
+          },
+          "q3": {
+            "question": "成為 VIP 會員後，什麼時候能享受到特權？",
+            "answer": "VIP 會員從開通那一刻起特權生效。包月以 30 天計算，以此類推，三個月、半年和一年也是按照每個月 30 天計算。若在 VIP 會員到期時未續費，VIP 會員特權將於隔天失效。"
+          },
+          "q5": {
+            "question": "VIP 會員未過期，繼續開通 VIP 會員會怎麼樣？",
+            "answer": "如果您的 VIP 會員未過期，您只能開通原有等級或更高等級的 VIP，而不能開通較低等級的 VIP，開通的時間將會累加到您的到期時間。"
+          },
+          "q6": {
+            "question": "開通 VIP 會員後未續費，好友人數上限將怎麼計算？",
+            "answer": "如果您的會員特權過期，好友人數上限將會變回預設的 500 人，您不能再新增好友，但您現有的好友不會被移除。若需要新增好友，必須先將好友人數降低到 500 人以下。"
+          }
+        },
         "title": "常見問題"
       },
       "growth": {
@@ -510,7 +532,7 @@
       "title": "VIP 會員系統"
     },
     "status": {
-      "badge": "Status",
+      "badge": "狀態",
       "title": "伺服器狀態"
     }
   },

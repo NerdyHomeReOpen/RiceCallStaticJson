@@ -1,16 +1,16 @@
-# RiceCall Static JSON
+<!-- Generated from RiceCallBlueprint/docs/readmes/static-json.md by scripts/sync-readmes.mjs. Do not edit; change the source and run the script. -->
+# RiceCall StaticJson
 
 RiceCall 的翻譯與公開 JSON，以 Cloudflare Pages 託管：`main` 在 `https://docs.ricecall.com`，`dev` 在 `https://docs-dev.ricecall.com`。有哪些檔案、誰在讀、key 的規則，見 RiceCallBlueprint 的 [`docs/services/static-json.md`](https://github.com/NerdyHomeReOpen/RiceCallBlueprint/blob/main/docs/services/static-json.md)。
 
 ## 設定
 
-需要 Node.js 與 Yarn 1.22.22（`corepack enable`）；不需要 `.env` 或資料庫。
+需要 Node.js 26.13.1（`.node-version`）與 Yarn 1.22.22（`corepack enable`）；不需要 `.env` 或資料庫。
 
 | 位置 | 內容 |
 | --- | --- |
 | `docs/locales/<語系>/*.json` | 翻譯檔，`zh-TW` 是來源語系 |
 | `docs/country.json`、`docs/staff.json` | 國家清單、工作人員清單 |
-| `crowdin.yml` | Crowdin 從 `zh-TW` 翻出其他語系的路徑設定 |
 
 ## 開發
 
@@ -22,7 +22,7 @@ yarn sort-json    # 只在要整理 key 順序時才跑
 
 PR 與推到 `main`、`dev` 時，GitHub Actions（`.github/workflows/verify.yml`）會跑 `yarn verify`。
 
-新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，其他語系同步補上新 key，`yarn verify` 通過後 PR 到 `dev`。
+新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，同一個 PR 補齊其他語系的翻譯，`yarn verify` 通過後 PR 到 `dev`。
 
 ## 部署
 
@@ -30,7 +30,7 @@ Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/bui
 
 上正式站：開 PR `dev` → `main`，用 merge commit 合併，不要勾刪除分支，否則 `dev` 會被刪掉。合進 `main` 約 1 分鐘部署到 `docs.ricecall.com`，**立刻影響正式站**。
 
-- 刪除或改名 key 前，先確認正式版的 App、Website、Show 都不再讀舊 key。
+- 刪除或改名 key 前，先確認正式版的 App、Website、Admin Panel、Show 都不再讀舊 key。
 - 部署後檢查：
 
   ```bash
@@ -42,4 +42,3 @@ Cloudflare Pages 有兩個專案，設定相同（build 指令 `node scripts/bui
   ```
 
 - 剛部署完拿到舊內容是快取（`dist/_headers` 設定 10 分鐘），最多等 10 分鐘，或在網址後加 `?t=<任意數字>`。
-- Crowdin 的 PR（分支 `l10n_main`）要確認每個檔案都落在 `docs/locales/<語系>/` 底下，也沒有刪掉正式版還在用的 key，才可以合併。

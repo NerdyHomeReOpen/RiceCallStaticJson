@@ -1,65 +1,73 @@
 {
-  "intro": "RiceCall is a place to chat, sing and make friends together. To keep it safe for everyone, please follow these rules. Accounts or groups that break them may be warned, muted, suspended or disbanded by the moderation team, depending on the case.",
+  "intro": "RiceCall جایی است که همه با هم گفتگو می‌کنند، آواز می‌خوانند و دوست پیدا می‌کنند. برای اینکه همه بتوانند با خیال راحت از آن استفاده کنند، لطفاً قوانین زیر را رعایت کنید. تیم مدیریت می‌تواند بسته به شرایط، برای حساب‌ها یا گروه‌هایی که این قوانین را نقض کنند، هشدار، محرومیت از گفتگو، تعلیق یا انحلال در نظر بگیرد.",
   "sections": [
     {
-      "title": "1. Respect others",
+      "title": "۱. احترام به دیگران",
       "items": [
-        "Do not insult, harass, threaten or bully other users",
-        "Do not post content that discriminates by race, gender, religion, nationality, sexual orientation or disability",
-        "Do not share other people's personal information (real name, address, phone number, photos and so on)"
+        "توهین، آزار، تهدید یا قلدری نسبت به کاربران دیگر ممنوع است",
+        "انتشار سخنان تبعیض‌آمیز بر اساس نژاد، جنسیت، دین، ملیت، گرایش جنسی یا معلولیت ممنوع است",
+        "افشای اطلاعات شخصی دیگران (نام واقعی، نشانی، شماره تلفن، عکس و غیره) ممنوع است"
       ]
     },
     {
-      "title": "2. Content",
+      "title": "۲. محتوا",
       "items": [
-        "Do not send pornographic, nude or sexually suggestive content; anything involving minors is strictly forbidden and will be reported to the authorities",
-        "Do not send gory or violent content, or content that encourages self-harm or crime",
-        "Do not spread rumours, false information or content that infringes copyright"
+        "ارسال محتوای مستهجن، برهنگی یا محتوای دارای اشاره جنسی ممنوع است؛ هر محتوایی که به افراد زیر سن قانونی مربوط باشد کاملاً ممنوع است و به مراجع مربوط ارجاع می‌شود",
+        "ارسال محتوای خون‌آلود، خشونت‌آمیز، مربوط به خودآزاری یا تشویق‌کننده جرم ممنوع است",
+        "پخش شایعه، اطلاعات نادرست یا محتوایی که حق نشر دیگران را نقض کند ممنوع است"
       ]
     },
     {
-      "title": "3. Scams and advertising",
+      "title": "۳. کلاهبرداری و تبلیغات",
       "items": [
-        "Do not scam others or ask for money, items, accounts or passwords",
-        "Do not send unsolicited ads, promotions, floods or repeated messages",
-        "Do not promote gambling, illegal trade or other unlawful activities"
+        "هر نوع کلاهبرداری و درخواست پول، اموال، حساب کاربری یا رمز عبور ممنوع است",
+        "ارسال تبلیغات، بازاریابی، پیام‌های رگباری یا تعداد زیاد پیام تکراری بدون اجازه ممنوع است",
+        "تبلیغ قمار، معاملات غیرقانونی یا دیگر فعالیت‌های خلاف قانون ممنوع است"
       ]
     },
     {
-      "title": "4. Accounts and identity",
-      "items": ["Do not impersonate staff, moderators or other users", "Do not buy, sell, rent or share accounts", "Do not use additional accounts to evade a suspension or penalty"]
-    },
-    {
-      "title": "5. Groups and channels",
+      "title": "۴. حساب‌ها و هویت",
       "items": [
-        "Group owners and admins must moderate their groups by these rules and must not allow violations",
-        "Group names, avatars, announcements and channel names are covered by these rules too",
-        "Do not abuse moderation powers to harass or target members"
+        "جا زدن خود به‌عنوان کارکنان رسمی، مدیران یا کاربران دیگر ممنوع است",
+        "خرید، فروش، اجاره دادن یا استفاده مشترک از حساب‌ها ممنوع است",
+        "استفاده از چند حساب برای دور زدن تعلیق یا مجازات ممنوع است"
       ]
     },
     {
-      "title": "6. Voice and streaming",
+      "title": "۵. گروه‌ها و کانال‌ها",
       "items": [
-        "Do not play disruptive noise or music in voice channels",
-        "Do not record or rebroadcast other people's voice or video without consent",
-        "Streams and performances are covered by these rules too"
+        "صاحب گروه و مدیران باید گروه خود را طبق این قوانین مدیریت کنند و نباید محتوای خلاف قوانین را نادیده بگیرند",
+        "این قوانین شامل نام گروه، آواتار، اطلاعیه‌ها و نام کانال‌ها نیز می‌شود",
+        "سوءاستفاده از دسترسی‌های مدیریتی برای آزار یا هدف قرار دادن اعضا ممنوع است"
       ]
     },
     {
-      "title": "7. Security",
-      "items": ["Do not use cheats, bots or modified clients", "Do not attack, break into or disrupt RiceCall services", "Report vulnerabilities to us; do not exploit or share them"]
-    },
-    {
-      "title": "8. Reports and appeals",
+      "title": "۶. صدا و پخش زنده",
       "items": [
-        "To report a violation, choose Report in the direct message window or the group settings, and attach screenshots or other evidence",
-        "Do not file false or repeated reports",
-        "To appeal a penalty, use the feedback form"
+        "پخش سروصدا یا موسیقی آزاردهنده در کانال‌های صوتی و ایجاد مزاحمت برای دیگران ممنوع است",
+        "ضبط یا بازپخش صدا یا تصویر دیگران بدون رضایت آن‌ها ممنوع است",
+        "این قوانین شامل پخش زنده و اجراها نیز می‌شود"
       ]
     },
     {
-      "title": "9. Changes",
-      "paragraph": "These rules may change at any time; continuing to use RiceCall means you accept the changes. Cases not listed here are decided by the moderation team under the Terms of Service."
+      "title": "۷. امنیت سیستم",
+      "items": [
+        "استفاده از ابزار تقلب، برنامه‌های خودکار یا کلاینت دستکاری‌شده ممنوع است",
+        "حمله، نفوذ یا ایجاد اختلال در خدمات RiceCall ممنوع است",
+        "اگر آسیب‌پذیری پیدا کردید، به ما گزارش دهید؛ سوءاستفاده از آن یا انتشار آن ممنوع است"
+      ]
+    },
+    {
+      "title": "۸. گزارش و اعتراض",
+      "items": [
+        "اگر با تخلفی روبه‌رو شدید، در پنجره پیام خصوصی یا تنظیمات گروه گزینه «ریپورت کردن» را انتخاب کنید و اسکرین‌شات یا مدارک دیگر را پیوست کنید",
+        "لطفاً گزارش مغرضانه یا تکراری ارسال نکنید",
+        "اگر به مجازاتی اعتراض دارید، می‌توانید از طریق فرم بازخورد درخواست بررسی دهید"
+      ]
+    },
+    {
+      "title": "۹. به‌روزرسانی قوانین",
+      "paragraph": "این قوانین ممکن است هر زمان به‌روزرسانی شوند؛ ادامه استفاده پس از به‌روزرسانی به معنای پذیرش است. در مواردی که در این قوانین نیامده است، تیم مدیریت بر اساس شرایط استفاده تصمیم می‌گیرد."
     }
   ]
 }

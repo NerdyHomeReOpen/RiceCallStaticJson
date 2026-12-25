@@ -1,65 +1,73 @@
 {
-  "intro": "RiceCall is a place to chat, sing and make friends together. To keep it safe for everyone, please follow these rules. Accounts or groups that break them may be warned, muted, suspended or disbanded by the moderation team, depending on the case.",
+  "intro": "RiceCall — это место, где мы вместе общаемся, поём и заводим друзей. Чтобы каждый мог спокойно пользоваться сервисом, соблюдайте приведённые ниже правила. К аккаунтам и группам, нарушающим правила, команда модерации может в зависимости от обстоятельств применить предупреждение, запрет на общение, блокировку или роспуск.",
   "sections": [
     {
-      "title": "1. Respect others",
+      "title": "1. Уважайте других",
       "items": [
-        "Do not insult, harass, threaten or bully other users",
-        "Do not post content that discriminates by race, gender, religion, nationality, sexual orientation or disability",
-        "Do not share other people's personal information (real name, address, phone number, photos and so on)"
+        "Запрещено оскорблять, преследовать, запугивать или травить других пользователей",
+        "Запрещены высказывания, дискриминирующие по признаку расы, пола, религии, гражданства, сексуальной ориентации или инвалидности",
+        "Запрещено раскрывать личные данные других людей (настоящее имя, адрес, телефон, фотографии и т. д.)"
       ]
     },
     {
-      "title": "2. Content",
+      "title": "2. Контент",
       "items": [
-        "Do not send pornographic, nude or sexually suggestive content; anything involving minors is strictly forbidden and will be reported to the authorities",
-        "Do not send gory or violent content, or content that encourages self-harm or crime",
-        "Do not spread rumours, false information or content that infringes copyright"
+        "Запрещено отправлять порнографию, изображения обнажённого тела и материалы с сексуальным подтекстом; всё, что связано с несовершеннолетними, строго запрещено и передаётся в компетентные органы",
+        "Запрещено отправлять кровавый или жестокий контент, а также контент о самоповреждении или призывающий к преступлениям",
+        "Запрещено распространять слухи, недостоверную информацию и контент, нарушающий чужие авторские права"
       ]
     },
     {
-      "title": "3. Scams and advertising",
+      "title": "3. Мошенничество и реклама",
       "items": [
-        "Do not scam others or ask for money, items, accounts or passwords",
-        "Do not send unsolicited ads, promotions, floods or repeated messages",
-        "Do not promote gambling, illegal trade or other unlawful activities"
+        "Запрещено мошенничество в любой форме, а также выпрашивание денег, ценностей, аккаунтов и паролей",
+        "Запрещено без разрешения рассылать рекламу, предложения товаров и услуг, флуд и большое количество повторяющихся сообщений",
+        "Запрещено рекламировать азартные игры, незаконную торговлю и другую противоправную деятельность"
       ]
     },
     {
-      "title": "4. Accounts and identity",
-      "items": ["Do not impersonate staff, moderators or other users", "Do not buy, sell, rent or share accounts", "Do not use additional accounts to evade a suspension or penalty"]
-    },
-    {
-      "title": "5. Groups and channels",
+      "title": "4. Аккаунты и личность",
       "items": [
-        "Group owners and admins must moderate their groups by these rules and must not allow violations",
-        "Group names, avatars, announcements and channel names are covered by these rules too",
-        "Do not abuse moderation powers to harass or target members"
+        "Запрещено выдавать себя за официальных представителей, администраторов или других пользователей",
+        "Запрещено покупать, продавать, сдавать в аренду или совместно использовать аккаунты",
+        "Запрещено использовать несколько аккаунтов для обхода блокировки или наказания"
       ]
     },
     {
-      "title": "6. Voice and streaming",
+      "title": "5. Группы и каналы",
       "items": [
-        "Do not play disruptive noise or music in voice channels",
-        "Do not record or rebroadcast other people's voice or video without consent",
-        "Streams and performances are covered by these rules too"
+        "Создатель и администраторы группы обязаны управлять ею по этим правилам и не допускать контента, который их нарушает",
+        "Эти правила распространяются и на названия групп, аватары, объявления и названия каналов",
+        "Запрещено злоупотреблять правами управления, чтобы преследовать или притеснять участников"
       ]
     },
     {
-      "title": "7. Security",
-      "items": ["Do not use cheats, bots or modified clients", "Do not attack, break into or disrupt RiceCall services", "Report vulnerabilities to us; do not exploit or share them"]
-    },
-    {
-      "title": "8. Reports and appeals",
+      "title": "6. Голос и прямые эфиры",
       "items": [
-        "To report a violation, choose Report in the direct message window or the group settings, and attach screenshots or other evidence",
-        "Do not file false or repeated reports",
-        "To appeal a penalty, use the feedback form"
+        "Запрещено мешать другим, включая в голосовых каналах раздражающий шум или музыку",
+        "Запрещено записывать или ретранслировать голос или изображение других людей без их согласия",
+        "Эти правила распространяются и на прямые эфиры и выступления"
       ]
     },
     {
-      "title": "9. Changes",
-      "paragraph": "These rules may change at any time; continuing to use RiceCall means you accept the changes. Cases not listed here are decided by the moderation team under the Terms of Service."
+      "title": "7. Безопасность системы",
+      "items": [
+        "Запрещено использовать читы, программы автоматизации и изменённые клиенты",
+        "Запрещено атаковать и взламывать сервисы RiceCall или мешать их работе",
+        "Если вы нашли уязвимость, сообщите нам; запрещено использовать её или распространять сведения о ней"
+      ]
+    },
+    {
+      "title": "8. Жалобы и обжалование",
+      "items": [
+        "Если вы столкнулись с нарушением, выберите «Пожаловаться» в окне личных сообщений или в настройках группы и приложите скриншоты или другие доказательства",
+        "Не отправляйте злонамеренные или повторные жалобы",
+        "Если вы не согласны с наказанием, его можно обжаловать через форму обратной связи"
+      ]
+    },
+    {
+      "title": "9. Обновление правил",
+      "paragraph": "Правила могут обновляться в любое время; продолжение использования после обновления означает согласие. В случаях, не указанных в правилах, решение принимает команда модерации в соответствии с Условиями использования."
     }
   ]
 }

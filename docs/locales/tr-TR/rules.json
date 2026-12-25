@@ -1,65 +1,73 @@
 {
-  "intro": "RiceCall is a place to chat, sing and make friends together. To keep it safe for everyone, please follow these rules. Accounts or groups that break them may be warned, muted, suspended or disbanded by the moderation team, depending on the case.",
+  "intro": "RiceCall; birlikte sohbet ettiğimiz, şarkı söylediğimiz ve arkadaş edindiğimiz bir yerdir. Herkesin gönül rahatlığıyla kullanabilmesi için lütfen aşağıdaki kurallara uyun. Moderasyon ekibi, kuralları ihlal eden hesaplara veya gruplara durumun ağırlığına göre uyarı, susturma, askıya alma veya dağıtma işlemi uygulayabilir.",
   "sections": [
     {
-      "title": "1. Respect others",
+      "title": "1. Başkalarına saygı gösterin",
       "items": [
-        "Do not insult, harass, threaten or bully other users",
-        "Do not post content that discriminates by race, gender, religion, nationality, sexual orientation or disability",
-        "Do not share other people's personal information (real name, address, phone number, photos and so on)"
+        "Diğer kullanıcılara hakaret etmek, onları taciz veya tehdit etmek ya da onlara zorbalık yapmak yasaktır",
+        "Irk, cinsiyet, din, uyruk, cinsel yönelim veya engellilik temelinde ayrımcılık içeren paylaşımlar yasaktır",
+        "Başkalarının kişisel bilgilerini (gerçek ad, adres, telefon, fotoğraf vb.) ifşa etmek yasaktır"
       ]
     },
     {
-      "title": "2. Content",
+      "title": "2. İçerik",
       "items": [
-        "Do not send pornographic, nude or sexually suggestive content; anything involving minors is strictly forbidden and will be reported to the authorities",
-        "Do not send gory or violent content, or content that encourages self-harm or crime",
-        "Do not spread rumours, false information or content that infringes copyright"
+        "Pornografik, çıplaklık içeren veya cinsel imalı içerik göndermek yasaktır; reşit olmayanlarla ilgili her tür içerik kesinlikle yasaktır ve yetkili makamlara iletilir",
+        "Kanlı, şiddet içeren, kendine zarar vermeyle ilgili veya suça teşvik eden içerik göndermek yasaktır",
+        "Söylenti, yanlış bilgi veya başkalarının telif haklarını ihlal eden içerik yaymak yasaktır"
       ]
     },
     {
-      "title": "3. Scams and advertising",
+      "title": "3. Dolandırıcılık ve reklam",
       "items": [
-        "Do not scam others or ask for money, items, accounts or passwords",
-        "Do not send unsolicited ads, promotions, floods or repeated messages",
-        "Do not promote gambling, illegal trade or other unlawful activities"
+        "Her ne şekilde olursa olsun dolandırıcılık yapmak; para, eşya, hesap veya şifre istemek yasaktır",
+        "İzinsiz reklam, tanıtım, flood veya çok sayıda tekrarlanan mesaj göndermek yasaktır",
+        "Kumar, yasa dışı ticaret veya diğer yasa dışı faaliyetleri tanıtmak yasaktır"
       ]
     },
     {
-      "title": "4. Accounts and identity",
-      "items": ["Do not impersonate staff, moderators or other users", "Do not buy, sell, rent or share accounts", "Do not use additional accounts to evade a suspension or penalty"]
-    },
-    {
-      "title": "5. Groups and channels",
+      "title": "4. Hesaplar ve kimlik",
       "items": [
-        "Group owners and admins must moderate their groups by these rules and must not allow violations",
-        "Group names, avatars, announcements and channel names are covered by these rules too",
-        "Do not abuse moderation powers to harass or target members"
+        "Resmi personelin, yöneticilerin veya diğer kullanıcıların kimliğine bürünmek yasaktır",
+        "Hesap alıp satmak, kiralamak veya paylaşmak yasaktır",
+        "Askıya alma veya cezadan kaçınmak için birden fazla hesap kullanmak yasaktır"
       ]
     },
     {
-      "title": "6. Voice and streaming",
+      "title": "5. Gruplar ve kanallar",
       "items": [
-        "Do not play disruptive noise or music in voice channels",
-        "Do not record or rebroadcast other people's voice or video without consent",
-        "Streams and performances are covered by these rules too"
+        "Grup yaratıcısı ve yöneticiler gruplarını bu kurallara göre yönetmeli ve kural ihlali içeren içeriğe göz yummamalıdır",
+        "Grup adları, profil resimleri, duyurular ve kanal adları da bu kurallara tabidir",
+        "Yönetim yetkilerini kötüye kullanarak üyeleri taciz etmek veya hedef almak yasaktır"
       ]
     },
     {
-      "title": "7. Security",
-      "items": ["Do not use cheats, bots or modified clients", "Do not attack, break into or disrupt RiceCall services", "Report vulnerabilities to us; do not exploit or share them"]
-    },
-    {
-      "title": "8. Reports and appeals",
+      "title": "6. Ses ve canlı yayın",
       "items": [
-        "To report a violation, choose Report in the direct message window or the group settings, and attach screenshots or other evidence",
-        "Do not file false or repeated reports",
-        "To appeal a penalty, use the feedback form"
+        "Ses kanallarında başkalarını rahatsız eden gürültü veya müzik çalmak yasaktır",
+        "İzin almadan başkalarının sesini veya görüntüsünü kaydetmek ya da yeniden yayınlamak yasaktır",
+        "Canlı yayınlar ve gösteriler de bu kurallara tabidir"
       ]
     },
     {
-      "title": "9. Changes",
-      "paragraph": "These rules may change at any time; continuing to use RiceCall means you accept the changes. Cases not listed here are decided by the moderation team under the Terms of Service."
+      "title": "7. Sistem güvenliği",
+      "items": [
+        "Hile yazılımı, otomatik program veya değiştirilmiş istemci kullanmak yasaktır",
+        "RiceCall hizmetlerine saldırmak, izinsiz girmek veya hizmetleri aksatmak yasaktır",
+        "Bir güvenlik açığı bulursanız bize bildirin; açığı kullanmak veya yaymak yasaktır"
+      ]
+    },
+    {
+      "title": "8. Şikayet ve itiraz",
+      "items": [
+        "Bir ihlalle karşılaşırsanız özel mesaj penceresinde veya grup ayarlarında “Rapor” seçeneğini seçin ve ekran görüntüsü gibi kanıtlar ekleyin",
+        "Lütfen kötü niyetli veya tekrarlanan şikayetlerde bulunmayın",
+        "Bir cezaya itirazınız varsa geri bildirim formu üzerinden itiraz edebilirsiniz"
+      ]
+    },
+    {
+      "title": "9. Kuralların güncellenmesi",
+      "paragraph": "Bu kurallar her an güncellenebilir; güncellemeden sonra kullanmaya devam etmeniz kabul ettiğiniz anlamına gelir. Kurallarda yer almayan durumları moderasyon ekibi Hizmet Şartları'na göre değerlendirir."
     }
   ]
 }
