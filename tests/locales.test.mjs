@@ -141,5 +141,6 @@ test('every locale has an invalid-country message in app.json', () => {
     const app = getLocaleJson(locale, 'app.json');
     return typeof app['invalid-country'] !== 'string' || app['invalid-country'].trim() === '';
   });
+
   assert.deepEqual(failures, []);
 });
