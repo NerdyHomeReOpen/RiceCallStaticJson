@@ -135,3 +135,12 @@ test('every locale country.json translates exactly the countries in docs/country
   const failures = LOCALES.flatMap((locale) => getDifferences(`${locale}/country.json`, Object.keys(getLocaleJson(locale, 'country.json')), countries));
   assert.deepEqual(failures, []);
 });
+
+test('every locale has an invalid-country message in app.json', () => {
+  const failures = LOCALES.filter((locale) => {
+    const app = getLocaleJson(locale, 'app.json');
+    return typeof app['invalid-country'] !== 'string' || app['invalid-country'].trim() === '';
+  });
+
+  assert.deepEqual(failures, []);
+});
