@@ -584,8 +584,8 @@
   "server-broadcast": "اطلاعیه سرور",
   "server-info": "مشاهده اطلاعات سرور",
   "server-invitation-content": {
-    "prefix": "الان در",
-    "suffix": "خیلی خوش می‌گذرم، بیا بپیوند!"
+    "prefix": "الان در ",
+    "suffix": " خیلی خوش می‌گذرد، بیا بپیوند! "
   },
   "server-link": "پیوند گروه صوتی",
   "server-name": "نام سرور",
