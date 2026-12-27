@@ -1,4 +1,5 @@
 {
+  "about-ricecall": "关于 RiceCall",
   "cancel": "取消",
   "convert-wav-to-mp3-failed": "转换为 MP3 失败",
   "download-update": "下载更新",
@@ -7,8 +8,10 @@
   "install-update": "立即安装",
   "is-latest-version": "已经是最新版本",
   "logout": "登出",
+  "official-website": "官方网站",
   "open-main-window": "打开主窗口",
   "select-record-save-path": "选择录音保存位置",
+  "system-setting": "系统设置",
   "update-available": "有新版本可用",
   "update-available-message": "新版本 {{version}} 发布于 {{releaseDate}}，点击「下载更新」按钮开始下载",
   "update-downloaded": "安装更新",

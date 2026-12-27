@@ -1,4 +1,5 @@
 {
+  "about-ricecall": "About RiceCall",
   "cancel": "Cancel",
   "convert-wav-to-mp3-failed": "Failed to convert to MP3",
   "download-update": "Download update",
@@ -7,8 +8,10 @@
   "install-update": "Install",
   "is-latest-version": "It's already the latest version.",
   "logout": "Logout",
+  "official-website": "Official website",
   "open-main-window": "Open main window",
   "select-record-save-path": "Select recording archive location",
+  "system-setting": "System settings",
   "update-available": "A new version is available",
   "update-available-message": "The new version {{version}} was released on {{releaseDate}}. Click the \"Download Update\" button to start the download.",
   "update-downloaded": "Install updates",
