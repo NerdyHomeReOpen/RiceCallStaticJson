@@ -571,8 +571,8 @@
   "server-broadcast": "Server announcement",
   "server-info": "View server info",
   "server-invitation-content": {
-    "prefix": "I'm having a blast in",
-    "suffix": "Come join me!"
+    "prefix": "I'm having a blast in ",
+    "suffix": ". Come join me! "
   },
   "server-link": "Server link",
   "server-name": "Server name",

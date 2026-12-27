@@ -571,8 +571,8 @@
   "server-broadcast": "Объявление группы",
   "server-info": "О группе",
   "server-invitation-content": {
-    "prefix": "Я сейчас веселюсь в",
-    "suffix": "Присоединяйся!"
+    "prefix": "Я сейчас веселюсь в ",
+    "suffix": ". Присоединяйся! "
   },
   "server-link": "Ссылка на группу",
   "server-name": "Название группы",

@@ -571,8 +571,8 @@
   "server-broadcast": "Transmissão do grupo",
   "server-info": "Informações do grupo",
   "server-invitation-content": {
-    "prefix": "Estou me divertindo em",
-    "suffix": "Venha jogar comigo!"
+    "prefix": "Estou me divertindo em ",
+    "suffix": ". Venha jogar comigo! "
   },
   "server-link": "Link do grupo",
   "server-name": "Nome do grupo",

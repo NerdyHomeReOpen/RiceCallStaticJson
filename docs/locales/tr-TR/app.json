@@ -571,8 +571,8 @@
   "server-broadcast": "Grup yayını",
   "server-info": "Grup bilgilerini görüntüle",
   "server-invitation-content": {
-    "prefix": "Şu anda",
-    "suffix": "çok eğleniyorum, gel katıl!"
+    "prefix": "Şu anda ",
+    "suffix": " çok eğleniyorum, gel katıl! "
   },
   "server-link": "Ses grubu bağlantısı",
   "server-name": "Grup adı",
