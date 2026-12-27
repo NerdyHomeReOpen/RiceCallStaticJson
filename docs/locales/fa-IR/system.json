@@ -1,4 +1,5 @@
 {
+  "about-ricecall": "درباره رایس کال",
   "cancel": "انصراف",
   "convert-wav-to-mp3-failed": "تبدیل به MP3 ناموفق بود",
   "download-update": "دانلود به‌روزرسانی",
@@ -7,8 +8,10 @@
   "install-update": "همین حالا نصب کن",
   "is-latest-version": "این در حال حاضر آخرین نسخه است.",
   "logout": "خروج",
+  "official-website": "وبسایت رسمی",
   "open-main-window": "باز کردن پنجره اصلی",
   "select-record-save-path": "انتخاب محل ذخیره‌سازی ضبط صدا",
+  "system-setting": "تنظیمات سیستم",
   "update-available": "نسخه جدید در دسترس است",
   "update-available-message": "نسخه جدید {{version}} در تاریخ {{releaseDate}} منتشر شد. برای شروع دانلود، روی دکمه \"دانلود به‌روزرسانی\" کلیک کنید.",
   "update-downloaded": "نصب به‌روزرسانی",
