@@ -174,6 +174,7 @@
   "day": "Day",
   "days-ago": "{{0}} days ago",
   "days-later": "{{0}} days later",
+  "default-font": "Default",
   "default-microphone": "Default microphone",
   "default-speaker": "Default speaker",
   "default-speaking-mode": "Default microphone activation",
