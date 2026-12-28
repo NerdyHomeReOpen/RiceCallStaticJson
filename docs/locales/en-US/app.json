@@ -88,7 +88,7 @@
   "channel-announcement": "Channel announcement",
   "channel-audio-quality": "Channel audio quality",
   "channel-chat": "Channel chat",
-  "channel-event": "Channel incident",
+  "channel-event": "Channel events",
   "channel-forbid-guest-text-message": "Guests are not allowed to leave messages in this channel.",
   "channel-forbid-text-message": "This channel is only for administrators to send text messages",
   "channel-guest-text-gap-time-message": "You can send a text message in {{0}} seconds",

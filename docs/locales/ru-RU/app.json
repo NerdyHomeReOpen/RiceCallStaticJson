@@ -88,7 +88,7 @@
   "channel-announcement": "Описание",
   "channel-audio-quality": "Качество звука",
   "channel-chat": "Чат канала",
-  "channel-event": "Инцидент на канале",
+  "channel-event": "События канала",
   "channel-forbid-guest-text-message": "В этом канале гостям запрещено отправлять текстовые сообщения.",
   "channel-forbid-text-message": "В этом канале отправлять сообщения могут только администраторы.",
   "channel-guest-text-gap-time-message": "Сообщение может быть отправлено через {{0}} секунд.",
