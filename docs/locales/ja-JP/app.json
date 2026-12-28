@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "自動ゲインコントロール",
   "mix-setting-manual-label": "手動設定",
   "mixing": "ミックス",
+  "mixing-off": "コンピューターの音をミックスする",
+  "mixing-on": "コンピューターの音のミックスを停止する",
   "modify": "変更",
   "month": "月",
   "months-ago": "{{0}} ヶ月前",

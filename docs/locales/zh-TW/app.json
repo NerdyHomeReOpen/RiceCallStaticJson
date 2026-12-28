@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "自動設定（根據不同場景自動設定最優音效）",
   "mix-setting-manual-label": "手動設定",
   "mixing": "混音",
+  "mixing-off": "混合電腦聲音",
+  "mixing-on": "關閉混合電腦聲音",
   "modify": "修改",
   "month": "個月",
   "months-ago": "{{0}} 個月前",
