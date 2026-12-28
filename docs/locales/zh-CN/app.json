@@ -306,6 +306,7 @@
   "info": "信息",
   "input-announcement": "输入公告内容",
   "input-device": "输入装置",
+  "input-max-length": "最多只能输入 {{max}} 个字符",
   "input-message": "输入消息",
   "invalid-country": "请选择有效的国家",
   "invite": "邀请",

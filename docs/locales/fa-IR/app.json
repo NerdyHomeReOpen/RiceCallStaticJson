@@ -306,6 +306,7 @@
   "info": "اطلاعات",
   "input-announcement": "محتوای اطلاعیه را وارد کنید",
   "input-device": "دستگاه‌های ورودی",
+  "input-max-length": "حداکثر {{max}} کاراکتر مجاز است",
   "input-message": "وارد کردن پیام",
   "invalid-country": "لطفاً یک کشور معتبر انتخاب کنید",
   "invite": "دعوت",

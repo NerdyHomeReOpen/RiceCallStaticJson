@@ -306,6 +306,7 @@
   "info": "情報",
   "input-announcement": "アナウンスを入力",
   "input-device": "入力デバイス",
+  "input-max-length": "最大 {{max}} 文字まで入力できます",
   "input-message": "メッセージを入力してください",
   "invalid-country": "有効な国を選択してください",
   "invite": "招待",
