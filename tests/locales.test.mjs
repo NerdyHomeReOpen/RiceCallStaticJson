@@ -8,6 +8,7 @@ const LOCALES_DIR = join(DOCS_DIR, 'locales');
 const SOURCE_LOCALE = 'zh-TW';
 const LOCALES = ['en-US', 'es-ES', 'fa-IR', 'ja-JP', 'pt-BR', 'ru-RU', 'tr-TR', 'zh-CN', 'zh-TW'];
 const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}/g;
+const FINAL_COLON = /[:：]\s*$/;
 
 function getJsonFiles(dir) {
   return readdirSync(dir, { recursive: true })
@@ -122,6 +123,28 @@ test('every translation uses the same placeholders as zh-TW', () => {
 
         if (JSON.stringify(actual) !== JSON.stringify(expected)) {
           failures.push(`${locale}/${file} ${key}: expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+        }
+      }
+    }
+  }
+
+  assert.deepEqual(failures, []);
+});
+
+test('every translation ends with a colon only where zh-TW does', () => {
+  const failures = [];
+
+  for (const file of getLocaleFiles(SOURCE_LOCALE)) {
+    const sourceTexts = new Map(getEntries(getLocaleJson(SOURCE_LOCALE, file)).filter(([, value]) => typeof value === 'string'));
+
+    for (const locale of LOCALES) {
+      for (const [key, value] of getEntries(getLocaleJson(locale, file))) {
+        const sourceText = sourceTexts.get(key);
+        if (typeof value !== 'string' || sourceText === undefined) continue;
+        const isExpected = FINAL_COLON.test(sourceText);
+
+        if (FINAL_COLON.test(value) !== isExpected) {
+          failures.push(`${locale}/${file} ${key}: ${isExpected ? 'missing' : 'extra'} colon at the end of ${JSON.stringify(value)}`);
         }
       }
     }
