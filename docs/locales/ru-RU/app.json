@@ -306,6 +306,7 @@
   "info": "Информация",
   "input-announcement": "Введите объявление",
   "input-device": "Устройство ввода",
+  "input-max-length": "Максимум символов: {{max}}",
   "input-message": "Введите сообщение",
   "invalid-country": "Выберите действительную страну",
   "invite": "Пригласить",

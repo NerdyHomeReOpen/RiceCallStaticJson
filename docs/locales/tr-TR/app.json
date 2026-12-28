@@ -306,6 +306,7 @@
   "info": "Bilgi",
   "input-announcement": "Duyuru içeriğini girin",
   "input-device": "Giriş aygıtları",
+  "input-max-length": "En fazla {{max}} karakter girebilirsiniz",
   "input-message": "Mesajınızı girin",
   "invalid-country": "Lütfen geçerli bir ülke seçin",
   "invite": "Davet et",

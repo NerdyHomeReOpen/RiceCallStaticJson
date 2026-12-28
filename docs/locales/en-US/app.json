@@ -306,6 +306,7 @@
   "info": "Info",
   "input-announcement": "Input announcement content",
   "input-device": "Input device",
+  "input-max-length": "Character limit: {{max}}",
   "input-message": "Input message",
   "invalid-country": "Please select a valid country",
   "invite": "Invite",
