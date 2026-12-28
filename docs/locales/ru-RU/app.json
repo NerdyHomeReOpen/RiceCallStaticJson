@@ -95,7 +95,7 @@
   "channel-guest-text-wait-time-message": "Сообщение может быть отправлено через {{0}} секунд.",
   "channel-info": "Информация о канале",
   "channel-lobby": "Лобби",
-  "channel-management": "Модераторы",
+  "channel-management": "Админы канала",
   "channel-mod": "Админ подканала",
   "channel-mode": "Режим канала",
   "channel-name": "Название канала",

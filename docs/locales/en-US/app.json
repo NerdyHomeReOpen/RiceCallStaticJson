@@ -95,7 +95,7 @@
   "channel-guest-text-wait-time-message": "You can send a text message in {{0}} seconds",
   "channel-info": "Channel info",
   "channel-lobby": "Lobby",
-  "channel-management": "Moderator management",
+  "channel-management": "Channel admins",
   "channel-mod": "Sub-channel admin",
   "channel-mode": "Channel mode",
   "channel-name": "Channel name",
