@@ -262,7 +262,7 @@
   "unactivated-account": "帳號未啟用，請先至信箱啟用帳號。若未收到驗證信件，請至[官方網站](https://ricecall.com)重新發送驗證信件。",
   "unblock-server-failed": "取消封鎖語音群失敗，請稍後再試。",
   "unblock-user-failed": "取消封鎖使用者失敗，請稍後再試。",
-  "unblock-user-from-channel-failed": "解除頻道封鎖失敗。",
+  "unblock-user-from-channel-failed": "取消頻道封鎖失敗，請稍後再試。",
   "unblock-user-from-server-failed": "取消封鎖使用者失敗，請稍後再試。",
   "uncontrol-queue": "管理員【{{operator}}】放麥，麥序上的第一位可以說話。",
   "unforbade-text-in-channel": "您被管理員【{{operator}}】重新開啟傳送文字訊息。",
