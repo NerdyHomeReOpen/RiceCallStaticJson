@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "Otomatik ayar (farklı sahnelere göre optimum ses efektini otomatik olarak ayarlar)",
   "mix-setting-manual-label": "Manuel yapılandırma",
   "mixing": "Karıştırma",
+  "mixing-off": "Bilgisayar seslerini karıştır",
+  "mixing-on": "Bilgisayar seslerini karıştırmayı durdur",
   "modify": "Değişiklik yapmak",
   "month": "Ay",
   "months-ago": "{{0}} ay önce",

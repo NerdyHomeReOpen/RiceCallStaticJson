@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "Automatic gain control",
   "mix-setting-manual-label": "Manually adjust",
   "mixing": "Mixing",
+  "mixing-off": "Mix computer sound",
+  "mixing-on": "Stop mixing computer sound",
   "modify": "Modify",
   "month": "Month",
   "months-ago": "{{0}} months ago",

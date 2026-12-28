@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "Controle automático de ganho",
   "mix-setting-manual-label": "Ajustar manualmente",
   "mixing": "Mixar",
+  "mixing-off": "Mixar o som do computador",
+  "mixing-on": "Parar de mixar o som do computador",
   "modify": "Editar",
   "month": "mês",
   "months-ago": "há {{0}} meses",

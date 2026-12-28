@@ -406,6 +406,8 @@
   "mix-setting-auto-label": "Configuración automática (establece automáticamente el efecto de sonido óptimo según las diferentes escenas)",
   "mix-setting-manual-label": "Configuración manual",
   "mixing": "Mezcla",
+  "mixing-off": "Mezclar el sonido del ordenador",
+  "mixing-on": "Dejar de mezclar el sonido del ordenador",
   "modify": "Modificar",
   "month": "Meses",
   "months-ago": "hace {{0}} meses",
