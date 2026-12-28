@@ -136,7 +136,7 @@
   "confirm-delete-friend": "Tem certeza de que quer remover {{0}} da sua lista de amigos?",
   "confirm-delete-friend-application": "Tem certeza de que quer remover o pedido de amizade?",
   "confirm-delete-friend-group": "Tem certeza de que quer deletar a categoria {{0}}?",
-  "confirm-kick-user-from-channel": "Você tem certeza de que deseja remover {{0}} de {{1}}?",
+  "confirm-kick-user-from-channel": "Você tem certeza de que deseja remover {{0}} deste canal?",
   "confirm-kick-user-from-server": "Você tem certeza de que deseja remover {{0}} deste grupo?",
   "confirm-kick-users-from-server": "Tem certeza de que deseja expulsar {{0}} usuários?",
   "confirm-move-members-to-channel": "Tem certeza de que deseja mover {{0}} membro(s) para o canal selecionado?",

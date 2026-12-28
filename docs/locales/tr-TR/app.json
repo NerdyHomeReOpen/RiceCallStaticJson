@@ -136,7 +136,7 @@
   "confirm-delete-friend": "Arkadaşınızı silmek istediğinizden emin misiniz {{0}}?",
   "confirm-delete-friend-application": "Arkadaşlık isteğini silmek istediğinizden emin misiniz?",
   "confirm-delete-friend-group": "{{0}} grubunu silmek istediğinizden emin misiniz?",
-  "confirm-kick-user-from-channel": "{{0}} kullanıcısını {{1}} grubundan atmak istediğinizden emin misiniz?",
+  "confirm-kick-user-from-channel": "{{0}} kullanıcısını bu kanaldan atmak istediğinizden emin misiniz?",
   "confirm-kick-user-from-server": "{{0}} kullanıcısını bu gruptan atmak istediğinizden emin misiniz?",
   "confirm-kick-users-from-server": "{{0}} kullanıcıyı atmak istediğinizden emin misiniz?",
   "confirm-move-members-to-channel": "{{0}} üyeyi belirtilen kanala taşımak istediğinizden emin misiniz?",

@@ -136,7 +136,7 @@
   "confirm-delete-friend": "{{0}} をフレンドから削除してもよろしいですか？",
   "confirm-delete-friend-application": "友達リクエストを削除してもよろしいですか？",
   "confirm-delete-friend-group": "{{0}} グループを削除してもよろしいですか？",
-  "confirm-kick-user-from-channel": "{{0}} を {{1}} から追放してもよろしいですか？",
+  "confirm-kick-user-from-channel": "{{0}} をこのチャンネルから追放してもよろしいですか？",
   "confirm-kick-user-from-server": "{{0}} をこのグループから追放してもよろしいですか？",
   "confirm-kick-users-from-server": "{{0}} ユーザーを退出させてもよろしいですか ?",
   "confirm-move-members-to-channel": "{{0}} 人のメンバーを指定したチャンネルに移動してもよろしいですか？",
