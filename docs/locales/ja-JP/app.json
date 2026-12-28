@@ -95,7 +95,7 @@
   "channel-guest-text-wait-time-message": "{{0}}秒以内にテキストメッセージを送信できます",
   "channel-info": "チャンネル情報",
   "channel-lobby": "ロビー",
-  "channel-management": "モデレーター管理",
+  "channel-management": "チャンネル管理者",
   "channel-mod": "サブチャンネル管理者",
   "channel-mode": "チャンネル",
   "channel-name": "チャンネル名",
