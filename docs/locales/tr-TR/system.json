@@ -1,4 +1,5 @@
 {
+  "about-ricecall": "RiceCall Hakkında",
   "cancel": "İptal",
   "convert-wav-to-mp3-failed": "MP3’e dönüştürme başarısız oldu",
   "download-update": "Güncellemeyi indir",
@@ -7,8 +8,10 @@
   "install-update": "Şimdi Yükle",
   "is-latest-version": "Zaten son versiyon bu.",
   "logout": "Oturumu Kapat",
+  "official-website": "Resmi web sitesi",
   "open-main-window": "Ana pencereyi aç",
   "select-record-save-path": "Kayıt arşiv konumunu seç",
+  "system-setting": "Sistem ayarları",
   "update-available": "Yeni bir sürüm mevcut",
   "update-available-message": "Yeni sürüm {{version}} {{releaseDate}} tarihinde yayınlandı. İndirmeyi başlatmak için \"Güncellemeyi İndir\" düğmesine tıklayın.",
   "update-downloaded": "Güncellemeyi Yükleme",

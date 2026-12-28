@@ -1,4 +1,5 @@
 {
+  "about-ricecall": "RiceCallについて",
   "cancel": "キャンセル",
   "convert-wav-to-mp3-failed": "MP3 への変換に失敗しました",
   "download-update": "アップデートをダウンロード",
@@ -7,8 +8,10 @@
   "install-update": "今すぐインストールする",
   "is-latest-version": "すでに最新バージョンです。",
   "logout": "ログアウト",
+  "official-website": "公式サイト",
   "open-main-window": "メインウィンドウを開く",
   "select-record-save-path": "録音保存先を選択",
+  "system-setting": "システム設定",
   "update-available": "新しいバージョンを利用できます",
   "update-available-message": "新しいバージョン {{version}} は {{releaseDate}} にリリースされました。「アップデートをダウンロード」ボタンをクリックしてダウンロードを開始してください。",
   "update-downloaded": "更新をインストール",
