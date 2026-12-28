@@ -88,7 +88,7 @@
   "channel-announcement": "チャンネルのお知らせ",
   "channel-audio-quality": "チャンネルオーディオ品質",
   "channel-chat": "チャンネルチャット",
-  "channel-event": "チャンネルインシデント",
+  "channel-event": "チャンネルログ",
   "channel-forbid-guest-text-message": "ゲストはこのチャンネルにメッセージを残すことはできません",
   "channel-forbid-text-message": "このチャンネルは管理者がテキストメッセージを送信するためのものです",
   "channel-guest-text-gap-time-message": "{{0}}秒以内にテキストメッセージを送信できます",

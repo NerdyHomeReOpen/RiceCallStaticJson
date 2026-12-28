@@ -88,7 +88,7 @@
   "channel-announcement": "Anuncio del canal",
   "channel-audio-quality": "Calidad de audio del canal",
   "channel-chat": "Chat del canal",
-  "channel-event": "Incidencia del canal",
+  "channel-event": "Eventos del canal",
   "channel-forbid-guest-text-message": "Este canal prohíbe a los visitantes enviar mensajes de texto.",
   "channel-forbid-text-message": "Solo los administradores pueden enviar mensajes de texto en este canal.",
   "channel-guest-text-gap-time-message": "Puedes enviar mensajes de texto en {{0}} segundos",
