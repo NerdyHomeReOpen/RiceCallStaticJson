@@ -401,6 +401,7 @@
   "mic-order": "Cola del micrófono",
   "mic-queued": "En la cola",
   "mic-taken": "Tienes el micrófono",
+  "mic-unavailable": "Fallo del micrófono",
   "microphone": "Micrófono",
   "microphone-amplification-label": "Amplificación del micrófono",
   "minimize": "Minimizar",

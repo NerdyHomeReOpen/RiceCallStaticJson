@@ -401,6 +401,7 @@
   "mic-order": "Очередь к микрофону",
   "mic-queued": "Вы в очереди",
   "mic-taken": "Микрофон у вас",
+  "mic-unavailable": "Сбой микрофона",
   "microphone": "Микрофон",
   "microphone-amplification-label": "Усиление микрофона",
   "minimize": "Свернуть",
