@@ -145,6 +145,72 @@
             "answer": "En son sürüme sahip olduğunuzdan emin olun. Devam ederse, Discord'da bildirin."
           }
         },
+        "questions": {
+          "forgotPassword": {
+            "question": "Şifremi unutursam ne yapmalıyım?",
+            "answer": "Giriş penceresinde \"[şifreyi unuttum](/password/forget)\" seçeneğine tıklayın ve hesabınızı girin. Şifre sıfırlama bağlantısı, hesabınıza bağlı e-posta adresine gönderilir. E-postayı göremezseniz önce spam klasörünü kontrol edin."
+          },
+          "verificationMail": {
+            "question": "Kayıttan sonra giriş yapamıyor musunuz veya doğrulama e-postası gelmedi mi?",
+            "answer": "Yeni bir hesapla giriş yapabilmek için önce doğrulama e-postasındaki bağlantıyı açmanız gerekir. E-posta gelmediyse önce spam klasörünü kontrol edin, ardından resmi siteden yeniden gönderin."
+          },
+          "versionTooLow": {
+            "question": "\"Sürüm çok eski\" uyarısı çıkarsa ne yapmalıyım?",
+            "answer": "Masaüstü sürümünde, resmi sitenin ana sayfasından en son sürümü indirip kurun; hesabınız ve ayarlarınız korunur. Web sürümünde sayfayı yenilemeniz yeterlidir."
+          },
+          "signedOutSuddenly": {
+            "question": "Oturumum neden birden kapandı?",
+            "answer": "Bir hesapla aynı anda yalnızca tek bir yerde giriş yapılabilir. Başka bir bilgisayarda veya web sayfasında giriş yapıldığında önceki oturum otomatik olarak kapanır. Giriş yapan siz değilseniz şifrenizi hemen değiştirin."
+          },
+          "devices": {
+            "question": "Hangi cihazlarda kullanabilirim?",
+            "answer": "Masaüstü sürümü Windows, macOS ve Linux'u destekler. Kurmak istemiyorsanız [web sürümünü](https://app.ricecall.com) kullanabilirsiniz. Şu anda mobil uygulama yok."
+          },
+          "securityWarning": {
+            "question": "Kurulum sırasında güvenlik uyarısı çıkması normal mi?",
+            "answer": "Evet. RiceCall henüz kod imzası için başvurmadı, bu yüzden Windows ve macOS sizi uyarır. Yalnızca resmi siteden veya [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest) üzerinden indirin. macOS kurulum adımları GitHub indirme sayfasında yazar. İçiniz rahat değilse önce web sürümünü kullanabilirsiniz."
+          },
+          "cannotHear": {
+            "question": "Başkalarını duyamıyor musunuz veya başkaları sizi duyamıyor mu?",
+            "answer": "Sol üstteki menüyü açın → Sistem ayarları → Ses efektleri:\n◎ Başkalarını duyamıyorsanız: \"Çıktı aygıtı\" seçiminin doğru olduğunu ve hoparlörün sessize alınmadığını kontrol edin.\n◎ Başkaları sizi duyamıyorsa: \"Giriş aygıtları\" seçiminin doğru olduğunu, \"Mikrofonu al ve konuş\" düğmesine bastığınızı ve bilgisayarınızın RiceCall'un mikrofonu kullanmasına izin verdiğini kontrol edin."
+          },
+          "voiceInterrupted": {
+            "question": "Ses kesik kesik mi geliyor veya birden kesiliyor mu?",
+            "answer": "Bunun nedeni genellikle kararsız bir ağdır; RiceCall otomatik olarak yeniden bağlanır. Sık oluyorsa kablolu ağ kullanın, VPN'i kapatın ve tekrar deneyin.\nSorun devam ederse masaüstü sürümünün sol üstteki menüsünde bulunan \"Ağ tanılaması\" ile raporu dışa aktarın, sorunun ne zaman olduğunu yazın ve ikisini birlikte [Geri Bildirim](/feedback) sayfasından gönderin."
+          },
+          "cannotSpeak": {
+            "question": "\"Mikrofonu al ve konuş\" düğmesine bastım, neden hâlâ konuşamıyorum?",
+            "answer": "◎ \"Bas konuş\" kullanırken sesiniz yalnızca ayarladığınız tuşu basılı tuttuğunuzda gönderilir.\n◎ Kanal sırayla konuşma modundaysa (\"Mikrofonu al ve konuş\") sıranızın gelmesini bekleyin.\n◎ Kanal ziyaretçilerin konuşmasına izin vermiyor olabilir veya bir yönetici sesinizi yasaklamış olabilir."
+          },
+          "joinServer": {
+            "question": "Bir ses grubuna nasıl girerim?",
+            "answer": "Ana sayfadaki arama kutusuna ses grubunun adını veya ID'sini yazın, ardından arama sonucuna tıklayarak girin."
+          },
+          "createServer": {
+            "question": "Kaç ses grubu oluşturabilirim?",
+            "answer": "Başlangıçta 3 tane oluşturabilirsiniz. Her 5 seviyede 1 tane daha eklenir, en fazla 10 tane olur."
+          },
+          "cannotType": {
+            "question": "Kanalda neden yazamıyorum?",
+            "answer": "Grubun yöneticileri yalnızca yöneticilerin yazmasına izin verebilir, ziyaretçilerin yazmasını yasaklayabilir veya ziyaretçilerin kanala girdikten sonra bir süre beklemesini isteyebilir. Ziyaretçi sınırlamalarından kaçınmak için üyelik başvurusunda bulunabilirsiniz."
+          },
+          "levels": {
+            "question": "Puan ve seviye nasıl hesaplanır?",
+            "answer": "Çevrimiçi geçirdiğiniz her 1 saat için 1 puan kazanırsınız; 1 saatten kısa süreler bir sonraki sefere aktarılır. Toplam yaklaşık 22 saat çevrimiçi kalınca seviye 10, yaklaşık 107 saatte seviye 20, yaklaşık 470 saatte seviye 30 olursunuz."
+          },
+          "vip": {
+            "question": "VIP nasıl alınır?",
+            "answer": "VIP henüz açılmadı. Açıldığında bir duyuruyla açıklayacağız."
+          },
+          "officialTeam": {
+            "question": "Burası orijinal RC Voice'un resmi ekibi mi?",
+            "answer": "Hayır. Biz RC Voice'u seven bir grup insanız ve ona çok benzeyen bir programı yeniden yaptık. Orijinal ekiple hiçbir ilgimiz yok."
+          },
+          "reportProblem": {
+            "question": "Bir sorunu nereye bildirebilirim?",
+            "answer": "Sol üstteki menüyü açın → Geri bildirim veya resmi sitedeki \"[Geri Bildirim](/feedback)\" sayfasına gidin. Sürümünüzü, sorunun ne zaman olduğunu ve adımları yazın, ekran görüntüsü ekleyin.\nMasaüstü sürümünde `main.log` günlük dosyasını da ekleyebilirsiniz. Konumu:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+          }
+        },
         "badge": "SSS",
         "imageAlt": "SSS görseli"
       }

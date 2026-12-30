@@ -145,6 +145,72 @@
             "answer": "Asegúrate de tener la última versión. Si persiste, informa en Discord."
           }
         },
+        "questions": {
+          "forgotPassword": {
+            "question": "¿Qué hago si he olvidado mi contraseña?",
+            "answer": "En la ventana de inicio de sesión, pulsa \"[He olvidado la contraseña](/password/forget)\" e introduce tu cuenta. Recibirás un enlace para restablecer la contraseña en el correo vinculado a tu cuenta. Si no ves el correo, revisa primero la carpeta de spam."
+          },
+          "verificationMail": {
+            "question": "¿No puedes iniciar sesión después de registrarte o no has recibido el correo de verificación?",
+            "answer": "Para iniciar sesión con una cuenta nueva, primero tienes que abrir el enlace del correo de verificación. Si no lo has recibido, revisa primero la carpeta de spam y después vuelve a enviarlo desde el sitio oficial."
+          },
+          "versionTooLow": {
+            "question": "¿Qué hago si aparece \"La versión es demasiado antigua\"?",
+            "answer": "En la versión de escritorio, descarga la última versión desde la página de inicio del sitio oficial e instálala; tu cuenta y tus ajustes se conservan. En la versión web, basta con actualizar la página."
+          },
+          "signedOutSuddenly": {
+            "question": "¿Por qué se ha cerrado mi sesión de repente?",
+            "answer": "Una cuenta solo puede tener la sesión iniciada en un lugar a la vez. Al iniciar sesión en otro ordenador o página web, la sesión anterior se cierra automáticamente. Si no has sido tú quien ha iniciado sesión, cambia la contraseña de inmediato."
+          },
+          "devices": {
+            "question": "¿En qué dispositivos puedo usarlo?",
+            "answer": "La versión de escritorio funciona en Windows, macOS y Linux. Si no quieres instalarla, puedes usar la [versión web](https://app.ricecall.com). Por ahora no hay aplicación para móviles."
+          },
+          "securityWarning": {
+            "question": "¿Es normal que aparezca una advertencia de seguridad durante la instalación?",
+            "answer": "Sí. RiceCall todavía no ha solicitado la firma de código, por eso Windows y macOS te avisan. Descárgalo solo desde el sitio oficial o desde [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest). Los pasos de instalación para macOS están en la página de descargas de GitHub. Si no te da confianza, puedes usar primero la versión web."
+          },
+          "cannotHear": {
+            "question": "¿No oyes a los demás o los demás no te oyen?",
+            "answer": "Abre el menú de arriba a la izquierda → Configuración del sistema → Efectos de audio:\n◎ No oyes a los demás: comprueba que has elegido bien el \"Dispositivo de salida\" y que los altavoces no están silenciados.\n◎ Los demás no te oyen: comprueba que has elegido bien el \"Dispositivo de entrada\", que has pulsado \"Tomar el micrófono para hablar\" y que tu ordenador permite que RiceCall use el micrófono."
+          },
+          "voiceInterrupted": {
+            "question": "¿El sonido se entrecorta o se interrumpe de repente?",
+            "answer": "Normalmente se debe a una red inestable; RiceCall vuelve a conectarse automáticamente. Si ocurre a menudo, usa una conexión por cable, desactiva la VPN e inténtalo de nuevo.\nSi sigue igual, exporta un informe con \"Diagnóstico de red\" en el menú de arriba a la izquierda de la versión de escritorio, anota la hora en que ocurrió y envía ambas cosas en [Comentarios y sugerencias](/feedback)."
+          },
+          "cannotSpeak": {
+            "question": "He pulsado \"Tomar el micrófono para hablar\", ¿por qué sigo sin poder hablar?",
+            "answer": "◎ Con \"Pulsar para hablar\", tu voz solo se envía mientras mantienes pulsada la tecla configurada.\n◎ Si el canal está en \"Modo cola\", tienes que esperar tu turno.\n◎ Puede que el canal no permita hablar a los visitantes o que un administrador te haya prohibido hablar."
+          },
+          "joinServer": {
+            "question": "¿Cómo entro en un grupo de voz?",
+            "answer": "Escribe el nombre o el ID del grupo de voz en el buscador de la página de inicio y haz clic en el resultado para entrar."
+          },
+          "createServer": {
+            "question": "¿Cuántos grupos de voz puedo crear?",
+            "answer": "Al principio puedes crear 3. Cada 5 niveles puedes crear 1 más, hasta un máximo de 10."
+          },
+          "cannotType": {
+            "question": "¿Por qué no puedo escribir en un canal?",
+            "answer": "Los administradores del grupo pueden permitir que solo escriban los administradores, prohibir que escriban los visitantes o hacer que esperen un tiempo después de entrar en el canal. Para evitar los límites de los visitantes, puedes solicitar ser miembro."
+          },
+          "levels": {
+            "question": "¿Cómo se calculan los puntos y los niveles?",
+            "answer": "Recibes 1 punto por cada 1 hora en línea; el tiempo que no llega a 1 hora se guarda para la próxima vez. Alcanzas el nivel 10 con unas 22 horas en línea en total, el nivel 20 con unas 107 horas y el nivel 30 con unas 470 horas."
+          },
+          "vip": {
+            "question": "¿Cómo consigo VIP?",
+            "answer": "VIP todavía no está disponible. Cuando lo esté, lo explicaremos en un anuncio."
+          },
+          "officialTeam": {
+            "question": "¿Es este el RC Voice oficial original?",
+            "answer": "No. Somos un grupo de personas a las que les gusta RC Voice y hemos creado de nuevo un programa muy parecido. No tenemos ninguna relación con el equipo original."
+          },
+          "reportProblem": {
+            "question": "¿Dónde puedo informar de un problema?",
+            "answer": "Abre el menú de arriba a la izquierda → Comentarios y sugerencias, o ve a \"[Comentarios y sugerencias](/feedback)\" en el sitio oficial. Indica tu versión, la hora en que ocurrió y los pasos, y adjunta capturas de pantalla.\nEn la versión de escritorio también puedes adjuntar el archivo de registro `main.log`, que está en:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+          }
+        },
         "badge": "Preguntas",
         "imageAlt": "Imagen de preguntas frecuentes"
       }

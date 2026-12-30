@@ -145,6 +145,72 @@
             "answer": "请先确定自己下载的是最新版本，对照版本号，若持续发生请至 Discord 群「问题及建议」回报。"
           }
         },
+        "questions": {
+          "forgotPassword": {
+            "question": "忘记密码怎么办？",
+            "answer": "在登录窗口点击「[忘记密码](/password/forget)」，输入您的账号，重置密码的链接会发送到您绑定的邮箱。没看到邮件时，请先检查垃圾邮件。"
+          },
+          "verificationMail": {
+            "question": "注册后无法登录，或没收到验证邮件？",
+            "answer": "新账号要先打开验证邮件里的链接才能登录。没收到时请先检查垃圾邮件，再到官方网站重新发送验证邮件。"
+          },
+          "versionTooLow": {
+            "question": "显示「版本过低」怎么办？",
+            "answer": "桌面版请到官方网站首页下载最新版安装，账号和设置都会保留。网页版刷新页面就会更新。"
+          },
+          "signedOutSuddenly": {
+            "question": "为什么我突然被退出登录？",
+            "answer": "同一个账号一次只能在一个地方登录，在别的电脑或网页登录后，原来的会自动退出登录。如果不是您本人登录的，请立刻更改密码。"
+          },
+          "devices": {
+            "question": "可以在哪些设备上使用？",
+            "answer": "桌面版支持 Windows、macOS 和 Linux；不想安装的话，可以用[网页版](https://app.ricecall.com)。目前没有手机 App。"
+          },
+          "securityWarning": {
+            "question": "安装时弹出安全警告，是正常的吗？",
+            "answer": "是。RiceCall 还没有申请代码签名，所以 Windows 和 macOS 会提醒您。请只从官方网站或 [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest) 下载；macOS 的安装步骤写在 GitHub 的下载页。不放心的话，可以先用网页版。"
+          },
+          "cannotHear": {
+            "question": "听不到别人，或别人听不到我？",
+            "answer": "打开左上角菜单 → 系统设置 → 音频音效：\n◎ 听不到别人：确认「语音输出设备」选对了，并确认喇叭没有静音。\n◎ 别人听不到您：确认「语音输入设备」选对了、已经按下「拿麦发言」，而且电脑允许 RiceCall 使用麦克风。"
+          },
+          "voiceInterrupted": {
+            "question": "声音断断续续，或突然中断？",
+            "answer": "通常是网络不稳，RiceCall 会自动重新连接。经常发生时，请改用有线网络，并关闭 VPN 再试一次。\n还是不行的话，请用桌面版左上角菜单的「网络诊断」导出报表，写下发生的时间，一起附在[意见反馈](/feedback)里。"
+          },
+          "cannotSpeak": {
+            "question": "按了「拿麦发言」，为什么还是不能说话？",
+            "answer": "◎ 使用「按键说话」时，要按住设置的按键才会送出声音。\n◎ 频道是「排麦发言」时，要等轮到您。\n◎ 频道可能不开放游客发言，或管理员禁止了您的语音。"
+          },
+          "joinServer": {
+            "question": "怎么加入语音群？",
+            "answer": "在首页的搜索框输入语音群的名称或 ID，点击搜索结果就能进入。"
+          },
+          "createServer": {
+            "question": "可以创建几个语音群？",
+            "answer": "一开始可以创建 3 个，每升 5 级多 1 个，最多 10 个。"
+          },
+          "cannotType": {
+            "question": "为什么我不能在频道里打字？",
+            "answer": "群的管理员可以限制只有管理员能打字、禁止游客打字，或要求游客进频道后等一段时间。想避免游客的限制，可以申请成为会员。"
+          },
+          "levels": {
+            "question": "积分和等级怎么计算？",
+            "answer": "每在线 1 小时得到 1 点积分，不到 1 小时的时间会留到下次。累计在线约 22 小时升到 10 级，约 107 小时升到 20 级，约 470 小时升到 30 级。"
+          },
+          "vip": {
+            "question": "怎么获得 VIP？",
+            "answer": "VIP 还没有开放，开放时会在公告说明。"
+          },
+          "officialTeam": {
+            "question": "这是原来的 RC 语音官方吗？",
+            "answer": "不是。我们是一群喜欢 RC 语音的人，重新做了一个很像的程序，和原来的团队没有关系。"
+          },
+          "reportProblem": {
+            "question": "遇到问题要去哪里反馈？",
+            "answer": "打开左上角菜单 → 意见反馈，或到官方网站的「[意见反馈](/feedback)」。请写下您的版本、发生的时间和步骤，并附上截图。\n桌面版也可以附上日志文件 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
+          }
+        },
         "badge": "问答",
         "imageAlt": "常见问题说明图片"
       }
