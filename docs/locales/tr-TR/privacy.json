@@ -1,73 +1,78 @@
 {
-  "intro": "Bu Gizlilik Politikası, RiceCall'ı kullanırken bilgilerinizi nasıl topladığımızı, kullandığımızı, paylaştığımızı ve koruduğumuzu açıklar.",
+  "intro": "Bu Gizlilik Politikası, RiceCall'u kullanırken verilerinizi nasıl topladığımızı, kullandığımızı, paylaştığımızı ve koruduğumuzu açıklar.",
   "sections": [
     {
       "title": "1. Kapsam",
-      "paragraph": "Bu politika RiceCall web sitesi, uygulamaları ve özellikleri (gerçek zamanlı ses, sesli mesajlar, bildirimler, destek) için geçerlidir."
+      "paragraph": "Bu politika RiceCall web sitesi, uygulamaları ve özellikleri için geçerlidir (gerçek zamanlı ses, sesli mesajlar, bildirimler, destek vb.)."
     },
     {
       "title": "2. Topladığımız veriler",
       "items": [
-        "Hesap verileri (görünen ad, id, avatar, ülke/bölge, sağlanmışsa doğum tarihi, iletişim e-postası)",
-        "Kullanım verileri (giriş/çıkış, özellik tıklamaları, hata günlükleri, raporlar/destek talepleri)",
-        "Cihaz ve bağlantı (cihaz/OS/tarayıcı, dil, saat dilimi, IP, ISS, yaklaşık konum)",
-        "Ses verileri (şifrelenmiş medya akışları; tutuldukları süre boyunca kayıtlar/mesajlar; kalite metrikleri)",
-        "Çerezler ve benzer teknolojiler (oturum, tercihler, analiz, koruma)"
+        "Hesap verileri (görünen ad, ID, avatar, ülke/bölge, doğum günü <verildiyse>, iletişim e-postası)",
+        "Kullanım verileri (giriş yapma/oturumu kapatma, özelliklere tıklama, hata günlükleri, şikâyet ve destek istekleri)",
+        "Cihaz ve bağlantı bilgileri (cihaz, sistem ve tarayıcı sürümü, dil, saat dilimi, IP, ISP, yaklaşık konum)",
+        "Sesle ilgili veriler (görüşmeler iletim sırasında şifrelenir; kayıtlar ve sesli mesajlar siz sakladığınız sürece tutulur; kalite ölçümleri)",
+        "Çerezler ve benzer teknolojiler (giriş, tercihler, analiz, koruma)"
       ]
     },
     {
       "title": "3. Verileri nasıl kullanıyoruz",
       "items": [
-        "Ses ve topluluk özelliklerini sağlamak, işletmek ve geliştirmek",
-        "Kimlik doğrulama, güvenlik ve kötüye kullanımı önleme",
-        "Performans izleme, hata ayıklama ve analiz",
-        "Kullanıcı desteği ve raporların ele alınması",
-        "Yasal uyumluluk"
+        "Ses ve topluluk özelliklerini sunmak, işletmek ve geliştirmek",
+        "Kimlik doğrulama, güvenlik ve kötüye kullanımı saptama",
+        "Performans izleme, hata giderme ve analiz",
+        "Kullanıcı desteği ve şikâyetlerin ele alınması",
+        "Yasal yükümlülükleri ve resmi makamların isteklerini yerine getirmek"
       ]
     },
     {
-      "title": "4. Paylaşım",
-      "items": ["Sözleşmeli satıcılar/işleyiciler (bulut, CDN, RTC, analiz, izleme)", "Yasal talepler", "Ticari işlemler", "Kişisel verileri satmayız"]
-    },
-    {
-      "title": "5. Ses verileri",
+      "title": "4. Verileri kimlerle paylaşıyoruz",
       "items": [
-        "Aramalar için aktarımda şifreleme; varsayılan olarak depolama yoktur",
-        "Kayıtlar/mesajlar tutuldukları süre boyunca saklanır",
-        "Transkripsiyon açık rıza gerektirir ve güvenilir işlemciler kullanılabilir",
-        "Kalite metrikleri toplu/anonimdir"
+        "Sözleşmeyle bağlı veri işleyenler ve sağlayıcılar (bulut, CDN, RTC, analiz, izleme)",
+        "Yasa gereği veya resmi makamların isteğiyle",
+        "Şirket işlemleri (birleşme, devralma, varlık devri)",
+        "Kişisel verileri satmayız"
       ]
     },
     {
-      "title": "6. Saklama ve muhafaza",
-      "items": ["Çeşitli ülke/bölgelerde veri merkezleri", "Muhafaza, gereklilik ve yasal yükümlülüklere göre belirlenir"]
+      "title": "5. Ses verilerinin işlenmesi",
+      "items": [
+        "Gerçek zamanlı görüşmeler iletim sırasında şifrelenir ve içerikleri varsayılan olarak saklanmaz",
+        "Kayıtlar ve sesli mesajlar sizin veya alanın belirlediği süre boyunca saklanır",
+        "Yazıya dökme özelliğinin açıkça etkinleştirilmesi gerekir ve bu iş güvenilir iş ortaklarına verilebilir",
+        "Kalite ölçümleri toplu veya anonim olarak işlenir"
+      ]
+    },
+    {
+      "title": "6. Saklama yeri ve süresi",
+      "items": ["Veriler farklı ülke veya bölgelerdeki veri merkezlerinde saklanabilir", "Veriler ilke olarak yalnızca amacın gerektirdiği süre boyunca saklanır"]
     },
     {
       "title": "7. Haklarınız",
-      "paragraph": "Uygulanabilir hukuka bağlı olarak haklarınız erişim, düzeltme, silme, kısıtlama/itiraz, taşınabilirlik ve rızayı geri çekmeyi içerebilir. Bizimle iletişime geçin; kimlik doğrulaması gerekebilir."
+      "paragraph": "Bulunduğunuz yerin yasalarına göre verilerinize erişme, onları düzeltme veya silme, işlenmesini sınırlama veya işlenmesine itiraz etme, verilerinizi taşıma ve onayınızı geri alma haklarınız olabilir; bu hakları kullanmak için bize ulaşın. Güvenlik nedeniyle kimliğinizi doğrulamamız gerekebilir."
     },
     {
-      "title": "8. Reşit olmayanlar",
-      "paragraph": "Yasal yaştan küçükseniz, veli onayı ve rehberliği ile kullanın."
+      "title": "8. Reşit olmayanların korunması",
+      "paragraph": "Yasal yaşa ulaşmadıysanız hizmeti yasal temsilcinizin veya velinizin onayı ve gözetimiyle kullanın."
     },
     {
-      "title": "9. Güvenlik",
-      "paragraph": "Sektör standardı önlemler; hiçbir sistem tamamen güvenli değildir."
+      "title": "9. Veri güvenliği",
+      "paragraph": "Sektör standardında teknik ve yönetsel önlemler alırız; ancak hiçbir sistem tam güvenliği garanti edemez."
     },
     {
-      "title": "10. Üçüncü taraflar",
-      "paragraph": "Üçüncü taraf hizmetleri kendi politikalarına tabidir."
+      "title": "10. Üçüncü taraf hizmetleri",
+      "paragraph": "Üçüncü taraf hizmetleri verileri kendi gizlilik politikalarına göre işler. Bunları okumanızı öneririz."
     },
     {
-      "title": "11. Sınır ötesi aktarım",
-      "paragraph": "Gerekli olduğunda Standart Sözleşme Maddeleri (SCC) gibi uygun güvenceler."
+      "title": "11. Yurt dışına aktarım",
+      "paragraph": "Geçerli olduğu durumlarda uygun koruma önlemleri alırız (standart sözleşme maddeleri gibi)."
     },
     {
-      "title": "12. Değişiklikler",
-      "paragraph": "Bu politikayı güncelleyebiliriz; önemli değişiklikler bildirilecektir."
+      "title": "12. Bu politikanın güncellenmesi",
+      "paragraph": "Politika değişebilir; önemli değişiklikleri uygun bir yolla duyururuz."
     },
     {
-      "title": "13. İletişim",
+      "title": "13. Bize ulaşın",
       "paragraph": "İletişim: support@ricecall.com"
     }
   ]
