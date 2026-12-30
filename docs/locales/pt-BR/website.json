@@ -458,7 +458,7 @@
       "targetNotFound": "Nenhum usuário ou grupo tem este ID",
       "reason": "Motivo",
       "reasons": {
-        "harassment": "Ofensas ou assédio",
+        "harassment": "Ofensas, bullying ou assédio",
         "sexual": "Conteúdo sexual ou impróprio",
         "scam": "Golpe",
         "spam": "Propaganda ou spam",

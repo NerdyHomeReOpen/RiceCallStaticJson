@@ -1,12 +1,12 @@
 {
-  "chat-with-members": "{{0}} üyeyle sohbet edin",
-  "friend-page": "Arkadaş Listesi",
-  "home-page": "Ana Sayfa",
+  "chat-with-members": "{{0}} üyeyle sohbet ediyor",
+  "friend-page": "Arkadaş listesi",
+  "home-page": "Ana sayfa",
   "join-discord-server": "Discord sunucumuza katılın",
-  "login-page": "Giriş Sayfası",
-  "server-page": "Grup sohbeti",
+  "login-page": "Giriş sayfası",
+  "server-page": "Ses grubu sohbeti",
   "un-login": "Giriş yapılmadı",
   "user": "Kullanıcı: {{0}}",
-  "viewing-friend-page": "Arkadaş listesine göz atma",
-  "viewing-home-page": "Ana Sayfaya Göz Atma"
+  "viewing-friend-page": "Arkadaş listesine bakıyor",
+  "viewing-home-page": "Ana sayfaya bakıyor"
 }
