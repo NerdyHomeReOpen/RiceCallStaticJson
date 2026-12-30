@@ -514,7 +514,7 @@
   "please-input-password-again": "Şifreyi yeniden girin",
   "please-input-user-account": "Hesabı yazıp aramak için \"Enter\" tuşuna basın",
   "please-select-server-type": "Grubun türünü seçin",
-  "press-key-to-speak": "Konuşmak için {{0}} tuşunu basılı tutun",
+  "press-key-to-speak": "Bas konuş: {{0}}",
   "preview": "Önizleme",
   "previous": "Geri",
   "privacy-setting": "Gizlilik",
