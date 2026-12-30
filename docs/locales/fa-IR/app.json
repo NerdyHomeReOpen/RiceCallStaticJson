@@ -29,7 +29,7 @@
   "app-only-feature": "این قابلیت فقط در برنامه دسکتاپ در دسترس است",
   "app-update-checking": "در حال بررسی به‌روزرسانی…",
   "app-update-continue": "ادامه",
-  "app-update-downloaded-in-background": "{{version}} دانلود شد و دفعه بعد که RiceCall باز شود نصب می‌شود",
+  "app-update-downloaded-in-background": "{{version}} دانلود شد و هنگام بستن RiceCall نصب می‌شود",
   "app-update-downloading": "در حال دانلود {{version}} ({{percent}}%)",
   "app-update-failed-major": "این نسخه دیگر کار نمی‌کند. {{version}} را از [وب‌سایت رسمی]({{url}}) دانلود و دوباره نصب کنید.",
   "app-update-failed-minor": "به‌روزرسانی خودکار به {{version}} ممکن نشد. آن را از [وب‌سایت رسمی]({{url}}) دانلود و دوباره نصب کنید.",

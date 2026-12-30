@@ -29,7 +29,7 @@
   "app-only-feature": "Bu özellik yalnızca masaüstü uygulamasında kullanılabilir",
   "app-update-checking": "Güncellemeler denetleniyor…",
   "app-update-continue": "Devam et",
-  "app-update-downloaded-in-background": "{{version}} indirildi, RiceCall bir sonraki açılışta kurulacak",
+  "app-update-downloaded-in-background": "{{version}} indirildi, RiceCall kapanınca kurulacak",
   "app-update-downloading": "{{version}} indiriliyor (%{{percent}})",
   "app-update-failed-major": "Bu sürüm artık çalışmıyor. {{version}} sürümünü [resmi siteden]({{url}}) indirip yeniden kurun.",
   "app-update-failed-minor": "{{version}} sürümüne otomatik güncelleme yapılamadı. [Resmi siteden]({{url}}) indirip yeniden kurun.",

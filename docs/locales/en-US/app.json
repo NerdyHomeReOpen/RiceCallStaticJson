@@ -29,7 +29,7 @@
   "app-only-feature": "This feature is only available in the desktop app",
   "app-update-checking": "Checking for updates…",
   "app-update-continue": "Continue",
-  "app-update-downloaded-in-background": "{{version}} has been downloaded and will be installed the next time you start RiceCall",
+  "app-update-downloaded-in-background": "{{version}} has been downloaded and will be installed when you exit RiceCall",
   "app-update-downloading": "Downloading {{version}} ({{percent}}%)",
   "app-update-failed-major": "This version no longer works. Download {{version}} from the [official website]({{url}}) and install it again.",
   "app-update-failed-minor": "Could not update to {{version}} automatically. Download it from the [official website]({{url}}) and install it again.",
