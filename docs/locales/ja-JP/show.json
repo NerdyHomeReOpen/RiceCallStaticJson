@@ -1,15 +1,15 @@
 {
   "ui.flower": "バラ",
-  "ui.flowerCooldownPrefix": "回復",
+  "ui.flowerCooldownPrefix": "回復まで",
   "ui.giftFailedTip": "ギフトを贈れませんでした。しばらくしてからもう一度お試しください",
   "ui.gifted": "が贈りました",
   "ui.heart": "ハート",
-  "ui.heartCooldownTip": "ハートは {time} 後に回復します",
+  "ui.heartCooldownTip": "次のハートまで {time}",
   "ui.loading": "読み込み中…",
-  "ui.noAnchorTip": "現在マイクに誰もいません",
-  "ui.noFlowersTip": "バラがなくなりました。回復をお待ちください",
+  "ui.noAnchorTip": "今はマイクを取っている人がいません",
+  "ui.noFlowersTip": "バラがありません。回復するまでお待ちください",
   "ui.settingsEffects": "花のエフェクト",
-  "ui.settingsGiftLog": "ギフト履歴",
+  "ui.settingsGiftLog": "花の履歴",
   "ui.settingsTitle": "設定",
-  "ui.to": "へ"
+  "ui.to": "→"
 }
