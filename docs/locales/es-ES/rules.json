@@ -1,73 +1,73 @@
 {
-  "intro": "RiceCall es un lugar para chatear, cantar y hacer amigos. Para que todos puedan usarlo con tranquilidad, respeta las siguientes normas. Según la gravedad del caso, el equipo de moderación puede advertir, silenciar, suspender o disolver las cuentas o los grupos que las incumplan.",
+  "intro": "RiceCall es un lugar para charlar, cantar y hacer amigos. Para que todos lo usen con tranquilidad, sigue estas normas. Si una cuenta o un grupo las incumple, el equipo de moderación puede avisar, prohibir la voz, suspender la cuenta o disolver el grupo, según la gravedad.",
   "sections": [
     {
       "title": "1. Respeta a los demás",
       "items": [
         "No insultes, acoses, amenaces ni intimides a otros usuarios",
-        "No publiques contenido que discrimine por raza, género, religión, nacionalidad, orientación sexual o discapacidad",
-        "No reveles datos personales de otras personas (nombre real, dirección, teléfono, fotos, etc.)"
+        "No hagas comentarios que discriminen por raza, género, religión, nacionalidad, orientación sexual o discapacidad",
+        "No publiques datos personales de otros (nombre real, dirección, teléfono, fotos, etc.)"
       ]
     },
     {
       "title": "2. Contenido",
       "items": [
-        "No envíes contenido pornográfico, desnudos ni insinuaciones sexuales; todo lo que involucre a menores está estrictamente prohibido y se remitirá a las autoridades competentes",
-        "No envíes contenido sangriento, violento, de autolesiones o que incite al delito",
-        "No difundas rumores, información falsa ni contenido que infrinja los derechos de autor de otras personas"
+        "No envíes contenido pornográfico, desnudos ni insinuaciones sexuales; todo lo que afecte a menores está totalmente prohibido y se pondrá en manos de las autoridades",
+        "No envíes contenido sangriento, violento, de autolesiones o que anime a cometer delitos",
+        "No difundas rumores, información falsa ni contenido que infrinja derechos de autor"
       ]
     },
     {
       "title": "3. Estafas y publicidad",
       "items": [
-        "No estafes de ninguna forma ni pidas dinero, bienes, cuentas o contraseñas",
-        "No envíes sin permiso anuncios, promociones, mensajes en masa ni grandes cantidades de mensajes repetidos",
-        "No promociones apuestas, comercio ilegal ni otras actividades ilícitas"
+        "No estafes de ninguna forma ni pidas dinero, objetos de valor, cuentas o contraseñas",
+        "No envíes sin permiso publicidad, promociones, spam ni muchos mensajes repetidos",
+        "No promociones juegos de azar, comercio ilegal ni otras actividades ilícitas"
       ]
     },
     {
       "title": "4. Cuentas e identidad",
       "items": [
-        "No te hagas pasar por el personal oficial, los administradores u otros usuarios",
+        "No te hagas pasar por personal oficial, administradores u otros usuarios",
         "No compres, vendas, alquiles ni compartas cuentas",
-        "No uses varias cuentas para eludir una suspensión o sanción"
+        "No uses varias cuentas para evitar una suspensión o una sanción"
       ]
     },
     {
-      "title": "5. Grupos y canales",
+      "title": "5. Gestión de grupos y canales",
       "items": [
-        "El creador y los administradores de un grupo deben gestionarlo según estas normas y no permitir contenido que las incumpla",
-        "Estas normas también se aplican a los nombres de grupo, los avatares, los anuncios y los nombres de canal",
-        "No abuses de los permisos de administración para acosar o perseguir a los miembros"
+        "Los creadores y administradores de grupos deben gestionarlos según estas normas y no tolerar contenido que las incumpla",
+        "Estas normas también se aplican al nombre, el avatar y el anuncio del grupo y a los nombres de los canales",
+        "No abuses de los permisos de administración para acosar a miembros o ir contra ellos"
       ]
     },
     {
-      "title": "6. Voz y transmisiones en vivo",
+      "title": "6. Voz y directos",
       "items": [
-        "No reproduzcas en los canales de voz ruidos o música que molesten a los demás",
-        "No grabes ni retransmitas la voz o la imagen de otras personas sin su consentimiento",
-        "Estas normas también se aplican a las transmisiones en vivo y las actuaciones"
+        "No molestes a los demás con ruidos o música en el chat de voz",
+        "No grabes ni retransmitas la voz o la imagen de otros sin su consentimiento",
+        "Estas normas también se aplican a los directos y las actuaciones"
       ]
     },
     {
       "title": "7. Seguridad del sistema",
       "items": [
-        "No uses trampas, programas automatizados ni clientes modificados",
-        "No ataques, invadas ni interrumpas los servicios de RiceCall",
-        "Si descubres una vulnerabilidad, infórmanos; no la aproveches ni la difundas"
+        "No uses trampas, programas automáticos ni clientes modificados",
+        "No ataques, invadas ni interfieras en los servicios de RiceCall",
+        "Si encuentras un fallo de seguridad, comunícalo al equipo oficial; no lo aproveches ni lo difundas"
       ]
     },
     {
-      "title": "8. Reportes y apelaciones",
+      "title": "8. Denuncias y apelaciones",
       "items": [
-        "Si ves una infracción, elige «Reportar» en la ventana de mensajes privados o en la configuración del grupo y adjunta capturas de pantalla u otras pruebas",
-        "No envíes reportes malintencionados ni repetidos",
-        "Si no estás de acuerdo con una sanción, puedes apelar mediante el formulario de comentarios y sugerencias"
+        "Si ves una infracción, elige \"Denunciar\" en la ventana de mensajes directos o en la configuración del grupo y adjunta pruebas, como capturas de pantalla",
+        "No hagas denuncias falsas ni repetidas",
+        "Si no estás de acuerdo con una sanción, puedes apelar con el formulario de comentarios"
       ]
     },
     {
       "title": "9. Actualización de las normas",
-      "paragraph": "Estas normas pueden actualizarse en cualquier momento; seguir usando RiceCall después de una actualización implica aceptarla. En los casos no previstos aquí, el equipo de moderación decidirá según los Términos del Servicio."
+      "paragraph": "Estas normas pueden actualizarse en cualquier momento. Si sigues usando RiceCall después, las aceptas. En los casos que no aparecen aquí, el equipo de moderación decide según los Términos de servicio."
     }
   ]
 }

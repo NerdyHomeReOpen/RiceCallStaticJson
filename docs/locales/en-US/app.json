@@ -307,6 +307,7 @@
   "image-too-large": "The image cannot be larger than 5MB",
   "in": "In",
   "in-queue-position": "No. {{0}}",
+  "in-server": "In {{0}}",
   "increase-queue-time": "Give current user more time",
   "info": "Info",
   "input-announcement": "Enter the announcement",

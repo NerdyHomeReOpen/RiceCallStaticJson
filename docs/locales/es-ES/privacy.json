@@ -1,70 +1,75 @@
 {
-  "intro": "Esta Política de Privacidad explica cómo recopilamos, utilizamos, compartimos y protegemos su información cuando utiliza RiceCall.",
+  "intro": "Esta Política de privacidad explica cómo recopilamos, usamos, compartimos y protegemos tus datos cuando usas RiceCall.",
   "sections": [
     {
-      "title": "1. Alcance",
-      "paragraph": "Esta política se aplica al sitio web, las aplicaciones y las funciones de RiceCall (voz en tiempo real, mensajes de voz, notificaciones, soporte)."
+      "title": "1. Ámbito de aplicación",
+      "paragraph": "Esta política se aplica al sitio web, las aplicaciones y las funciones de RiceCall (voz en tiempo real, mensajes de voz, notificaciones, soporte, etc.)."
     },
     {
       "title": "2. Datos que recopilamos",
       "items": [
-        "Datos de la cuenta (nombre para mostrar, id, avatar, país/región, fecha de nacimiento si se proporciona, correo electrónico de contacto)",
-        "Datos de uso (inicios/cierres de sesión, clics en funciones, registros de errores, informes/solicitudes de soporte)",
-        "Dispositivo y conexión (dispositivo/SO/navegador, idioma, zona horaria, IP, ISP, ubicación aproximada)",
-        "Datos de voz (flujos de medios cifrados; grabaciones/mensajes mientras se conserven; métricas de calidad)",
-        "Cookies y tecnologías similares (sesión, preferencias, analítica, protección)"
+        "Datos de la cuenta (nombre visible, ID, avatar, país/región, cumpleaños <si lo das>, correo de contacto)",
+        "Datos de uso (inicio y cierre de sesión, clics en funciones, registros de errores, denuncias y consultas de soporte)",
+        "Información del dispositivo y la conexión (versión del dispositivo, del sistema y del navegador, idioma, zona horaria, IP, ISP, ubicación aproximada)",
+        "Datos de voz (las llamadas se cifran durante la transmisión; las grabaciones y los mensajes de voz se guardan mientras tú los conserves; métricas de calidad)",
+        "Cookies y tecnologías similares (inicio de sesión, preferencias, análisis, protección)"
       ]
     },
     {
-      "title": "3. Cómo utilizamos los datos",
+      "title": "3. Cómo usamos los datos",
       "items": [
-        "Proporcionar, operar y mejorar las funciones de voz y comunidad",
-        "Autenticación, seguridad y prevención de abusos",
-        "Supervisión del rendimiento, depuración y analítica",
-        "Atención al usuario y gestión de reportes",
-        "Cumplimiento legal"
+        "Para ofrecer, mantener y mejorar las funciones de voz y de comunidad",
+        "Verificación de identidad, seguridad y detección de abusos",
+        "Control del rendimiento, corrección de errores y análisis",
+        "Atención a los usuarios y gestión de denuncias",
+        "Para cumplir obligaciones legales y peticiones de las autoridades"
       ]
     },
     {
-      "title": "4. Compartir",
-      "items": ["Proveedores/encargados (nube, CDN, RTC, analítica, monitorización) bajo contratos", "Solicitudes legales", "Operaciones corporativas", "No vendemos datos personales"]
-    },
-    {
-      "title": "5. Datos de voz",
+      "title": "4. Con quién compartimos los datos",
       "items": [
-        "Cifrado en tránsito para llamadas; sin almacenamiento por defecto",
-        "Las grabaciones/mensajes se almacenan mientras se conserven",
-        "La transcripción requiere consentimiento expreso y procesadores de confianza",
-        "Las métricas de calidad se agregan/anonimizan"
+        "Encargados y proveedores (nube, CDN, RTC, análisis, supervisión) obligados por contrato",
+        "Cuando lo exigen la ley o una autoridad",
+        "Operaciones de empresa (fusión, adquisición, transmisión de activos)",
+        "No vendemos datos personales"
       ]
     },
     {
-      "title": "6. Almacenamiento y conservación",
-      "items": ["Centros de datos en varios países/regiones", "Conservación basada en la necesidad y en obligaciones legales"]
+      "title": "5. Tratamiento de los datos de voz",
+      "items": [
+        "Las llamadas en tiempo real se cifran durante la transmisión y, de forma predeterminada, su contenido no se guarda",
+        "Las grabaciones y los mensajes de voz se guardan según el periodo de conservación que fijéis tú o el espacio",
+        "La transcripción debe activarse de forma expresa y puede encargarse a proveedores de confianza",
+        "Las métricas de calidad se tratan de forma agregada o anónima"
+      ]
     },
     {
-      "title": "7. Sus derechos",
-      "paragraph": "Según la ley aplicable, sus derechos pueden incluir acceso, rectificación, supresión, restricción/oposición, portabilidad y retirada del consentimiento. Póngase en contacto con nosotros; puede requerirse verificación de identidad."
+      "title": "6. Lugar y plazo de conservación",
+      "items": ["Los datos pueden guardarse en centros de datos de distintos países o regiones", "En principio, los datos solo se guardan durante el tiempo necesario para su finalidad"]
     },
     {
-      "title": "8. Menores",
-      "paragraph": "Si es menor de la edad legal, utilice el servicio con el consentimiento y la guía de su tutor."
+      "title": "7. Tus derechos",
+      "paragraph": "Según la ley de tu lugar de residencia, puedes tener derecho a acceder a tus datos, corregirlos, eliminarlos, limitar su tratamiento u oponerte a él, llevarlos a otro servicio y retirar tu consentimiento; ponte en contacto con nosotros para ejercer estos derechos. Por seguridad, es posible que tengamos que verificar tu identidad."
     },
     {
-      "title": "9. Seguridad",
-      "paragraph": "Medidas estándar del sector; ningún sistema es perfectamente seguro."
+      "title": "8. Protección de menores",
+      "paragraph": "Si no has cumplido la edad legal, usa el servicio con el consentimiento y la supervisión de tu representante legal o tutor."
     },
     {
-      "title": "10. Terceros",
-      "paragraph": "Los servicios de terceros se rigen por sus propias políticas."
+      "title": "9. Seguridad de los datos",
+      "paragraph": "Aplicamos medidas técnicas y de gestión propias del sector; sin embargo, ningún sistema puede garantizar una seguridad absoluta."
+    },
+    {
+      "title": "10. Servicios de terceros",
+      "paragraph": "Los servicios de terceros tratan los datos según sus propias políticas de privacidad. Te recomendamos que las leas."
     },
     {
       "title": "11. Transferencias internacionales",
-      "paragraph": "Garantías adecuadas, como las Cláusulas Contractuales Tipo (SCC), cuando corresponda."
+      "paragraph": "Cuando procede, aplicamos medidas de protección adecuadas (como cláusulas contractuales tipo)."
     },
     {
-      "title": "12. Cambios",
-      "paragraph": "Podemos actualizar esta política; los cambios materiales serán notificados."
+      "title": "12. Actualización de esta política",
+      "paragraph": "Esta política puede cambiar; avisaremos de los cambios importantes de forma adecuada."
     },
     {
       "title": "13. Contacto",
