@@ -142,7 +142,7 @@
   "increase-queue-time-failed": "Não foi possível aumentar o tempo de fala. Tente novamente mais tarde.",
   "internal-server-error": "Erro no servidor. Tente novamente mais tarde.",
   "invalid-account-or-password": "Conta ou senha incorreta",
-  "invalid-admin-permission-name": "O nome de uma permissão personalizada precisa ter o formato custom:categoria:ação (letras minúsculas e sublinhados).",
+  "invalid-admin-permission-name": "O nome de uma permissão personalizada precisa ter o formato custom:category:action (só letras minúsculas do alfabeto inglês e sublinhados).",
   "invalid-admin-role": "Escolha um cargo válido.",
   "invalid-email": "Endereço de e-mail inválido.",
   "invalid-file": "Arquivo inválido.",

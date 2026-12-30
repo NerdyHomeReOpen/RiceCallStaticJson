@@ -152,7 +152,7 @@
   "confirm-remove-from-queue": "{{0}} mikrofon sırasından çıkarılsın mı?",
   "confirm-terminate-membership": "{{0}} için üyelik sona erdirilsin mi?",
   "confirm-unblock-user": "{{0}} için engel kaldırılsın mı?",
-  "connecting-server": "{{0}} için bağlanılıyor...",
+  "connecting-server": "{{0}} grubuna bağlanılıyor...",
   "connection-failed-message": "Bağlantı kurulamadı, yeniden deneniyor. \"Tamam\" düğmesine basarsanız oturumunuz kapanır",
   "connection-status": "Bağlantı durumu: {{0}}",
   "connection-status-closed": "Bağlanılamıyor",

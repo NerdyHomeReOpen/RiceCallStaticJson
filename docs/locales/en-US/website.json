@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Rooms and permissions",
-            "desc": "Host controls, permission to speak, mute and kick"
+            "desc": "Host controls, permission to speak, disabling voice and kicking"
           },
           "crossPlatform": {
             "title": "Cross-platform",
@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "How are XP and levels calculated?",
-            "answer": "You get 1 XP for every 1 hour online. Time under 1 hour is kept for next time. You reach level 10 after about 22 hours online in total, level 20 after about 107 hours, and level 30 after about 470 hours."
+            "answer": "You get 1 XP for every 1 hour you spend in a group. Time under 1 hour is kept for next time. You reach level 10 after about 22 hours in groups in total, level 20 after about 107 hours, and level 30 after about 470 hours."
           },
           "vip": {
             "question": "How do I get VIP?",
@@ -405,7 +405,7 @@
       "passwordRequired": "Enter a password",
       "passwordMinLength": "The password must have at least 8 characters",
       "passwordMaxLength": "The password can have at most 20 characters",
-      "passwordInvalidFormat": "The password can only contain letters, numbers and special characters",
+      "passwordInvalidFormat": "The password can only contain English letters, numbers and these symbols: @$!%*#?&",
       "usernameInvalidFormat": "The nickname can only contain Chinese characters, letters and numbers",
       "usernameMinLength": "The nickname must have at least 1 character",
       "usernameMaxLength": "The nickname can have at most 32 characters",
@@ -609,6 +609,6 @@
   "site": {
     "title": "RiceCall - a fun voice chat platform",
     "description": "More than a great voice chat tool: RiceCall is also a fun gaming community.",
-    "keywords": "RC Voice, RiceCall, RC Voice download, RC software, voice software, voice chat, guild voice, team management, team chat, raid voice, group voice chat, team voice, game voice, online karaoke, game guild, online education, RaidCall, РК, RC, download RaidCall, download RC"
+    "keywords": "RC Voice, RiceCall, RC Voice download, RC software, voice software, voice chat, guild voice, team management, team chat, raid voice, group voice chat, team voice, game voice, online karaoke, game guild, online education, RaidCall, RC, download RaidCall, download RC"
   }
 }

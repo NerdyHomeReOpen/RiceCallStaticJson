@@ -46,8 +46,8 @@
     "login": "登入",
     "logout": "登出",
     "register": "註冊",
-    "account": "我的帳戶",
-    "closeMenu": "關閉菜單",
+    "account": "我的帳號",
+    "closeMenu": "關閉選單",
     "openMenu": "開啟選單",
     "selectLocale": "選擇語言",
     "darkMode": "深色模式",
@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "房間與權限管理",
-            "desc": "主持人控制、發言權限、靜音與踢出"
+            "desc": "主持人控制、發言權限、禁言與踢出"
           },
           "crossPlatform": {
             "title": "跨平台支援",
@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "積分和等級怎麼計算？",
-            "answer": "每在線 1 小時得到 1 點積分，不到 1 小時的時間會留到下次。累計在線約 22 小時升到 10 級，約 107 小時升到 20 級，約 470 小時升到 30 級。"
+            "answer": "在群裡每待 1 小時得到 1 點積分，不到 1 小時的時間會留到下次。累計約 22 小時升到 10 級，約 107 小時升到 20 級，約 470 小時升到 30 級。"
           },
           "vip": {
             "question": "怎麼獲得 VIP？",
@@ -405,7 +405,7 @@
       "passwordRequired": "密碼不能為空",
       "passwordMinLength": "密碼長度至少 8 碼",
       "passwordMaxLength": "密碼長度最多 20 碼",
-      "passwordInvalidFormat": "密碼只能包含英文、數字、特殊符號",
+      "passwordInvalidFormat": "密碼只能包含英文、數字和這些符號：@$!%*#?&",
       "usernameInvalidFormat": "暱稱只能包含中文、英文、數字",
       "usernameMinLength": "暱稱長度至少 1 碼",
       "usernameMaxLength": "暱稱長度最多 32 碼",
@@ -598,7 +598,7 @@
           "vip5": "多建10個語音群"
         }
       },
-      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "subtitle": "通過付費獲得更好的體驗，享有更多增值特權",
       "title": "VIP 會員系統"
     },
     "status": {

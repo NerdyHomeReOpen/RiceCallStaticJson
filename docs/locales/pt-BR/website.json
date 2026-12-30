@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Salas e permissões",
-            "desc": "Controle do apresentador, permissão para falar, silenciar e expulsar"
+            "desc": "Controle do apresentador, permissão para falar, proibir a voz e expulsar"
           },
           "crossPlatform": {
             "title": "Multiplataforma",
@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "Como a experiência e os níveis são calculados?",
-            "answer": "Você ganha 1 ponto de experiência a cada 1 hora online; o tempo que não completa 1 hora fica para a próxima vez. Você chega ao nível 10 com cerca de 22 horas online no total, ao nível 20 com cerca de 107 horas e ao nível 30 com cerca de 470 horas."
+            "answer": "Você ganha 1 ponto de experiência a cada 1 hora que passa em um grupo; o tempo que não completa 1 hora fica para a próxima vez. Você chega ao nível 10 com cerca de 22 horas em grupos no total, ao nível 20 com cerca de 107 horas e ao nível 30 com cerca de 470 horas."
           },
           "vip": {
             "question": "Como consigo VIP?",
@@ -405,7 +405,7 @@
       "passwordRequired": "Digite a senha",
       "passwordMinLength": "A senha precisa ter pelo menos 8 caracteres",
       "passwordMaxLength": "A senha pode ter no máximo 20 caracteres",
-      "passwordInvalidFormat": "A senha só pode ter letras, números e caracteres especiais",
+      "passwordInvalidFormat": "A senha só pode ter letras do alfabeto inglês, números e estes símbolos: @$!%*#?&",
       "usernameInvalidFormat": "O apelido só pode ter caracteres chineses, letras e números",
       "usernameMinLength": "O apelido precisa ter pelo menos 1 caractere",
       "usernameMaxLength": "O apelido pode ter no máximo 32 caracteres",

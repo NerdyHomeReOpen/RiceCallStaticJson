@@ -46,7 +46,7 @@
     "login": "登录",
     "logout": "退出登录",
     "register": "注册",
-    "account": "我的账户",
+    "account": "我的账号",
     "closeMenu": "关闭菜单",
     "openMenu": "打开菜单",
     "selectLocale": "选择语言",
@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "房间与权限管理",
-            "desc": "主持人控制、发言权限、静音与踢出"
+            "desc": "主持人控制、发言权限、禁言与踢出"
           },
           "crossPlatform": {
             "title": "跨平台支持",
@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "积分和等级怎么计算？",
-            "answer": "每在线 1 小时得到 1 点积分，不到 1 小时的时间会留到下次。累计在线约 22 小时升到 10 级，约 107 小时升到 20 级，约 470 小时升到 30 级。"
+            "answer": "在群里每待 1 小时得到 1 点积分，不到 1 小时的时间会留到下次。累计约 22 小时升到 10 级，约 107 小时升到 20 级，约 470 小时升到 30 级。"
           },
           "vip": {
             "question": "怎么获得 VIP？",
@@ -208,7 +208,7 @@
           },
           "reportProblem": {
             "question": "遇到问题要去哪里反馈？",
-            "answer": "打开右上角菜单 → 意见反馈，或到官方网站的“[意见反馈](/feedback)”。请写下您的版本、发生的时间和步骤，并附上截图。\n桌面版也可以附上日志文件 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\\\RiceCall\\\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
+            "answer": "打开右上角菜单 → 意见反馈，或到官方网站的“[意见反馈](/feedback)”。请写下您的版本、发生的时间和步骤，并附上截图。\n桌面版也可以附上日志文件 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
           }
         },
         "badge": "问答",
@@ -405,7 +405,7 @@
       "passwordRequired": "密码不能为空",
       "passwordMinLength": "密码长度至少 8 位",
       "passwordMaxLength": "密码长度最多 20 位",
-      "passwordInvalidFormat": "密码只能包含英文、数字、特殊符号",
+      "passwordInvalidFormat": "密码只能包含英文、数字和这些符号：@$!%*#?&",
       "usernameInvalidFormat": "昵称只能包含中文、英文、数字",
       "usernameMinLength": "昵称长度至少 1 位",
       "usernameMaxLength": "昵称长度最多 32 位",

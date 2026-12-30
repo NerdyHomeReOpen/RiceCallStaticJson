@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Salas y permisos",
-            "desc": "Control del moderador, permiso para hablar, silenciar y expulsar"
+            "desc": "Control del moderador, permiso para hablar, prohibir la voz y expulsar"
           },
           "crossPlatform": {
             "title": "Multiplataforma",
@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "¿Cómo se calculan la experiencia y los niveles?",
-            "answer": "Recibes 1 punto de experiencia por cada 1 hora en línea; el tiempo que no llega a 1 hora se guarda para la próxima vez. Alcanzas el nivel 10 con unas 22 horas en línea en total, el nivel 20 con unas 107 horas y el nivel 30 con unas 470 horas."
+            "answer": "Recibes 1 punto de experiencia por cada 1 hora que pasas en un grupo; el tiempo que no llega a 1 hora se guarda para la próxima vez. Alcanzas el nivel 10 con unas 22 horas en grupos en total, el nivel 20 con unas 107 horas y el nivel 30 con unas 470 horas."
           },
           "vip": {
             "question": "¿Cómo consigo VIP?",
@@ -405,7 +405,7 @@
       "passwordRequired": "Introduce la contraseña",
       "passwordMinLength": "La contraseña debe tener al menos 8 caracteres",
       "passwordMaxLength": "La contraseña puede tener 20 caracteres como máximo",
-      "passwordInvalidFormat": "La contraseña solo puede tener letras, números y caracteres especiales",
+      "passwordInvalidFormat": "La contraseña solo puede tener letras del alfabeto inglés, números y estos símbolos: @$!%*#?&",
       "usernameInvalidFormat": "El alias solo puede tener caracteres chinos, letras y números",
       "usernameMinLength": "El alias debe tener al menos 1 carácter",
       "usernameMaxLength": "El alias puede tener 32 caracteres como máximo",
