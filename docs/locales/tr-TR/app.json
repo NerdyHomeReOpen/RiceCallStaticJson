@@ -307,6 +307,7 @@
   "image-too-large": "Resim boyutu 5MB'ı geçemez",
   "in": "Var olmak",
   "in-queue-position": "{{0}}. sıra",
+  "in-server": "{{0}} grubunda",
   "increase-queue-time": "Mevcut kullanıcının mikrofon dizisi süresini artırın",
   "info": "Bilgi",
   "input-announcement": "Duyuru içeriğini girin",

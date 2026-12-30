@@ -307,6 +307,7 @@
   "image-too-large": "El tamaño de la imagen no puede superar los 5 MB.",
   "in": "En línea",
   "in-queue-position": "Posición {{0}}",
+  "in-server": "En {{0}}",
   "increase-queue-time": "Aumentar tiempo",
   "info": "Información",
   "input-announcement": "Introducir contenido del anuncio",

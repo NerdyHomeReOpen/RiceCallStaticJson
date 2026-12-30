@@ -307,6 +307,7 @@
   "image-too-large": "O tamanho do arquivo não pode ser maior que 5MB",
   "in": "em",
   "in-queue-position": "{{0}}º",
+  "in-server": "Em {{0}}",
   "increase-queue-time": "Aumentar tempo da fila para o usuário atual",
   "info": "Informações",
   "input-announcement": "Conteúdo do anúncio",

@@ -307,6 +307,7 @@
   "image-too-large": "圖片大小不能超過5MB",
   "in": "在",
   "in-queue-position": "第{{0}}位",
+  "in-server": "在 {{0}}",
   "increase-queue-time": "增加當前使用者麥序時間",
   "info": "資訊",
   "input-announcement": "輸入公告內容",

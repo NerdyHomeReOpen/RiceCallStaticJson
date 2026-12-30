@@ -307,6 +307,7 @@
   "image-too-large": "图片大小不能超过 5MB",
   "in": "在",
   "in-queue-position": "第{{0}}位",
+  "in-server": "在 {{0}}",
   "increase-queue-time": "增加当前用户的发言时间",
   "info": "信息",
   "input-announcement": "输入公告内容",
