@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "Could not load the gift status. Please try again later.",
   "global-permission-not-found": "Global permission not found.",
   "google-account-already-linked": "This Google account is already linked to another admin.",
+  "google-email-not-verified": "The email address of this Google account is not verified, so the account cannot be used.",
   "increase-queue-time": "Admin [{{operator}}] doubled the talk time of [{{target}}].",
   "increase-queue-time-failed": "Could not increase the talk time. Please try again later.",
   "internal-server-error": "Server error. Please try again later.",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "reCAPTCHA verification failed. Please refresh the page and try again.",
   "receive-member-invitation": "You received a membership invitation.",
   "receive-shake-window": "The other user sent you a window shake",
+  "recommend-server-already-exists": "This voice group is already on the recommended list.",
   "register-failed": "Could not sign up. Please try again later.",
   "register-success": "Your account has been created. Please verify your email address at {{0}} to activate it. You cannot log in before the account is activated. If you did not receive the verification email, re-send it from the [official website](https://ricecall.com).",
   "reject-friend-application-failed": "Could not decline the friend request. Please try again later.",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "This user is already in the channel.",
   "user-badge-already-exists": "This user already has this badge.",
   "user-badge-not-found": "User badge not found.",
+  "user-badges-changed": "This user's badges have just changed and were loaded again. Please put them in order again.",
   "user-not-found": "User not found.",
   "user-not-in-channel": "This user is not in the channel.",
   "user-not-in-server": "This user is not in the voice group.",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "Admin [{{operator}}] closed the queue in this channel.",
   "voice-change-to-free": "This channel is now in free mode.",
   "voice-change-to-queue": "This channel is now in queue mode. Click \"Take mic\" and wait for your turn.",
-  "weak-password": "The password must have 12 to 128 characters, with uppercase and lowercase letters, numbers and special characters. It cannot be a simple repetition, a sequence or a common password.",
+  "weak-password": "The password must have 12 to 72 characters, with uppercase and lowercase letters, numbers and special characters. It cannot be a simple repetition, a sequence or a common password.",
   "web-version-too-low": "Your version is too old. Please refresh the page to use the latest version.",
   "wrong-password": "Incorrect password. Please enter it again"
 }
