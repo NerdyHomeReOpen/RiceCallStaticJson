@@ -401,6 +401,7 @@
       "description": "Detalhes",
       "descriptionPlaceholder": "O que aconteceu, em qual canal e mais ou menos quando",
       "screenshots": "Capturas de tela (opcional)",
+      "attachments": "Anexos (opcional)",
       "submit": "Enviar denúncia",
       "submitting": "Enviando…",
       "success": "Recebemos sua denúncia. Obrigado por ajudar a manter o RiceCall seguro.",

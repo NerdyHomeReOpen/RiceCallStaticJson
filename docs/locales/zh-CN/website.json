@@ -401,6 +401,7 @@
       "description": "详细说明",
       "descriptionPlaceholder": "请描述发生了什么、在哪个频道、大约什么时间",
       "screenshots": "截图（选填）",
+      "attachments": "附件（选填）",
       "submit": "提交举报",
       "submitting": "提交中…",
       "success": "已收到你的举报，感谢你协助维护 RiceCall。",

@@ -401,6 +401,7 @@
       "description": "Details",
       "descriptionPlaceholder": "What happened, in which channel, and roughly when",
       "screenshots": "Screenshots (optional)",
+      "attachments": "Attachments (optional)",
       "submit": "Send report",
       "submitting": "Sending…",
       "success": "We received your report. Thank you for helping keep RiceCall safe.",
