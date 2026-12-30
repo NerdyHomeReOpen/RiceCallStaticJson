@@ -145,6 +145,72 @@
             "answer": "Ensure you have the latest version. If it persists, report in Discord."
           }
         },
+        "questions": {
+          "forgotPassword": {
+            "question": "What if I forgot my password?",
+            "answer": "In the login window, click \"[Forgot password](/password/forget)\" and enter your account. A link to reset your password will be sent to the email address linked to your account. If you don't see the email, check your spam folder first."
+          },
+          "verificationMail": {
+            "question": "Can't log in after registering, or didn't receive the verification email?",
+            "answer": "You can log in to a new account only after you open the link in the verification email. If you didn't receive it, check your spam folder first, then re-send it from the official website."
+          },
+          "versionTooLow": {
+            "question": "What should I do when I see \"Version is too old\"?",
+            "answer": "Desktop version: download the latest version from the home page of the official website and install it. Your account and settings are kept. Web version: refresh the page to update."
+          },
+          "signedOutSuddenly": {
+            "question": "Why was I suddenly logged out?",
+            "answer": "An account can be logged in at only one place at a time. After a login on another computer or web page, the earlier one is logged out automatically. If it wasn't you who logged in, change your password right away."
+          },
+          "devices": {
+            "question": "Which devices can I use?",
+            "answer": "The desktop version supports Windows, macOS and Linux. If you don't want to install it, you can use the [web version](https://app.ricecall.com). There is no mobile app at the moment."
+          },
+          "securityWarning": {
+            "question": "A security warning appears during installation. Is that normal?",
+            "answer": "Yes. RiceCall has not applied for code signing yet, so Windows and macOS warn you. Download it only from the official website or [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest). The installation steps for macOS are on the GitHub download page. If you are not comfortable with this, you can use the web version first."
+          },
+          "cannotHear": {
+            "question": "Can't hear others, or others can't hear you?",
+            "answer": "Open the menu at the top left → System settings → Audio setting:\n◎ You can't hear others: check that the right \"Output device\" is selected and that the speakers are not muted.\n◎ Others can't hear you: check that the right \"Input device\" is selected, that you have clicked \"Turn on MIC\", and that your computer allows RiceCall to use the microphone."
+          },
+          "voiceInterrupted": {
+            "question": "Is the sound choppy, or does it suddenly stop?",
+            "answer": "This is usually caused by an unstable network. RiceCall reconnects automatically. If it happens often, use a wired network, turn off your VPN and try again.\nIf that doesn't help, use \"Network diagnosis\" in the top-left menu of the desktop version to export a report, write down when the problem happened, and include both in your [Feedback](/feedback)."
+          },
+          "cannotSpeak": {
+            "question": "I clicked \"Turn on MIC\". Why can't I speak?",
+            "answer": "◎ With \"Microphone activation via button\", your voice is sent only while you hold down the key you set.\n◎ When the channel is in \"Queue mode\", wait for your turn.\n◎ The channel may not allow guests to speak, or an admin may have blocked your voice."
+          },
+          "joinServer": {
+            "question": "How do I join a voice group?",
+            "answer": "On the home page, type the name or ID of the voice group in the search box, then click the search result to enter."
+          },
+          "createServer": {
+            "question": "How many voice groups can I create?",
+            "answer": "You can create 3 at first. You get 1 more for every 5 levels, up to 10."
+          },
+          "cannotType": {
+            "question": "Why can't I type in a channel?",
+            "answer": "The admins of a group can let only admins type, stop guests from typing, or make guests wait for a while after they enter a channel. To avoid the limits for guests, you can apply to become a member."
+          },
+          "levels": {
+            "question": "How are XP and levels calculated?",
+            "answer": "You get 1 XP for every 1 hour online. Time under 1 hour is kept for next time. You reach level 10 after about 22 hours online in total, level 20 after about 107 hours, and level 30 after about 470 hours."
+          },
+          "vip": {
+            "question": "How do I get VIP?",
+            "answer": "VIP is not available yet. We will explain how to get it in an announcement when it opens."
+          },
+          "officialTeam": {
+            "question": "Is this the original RC Voice team?",
+            "answer": "No. We are a group of people who like RC Voice and made a new program that is very similar to it. We have no connection with the original team."
+          },
+          "reportProblem": {
+            "question": "Where can I report a problem?",
+            "answer": "Open the menu at the top left → Feedback, or go to \"[Feedback](/feedback)\" on the official website. Write down your version, when the problem happened and the steps, and attach screenshots.\nOn the desktop version, you can also attach the log file `main.log`. It is here:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+          }
+        },
         "badge": "FAQ",
         "imageAlt": "FAQ illustration"
       }

@@ -145,6 +145,72 @@
             "answer": "Certifique-se de ter a versão mais recente. Se persistir, relate no Discord."
           }
         },
+        "questions": {
+          "forgotPassword": {
+            "question": "O que faço se esqueci minha senha?",
+            "answer": "Na janela de login, clique em \"[Esqueci minha senha](/password/forget)\" e informe sua conta. O link para redefinir a senha será enviado ao e-mail vinculado à sua conta. Se não encontrar o e-mail, verifique primeiro a pasta de spam."
+          },
+          "verificationMail": {
+            "question": "Não consegue entrar depois de se cadastrar ou não recebeu o e-mail de verificação?",
+            "answer": "Para entrar com uma conta nova, primeiro você precisa abrir o link do e-mail de verificação. Se não o recebeu, verifique primeiro a pasta de spam e depois reenvie-o pelo site oficial."
+          },
+          "versionTooLow": {
+            "question": "O que faço quando aparece \"A versão é muito antiga\"?",
+            "answer": "Na versão para computador, baixe a versão mais recente na página inicial do site oficial e instale-a; sua conta e suas configurações são mantidas. Na versão web, basta atualizar a página."
+          },
+          "signedOutSuddenly": {
+            "question": "Por que minha conta foi desconectada de repente?",
+            "answer": "Uma conta só pode estar conectada em um lugar por vez. Ao entrar em outro computador ou página web, a sessão anterior é encerrada automaticamente. Se não foi você quem entrou, altere sua senha imediatamente."
+          },
+          "devices": {
+            "question": "Em quais dispositivos posso usar?",
+            "answer": "A versão para computador funciona no Windows, macOS e Linux. Se não quiser instalar, você pode usar a [versão web](https://app.ricecall.com). No momento, não há aplicativo para celular."
+          },
+          "securityWarning": {
+            "question": "É normal aparecer um aviso de segurança durante a instalação?",
+            "answer": "Sim. O RiceCall ainda não solicitou a assinatura de código, por isso o Windows e o macOS mostram um aviso. Baixe somente pelo site oficial ou pelo [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest). As etapas de instalação no macOS estão na página de download do GitHub. Se não se sentir seguro, você pode usar primeiro a versão web."
+          },
+          "cannotHear": {
+            "question": "Você não ouve os outros ou os outros não ouvem você?",
+            "answer": "Abra o menu no canto superior esquerdo → Configurações → Configuração de áudio:\n◎ Você não ouve os outros: confira se o \"Dispositivo de saída\" está correto e se os alto-falantes não estão mudos.\n◎ Os outros não ouvem você: confira se o \"Dispositivo de entrada\" está correto, se você clicou em \"Pegar microfone\" e se o computador permite que o RiceCall use o microfone."
+          },
+          "voiceInterrupted": {
+            "question": "O som falha ou para de repente?",
+            "answer": "Geralmente a causa é uma rede instável; o RiceCall se reconecta automaticamente. Se acontecer com frequência, use uma rede com fio, desative a VPN e tente novamente.\nSe não resolver, exporte um relatório com \"Diagnóstico de rede\" no menu no canto superior esquerdo da versão para computador, anote o horário em que aconteceu e envie os dois em [Feedback](/feedback)."
+          },
+          "cannotSpeak": {
+            "question": "Cliquei em \"Pegar microfone\". Por que ainda não consigo falar?",
+            "answer": "◎ Com \"Aperte para falar\", sua voz só é enviada enquanto você mantém pressionada a tecla configurada.\n◎ Quando o canal está no modo \"Fila\", é preciso esperar sua vez.\n◎ O canal pode não permitir que visitantes falem, ou um administrador pode ter proibido você de falar."
+          },
+          "joinServer": {
+            "question": "Como entro em um grupo de voz?",
+            "answer": "Na página inicial, digite o nome ou o ID do grupo de voz no campo de pesquisa e clique no resultado para entrar."
+          },
+          "createServer": {
+            "question": "Quantos grupos de voz posso criar?",
+            "answer": "No início, você pode criar 3. A cada 5 níveis, pode criar mais 1, até o máximo de 10."
+          },
+          "cannotType": {
+            "question": "Por que não consigo digitar em um canal?",
+            "answer": "Os administradores do grupo podem permitir que só administradores escrevam, proibir visitantes de escrever ou exigir que eles esperem um tempo depois de entrar no canal. Para evitar os limites dos visitantes, você pode pedir para se tornar membro."
+          },
+          "levels": {
+            "question": "Como a experiência e os níveis são calculados?",
+            "answer": "Você ganha 1 ponto de experiência a cada 1 hora online; o tempo que não completa 1 hora fica para a próxima vez. Você chega ao nível 10 com cerca de 22 horas online no total, ao nível 20 com cerca de 107 horas e ao nível 30 com cerca de 470 horas."
+          },
+          "vip": {
+            "question": "Como obter VIP?",
+            "answer": "O VIP ainda não está disponível. Quando estiver, explicaremos em um anúncio."
+          },
+          "officialTeam": {
+            "question": "Este é o RC Voice oficial original?",
+            "answer": "Não. Somos um grupo de pessoas que gostam do RC Voice e refizemos um programa muito parecido. Não temos nenhuma relação com a equipe original."
+          },
+          "reportProblem": {
+            "question": "Onde posso relatar um problema?",
+            "answer": "Abra o menu no canto superior esquerdo → Feedback, ou acesse \"[Feedback](/feedback)\" no site oficial. Informe sua versão, o horário em que aconteceu e os passos, e anexe capturas de tela.\nNa versão para computador, você também pode anexar o arquivo de log `main.log`, que fica em:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+          }
+        },
         "badge": "FAQ",
         "imageAlt": "Imagem das perguntas frequentes"
       }
