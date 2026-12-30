@@ -7,13 +7,13 @@
   },
   "common": {
     "all": "Tümü",
-    "closePopup": "Açılır pencereyi kapat",
+    "closePopup": "Pencereyi kapat",
     "upload": {
       "choose": "Dosya seçmek için tıklayın",
-      "limit": "En fazla {count} dosya, her biri en fazla {size} MB",
+      "limit": "En fazla {count} dosya, her biri en çok {size} MB",
       "remove": "Dosyayı kaldır",
       "tooMany": "En fazla {count} dosya ekleyebilirsiniz",
-      "tooLarge": "Her dosya en fazla {size} MB olmalıdır",
+      "tooLarge": "Her dosya en fazla {size} MB olabilir",
       "invalidType": "Bu dosya türü desteklenmiyor"
     },
     "ok": "Tamam",
@@ -21,20 +21,20 @@
     "id": "ID"
   },
   "footer": {
-    "partners": "Ortaklar",
+    "partners": "İş ortakları",
     "sections": {
       "about": "Hakkında",
-      "more": "Daha fazla",
-      "social": "Sosyal"
+      "more": "Diğer",
+      "social": "Sosyal medya"
     },
     "links": {
-      "status": "Durum",
-      "announcement": "Duyurular",
-      "contact": "İletişim",
+      "status": "Sunucu durumu",
+      "announcement": "Resmi duyurular",
+      "contact": "Bize ulaşın",
       "privacy": "Gizlilik Politikası",
-      "terms": "Hizmet Şartları"
+      "terms": "Kullanım Koşulları"
     },
-    "partnerLabel": "Ortak: {name}",
+    "partnerLabel": "İş ortağı: {name}",
     "copyright": "Copyright © {year} ricecall.com.tw. Tüm hakları saklıdır.",
     "madeBy": "RiceCall tarafından ♥ ile yapıldı"
   },
@@ -44,115 +44,115 @@
     "contact": "İletişim",
     "status": "Durum",
     "login": "Giriş yap",
-    "logout": "Çıkış yap",
+    "logout": "Oturumu kapat",
     "register": "Kayıt ol",
     "account": "Hesabım",
-    "closeMenu": "Menüyü Kapat",
+    "closeMenu": "Menüyü kapat",
     "openMenu": "Menüyü aç",
-    "selectLocale": "Dil seçin",
-    "darkMode": "Karanlık mod",
+    "selectLocale": "Dil seç",
+    "darkMode": "Koyu tema",
     "userAvatar": "Kullanıcı avatarı"
   },
   "pages": {
     "home": {
-      "heroTitle": "Sesli sohbetten daha fazlası",
-      "heroSubtitle": "Ayrıca eğlenceli bir oyun topluluğu",
+      "heroTitle": "Toplu sesli sohbetten fazlası",
+      "heroSubtitle": "Aynı zamanda eğlenceli bir oyun topluluğu",
       "download": {
         "loading": "Yükleniyor...",
-        "now": "Şimdi indir",
-        "unsupported": "Platformunuz desteklenmiyor"
+        "now": "Hemen indir",
+        "unsupported": "Platformunuz henüz desteklenmiyor"
       },
       "features": {
-        "title": "Özellikler",
-        "subtitle": "Kabiliyetler",
+        "title": "Öne çıkanlar",
+        "subtitle": "Zengin özellikler",
         "items": {
           "multiCall": {
-            "title": "Grup aramaları",
-            "desc": "Birden fazla konuşmacı için düşük gecikme ve kararlı bağlantılar"
+            "title": "Kalabalıkla konuşma",
+            "desc": "Birçok kişi aynı anda konuşsa bile düşük gecikme ve kararlı bağlantı"
           },
           "voiceChat": {
             "title": "Sesli sohbet",
-            "desc": "Netlik için gürültü azaltma, yankı engelleme ve otomatik kazanç"
+            "desc": "Gürültü azaltma, yankı giderme ve otomatik ses düzeyi ile net konuşma"
           },
           "screenShare": {
             "title": "Ekran paylaşımı (yakında)",
-            "desc": "Pencereyi veya tüm ekranı 720p/1080p paylaşın"
+            "desc": "Bir pencereyi veya tüm ekranı 720p/1080p paylaşın"
           },
           "roomPerms": {
             "title": "Odalar ve izinler",
-            "desc": "Sunucu/Host kontrolleri, konuşma izinleri, susturma ve atma"
+            "desc": "Sunucu denetimi, konuşma izni, susturma ve atma"
           },
           "crossPlatform": {
-            "title": "Çoklu platform",
+            "title": "Her platformda",
             "desc": "Windows / macOS / Linux, tek tıkla kurulum"
           },
           "lightweight": {
             "title": "Hafif ve hızlı",
-            "desc": "Düşük CPU ve bellek kullanımı, oyun içinde akıcı"
+            "desc": "Az işlemci ve bellek kullanır, oyunlarınız akıcı kalır"
           }
         },
         "badge": "Özellikler"
       },
       "interface": {
-        "title": "Oyun için tasarlanmış ses",
-        "desc": "RiceCall düşük gecikmeli, net ses ve grup aramaları sunar",
-        "imageAlt": "RiceCall arayüzü ekran görüntüsü",
+        "title": "Oyun için yapılmış toplu sesli sohbet",
+        "desc": "RiceCall düşük gecikme, net ses ve kalabalıkla konuşma sunar",
+        "imageAlt": "RiceCall ekran görüntüsü",
         "close": "Kapat",
-        "prev": "Önceki görüntü",
+        "prev": "Önceki resim",
         "next": "Sonraki resim",
-        "toggle": "Görüntüleri değiştir",
+        "toggle": "Resmi değiştir",
         "badge": "Arayüz"
       },
       "faq": {
-        "title": "SSS",
-        "subtitle": "SSS",
+        "title": "Sık sorulan sorular",
+        "subtitle": "Sık sorulan sorular",
         "items": {
           "q1": {
-            "question": "Deneyim puanlarını nasıl kazanırım?",
-            "answer": "Deneyim çevrimiçi kalma süresine göre verilir.\nGiriş yaptıktan sonra çevrimiçi geçirilen her saat 1 puan kazandırır, günde en fazla 24.\nTamamlanmayan saatler bir sonraki hesaplamaya eklenir.\nSistem her gün 08:00'de güncellenir.\nBeklenmeyen bir sorun güncellemeyi engellerse, puanlar ertesi gün eklenir."
+            "question": "Nasıl daha çok puan kazanırım?",
+            "answer": "Puanınız çevrimiçi geçirdiğiniz süreye bağlıdır.\nRC'ye giriş yaptıktan sonra her saat için 1 puan kazanırsınız, günde en fazla 24.\nBir saatten kısa süreler sonraki hesaba aktarılır.\nSistem puanları günde bir kez, sabah 8'de günceller.\nBeklenmedik bir sorun yüzünden o gün güncelleme olmazsa eksik puan ertesi gün eklenir."
           },
           "q2": {
-            "question": "Başkalarını duyamıyorum / başkaları beni duyamıyor mu?",
-            "answer": "Başkalarını duyamıyorsanız, şunları kontrol edin:\n\n◎ Kulaklığın bağlı ve çalışır olduğundan emin olun (RiceCall testini kullanın).\n  Yol: RC Voice → Ayarlar → Ses → Cihaz Ayarları\n\n◎ Cihaz seçimini doğrulayın:\n  ◆ Duyamıyorsanız: aynı sayfada çıkış cihazını ayarlayın\n  ◆ Başkaları sizi duymuyorsa: aynı sayfada giriş cihazını ayarlayın",
+            "question": "Başkalarını duyamıyor musunuz / başkaları sizi duyamıyor mu?",
+            "answer": "Başkalarını duyamıyorsanız sırayla şunları denetleyin:\n\n◎ Önce kulaklığınızın takılı ve çalışır olduğundan emin olun (RC'deki ses testini kullanabilirsiniz).\n  Yeri: pencerenin sağ üstündeki menü → Ayarlar → Ses → ses aygıtı ayarları\n\n◎ Doğru aygıtların seçili olduğundan emin olun:\n  ◆ Ses duymuyorsanız: Ayarlar → Ses sayfasında çıkış aygıtını değiştirin\n  ◆ Başkaları sizi duymuyorsa: aynı sayfada giriş aygıtını değiştirin",
             "image": "/img/faqs/1.png"
           },
           "q3": {
-            "question": "Bu orijinal RC Voice resmi mi?",
-            "answer": "Hayır. Orijinaliyle bağlantısı olmayan bağımsız bir ekibiz."
+            "question": "Burası orijinal RC Voice'un resmi sitesi mi?",
+            "answer": "Hayır. Biz hevesli insanlardan oluşan bir ekibiz ve eski resmi ekiple hiçbir ilgimiz yok."
           },
           "q4": {
-            "question": "Neden ses grupları yok?",
-            "answer": "Henüz önerilen grup yok. Eğlence için 10 veya 2000000'ı ziyaret edebilirsiniz."
+            "question": "Neden ses grubu yok?",
+            "answer": "Şu anda önerilen ses grubu yok. Canınız sıkılırsa 10 veya 2000000 grubuna göz atın."
           },
           "q5": {
             "question": "VIP nasıl alınır?",
-            "answer": "Henüz mevcut değil. Resmi sürümde sunulacak."
+            "answer": "VIP henüz satışta değil. Tam sürüm yayımlanınca satın alabileceksiniz."
           },
           "q6": {
             "question": "Seviye atlamak ne kadar sürer?",
-            "answer": "Lütfen [burayı](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) kontrol edin."
+            "answer": "Tabloya [buradan](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) bakabilirsiniz."
           },
           "q7": {
-            "question": "Girişten sonra yükleme sürerse ne yapmalıyım?",
-            "answer": "Çıkış yapıp tekrar giriş yapın. Sık olursa Discord 'Issues' bölümünde bildirin."
+            "question": "Giriş yaptıktan sonra yükleme bitmiyorsa ne yapmalıyım?",
+            "answer": "Oturumu kapatıp yeniden giriş yapın. Sık oluyorsa Discord sunucumuzdaki \"Sorunlar ve öneriler\" bölümünden bildirin."
           },
           "q8": {
-            "question": "Hata açılır pencereleri mi?",
-            "answer": "Ekran görüntüsü alın ve çoğaltma adımlarını Discord 'Issues' bölümünde açıklayın."
+            "question": "Hata penceresi çıkarsa ne yapmalıyım?",
+            "answer": "Ekran görüntüsü alın ve hataya yol açan adımlarla birlikte Discord sunucumuzdaki \"Sorunlar ve öneriler\" bölümünden bildirin."
           },
           "q9": {
-            "question": "Giriş yapamıyor musunuz?",
-            "answer": "En son sürüme sahip olduğunuzdan emin olun. Devam ederse, Discord'da bildirin."
+            "question": "Giriş yapamıyorsam ne yapmalıyım?",
+            "answer": "Önce sürüm numarasına bakıp en son sürümü kullandığınızdan emin olun. Sorun sürerse Discord sunucumuzdaki \"Sorunlar ve öneriler\" bölümünden bildirin."
           }
         },
         "questions": {
           "forgotPassword": {
             "question": "Şifremi unutursam ne yapmalıyım?",
-            "answer": "Giriş penceresinde \"[Şifreyi unuttum](/password/forget)\" seçeneğine tıklayın ve hesabınızı girin. Şifre sıfırlama bağlantısı, hesabınıza bağlı e-posta adresine gönderilir. E-postayı göremezseniz önce spam klasörünü kontrol edin."
+            "answer": "Giriş penceresinde \"[Şifremi unuttum](/password/forget)\" seçeneğine tıklayın ve hesabınızı girin. Şifre sıfırlama bağlantısı, hesabınıza bağlı e-posta adresine gönderilir. E-postayı göremezseniz önce spam klasörüne bakın."
           },
           "verificationMail": {
             "question": "Kayıttan sonra giriş yapamıyor musunuz veya doğrulama e-postası gelmedi mi?",
-            "answer": "Yeni bir hesapla giriş yapabilmek için önce doğrulama e-postasındaki bağlantıyı açmanız gerekir. E-posta gelmediyse önce spam klasörünü kontrol edin, ardından resmi siteden yeniden gönderin."
+            "answer": "Yeni bir hesapla uygulamaya giriş yapabilmek için önce doğrulama e-postasındaki bağlantıyı açmanız gerekir. E-posta gelmediyse önce spam klasörüne bakın. Ardından resmi sitede giriş yapın ve [Profil](/profile) sayfasında \"E-posta bağla\" düğmesine tıklayın; doğrulama e-postası yeniden gönderilir."
           },
           "versionTooLow": {
             "question": "\"Sürüm çok eski\" uyarısı çıkarsa ne yapmalıyım?",
@@ -172,15 +172,15 @@
           },
           "cannotHear": {
             "question": "Başkalarını duyamıyor musunuz veya başkaları sizi duyamıyor mu?",
-            "answer": "Sol üstteki menüyü açın → Sistem ayarları → Ses efektleri:\n◎ Başkalarını duyamıyorsanız: \"Çıktı aygıtı\" seçiminin doğru olduğunu ve hoparlörün sessize alınmadığını kontrol edin.\n◎ Başkaları sizi duyamıyorsa: \"Giriş aygıtları\" seçiminin doğru olduğunu, \"Mikrofonu al ve konuş\" düğmesine bastığınızı ve bilgisayarınızın RiceCall'un mikrofonu kullanmasına izin verdiğini kontrol edin."
+            "answer": "Sağ üstteki menüyü açın → Ayarlar → Ses:\n◎ Başkalarını duyamıyorsanız: \"Çıkış aygıtı\" seçiminin doğru olduğundan ve hoparlörün sessizde olmadığından emin olun.\n◎ Başkaları sizi duyamıyorsa: \"Giriş aygıtı\" seçiminin doğru olduğundan, \"Mikrofonu al\" düğmesine bastığınızdan ve bilgisayarınızın RiceCall'un mikrofonu kullanmasına izin verdiğinden emin olun."
           },
           "voiceInterrupted": {
             "question": "Ses kesik kesik mi geliyor veya birden kesiliyor mu?",
-            "answer": "Bunun nedeni genellikle kararsız bir ağdır; RiceCall otomatik olarak yeniden bağlanır. Sık oluyorsa kablolu ağ kullanın, VPN'i kapatın ve tekrar deneyin.\nSorun devam ederse masaüstü sürümünün sol üstteki menüsünde bulunan \"Ağ tanılaması\" ile raporu dışa aktarın, sorunun ne zaman olduğunu yazın ve ikisini birlikte [Geri Bildirim](/feedback) sayfasından gönderin."
+            "answer": "Bunun nedeni genellikle kararsız bir ağdır; RiceCall otomatik olarak yeniden bağlanır. Sık oluyorsa kablolu ağ kullanın, VPN'i kapatın ve yeniden deneyin.\nSorun sürerse masaüstü sürümünün sağ üstteki menüsünde bulunan \"Ağ tanılama\" ile raporu dışa aktarın, sorunun ne zaman olduğunu yazın ve ikisini birlikte [Geri bildirim](/feedback) sayfasından gönderin."
           },
           "cannotSpeak": {
-            "question": "\"Mikrofonu al ve konuş\" düğmesine bastım, neden hâlâ konuşamıyorum?",
-            "answer": "◎ \"Bas konuş\" kullanırken sesiniz yalnızca ayarladığınız tuşu basılı tuttuğunuzda gönderilir.\n◎ Kanal \"Sıralı konuşma\" modundaysa sıranızın gelmesini bekleyin.\n◎ Kanal ziyaretçilerin konuşmasına izin vermiyor olabilir veya bir yönetici sesinizi yasaklamış olabilir."
+            "question": "\"Mikrofonu al\" düğmesine bastım, neden hâlâ konuşamıyorum?",
+            "answer": "◎ \"Bas konuş\" kullanırken sesiniz yalnızca ayarladığınız tuşu basılı tuttuğunuzda gönderilir.\n◎ Kanalda \"Sıralı konuşma\" açıksa sıranızın gelmesini bekleyin.\n◎ Kanal ziyaretçilerin konuşmasına izin vermiyor olabilir veya bir yönetici konuşmanızı yasaklamış olabilir."
           },
           "joinServer": {
             "question": "Bir ses grubuna nasıl girerim?",
@@ -192,7 +192,7 @@
           },
           "cannotType": {
             "question": "Kanalda neden yazamıyorum?",
-            "answer": "Grubun yöneticileri yalnızca yöneticilerin yazmasına izin verebilir, ziyaretçilerin yazmasını yasaklayabilir veya ziyaretçilerin kanala girdikten sonra bir süre beklemesini isteyebilir. Ziyaretçi sınırlamalarından kaçınmak için üyelik başvurusunda bulunabilirsiniz."
+            "answer": "Grubun yöneticileri yalnızca yöneticilerin yazmasına izin verebilir, ziyaretçilerin yazmasını yasaklayabilir veya ziyaretçilerin kanala girdikten sonra bir süre beklemesini isteyebilir. Ziyaretçi sınırlamalarından kaçınmak için üyelik başvurusu yapabilirsiniz."
           },
           "levels": {
             "question": "Puan ve seviye nasıl hesaplanır?",
@@ -204,50 +204,50 @@
           },
           "officialTeam": {
             "question": "Burası orijinal RC Voice'un resmi ekibi mi?",
-            "answer": "Hayır. Biz RC Voice'u seven bir grup insanız ve ona çok benzeyen bir programı yeniden yaptık. Orijinal ekiple hiçbir ilgimiz yok."
+            "answer": "Hayır. Biz RC Voice'u seven bir grup insanız ve ona çok benzeyen bir programı yeniden yaptık. Eski ekiple hiçbir ilgimiz yok."
           },
           "reportProblem": {
             "question": "Bir sorunu nereye bildirebilirim?",
-            "answer": "Sol üstteki menüyü açın → Geri bildirim veya resmi sitedeki \"[Geri Bildirim](/feedback)\" sayfasına gidin. Sürümünüzü, sorunun ne zaman olduğunu ve adımları yazın, ekran görüntüsü ekleyin.\nMasaüstü sürümünde `main.log` günlük dosyasını da ekleyebilirsiniz. Konumu:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+            "answer": "Sağ üstteki menüyü açın → Geri bildirim veya resmi sitedeki \"[Geri bildirim](/feedback)\" sayfasına gidin. Sürümünüzü, sorunun ne zaman olduğunu ve adımları yazın, ekran görüntüsü ekleyin.\nMasaüstü sürümünde `main.log` günlük dosyasını da ekleyebilirsiniz. Konumu:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
           }
         },
-        "badge": "SSS",
-        "imageAlt": "SSS görseli"
+        "badge": "Sorular",
+        "imageAlt": "Sık sorulan sorular resmi"
       }
     },
     "announcement": {
-      "title": "Duyurular",
-      "empty": "Duyuru yok",
+      "title": "Resmi duyurular",
+      "empty": "Henüz duyuru yok",
       "error": "Duyurular yüklenemedi",
-      "backToList": "Duyuru listesine dön",
+      "backToList": "Duyurulara dön",
       "notFound": "Duyuru bulunamadı",
-      "emptyDesc": "Bu duyuruda gösterilecek içerik yok.",
-      "notFoundDesc": "Aradığınız duyuru mevcut değil veya kaldırılmış. Lütfen en son duyuruları görmek için listeye dönün.",
-      "gotoLink": "İlgili bağlantıya git",
+      "emptyDesc": "Bu duyuruda şu anda gösterilecek içerik yok.",
+      "notFoundDesc": "Bu duyuru yok veya kaldırıldı. En son duyuruları görmek için listeye dönün.",
+      "gotoLink": "İlgili bağlantıyı aç",
       "badge": "Duyuru",
-      "readMore": "Daha fazla",
+      "readMore": "Devamını oku",
       "preview": "Önizleme: {title}",
-      "noContent": "İçerik yok"
+      "noContent": "Henüz içerik yok"
     },
     "contact": {
-      "title": "İletişim",
-      "empty": "Herhangi bir bilgi bulunmamaktadır.",
+      "title": "Bize ulaşın",
+      "empty": "Henüz bilgi yok",
       "jobs": {
-        "CEO": "Genel Müdür",
-        "CTO": "Teknoloji Direktörü",
-        "COO-taiwan": "Operasyon Direktörü (Tayvan)",
-        "COO-russia": "COO, Rusya",
-        "COO-brazil": "COO, Brezilya",
-        "COO-iran": "İran Baş Operasyon Sorumlusu",
-        "COO-turkey": "Türkiye Baş Operasyon Sorumlusu",
-        "COO-spain": "İspanyol Baş İşletme Sorumlusu",
-        "customer-service": "Müşteri Hizmetleri",
-        "developer": "Geliştirici",
-        "machine-network": "Makine Ağı",
-        "technical-support": "Teknik Destek"
+        "CEO": "Genel müdür",
+        "CTO": "Teknoloji direktörü",
+        "COO-taiwan": "Operasyon direktörü, Tayvan",
+        "COO-russia": "Operasyon direktörü, Rusya",
+        "COO-brazil": "Operasyon direktörü, Brezilya",
+        "COO-iran": "Operasyon direktörü, İran",
+        "COO-turkey": "Operasyon direktörü, Türkiye",
+        "COO-spain": "Operasyon direktörü, İspanya",
+        "customer-service": "Destek",
+        "developer": "Geliştirme",
+        "machine-network": "Donanım ve ağ",
+        "technical-support": "Teknik destek"
       },
       "badge": "İletişim",
-      "error": "İletişim bilgileri yüklenemedi, lütfen daha sonra tekrar deneyin",
+      "error": "İletişim bilgileri yüklenemedi. Lütfen daha sonra yeniden deneyin",
       "ricecallId": "RiceCall ID"
     },
     "privacy": {
@@ -256,26 +256,26 @@
       "badge": "Gizlilik"
     },
     "terms": {
-      "title": "Hizmet Şartları",
+      "title": "Kullanım Koşulları",
       "lastUpdated": "Son güncelleme",
-      "badge": "Şartlar"
+      "badge": "Koşullar"
     },
     "register": {
-      "title": "Kayıt ol",
-      "subtitle": "RiceCall'ı kullanmaya başlamak için aşağıdaki bilgileri doldurun.",
+      "title": "Hesap oluştur",
+      "subtitle": "RiceCall'u kullanmaya başlamak için bilgileri doldurun.",
       "fields": {
         "username": "Takma ad",
         "account": "Hesap",
-        "password": "Parola",
-        "confirm": "Parolayı onayla",
+        "password": "Şifre",
+        "confirm": "Şifreyi onayla",
         "email": "E-posta"
       },
       "submit": "Hesap oluştur",
-      "submitting": "Kayıt yapılıyor...",
+      "submitting": "Kaydediliyor...",
       "errors": {
-        "passwordNotMatch": "Parolalar eşleşmiyor",
-        "networkError": "Ağ veya sunucu hatası, lütfen daha sonra tekrar deneyin",
-        "invalidEmail": "Lütfen geçerli bir e-posta adresi girin"
+        "passwordNotMatch": "Şifreler aynı değil",
+        "networkError": "Ağda veya sunucuda bir sorun var. Lütfen daha sonra yeniden deneyin",
+        "invalidEmail": "E-posta adresi geçerli değil"
       }
     },
     "login": {
@@ -284,243 +284,243 @@
       "subtitle": "Devam etmek için bilgilerinizi girin.",
       "fields": {
         "account": "Hesap",
-        "password": "Parola"
+        "password": "Şifre"
       },
       "submit": "Giriş yap",
       "submitting": "Giriş yapılıyor...",
       "forgetPassword": "Şifremi unuttum",
       "errors": {
-        "invalid-account-or-password": "Yanlış kullanıcı adı veya şifre"
+        "invalid-account-or-password": "Hesap veya şifre yanlış"
       }
     },
     "profile": {
       "title": "Profil",
       "level": "Seviye",
       "badgesTitle": "Rozetler",
-      "serversTitle": "Gruplar",
-      "groupsTitle": "Gruplar",
+      "serversTitle": "Ses grupları",
+      "groupsTitle": "Ses grupları",
       "tabs": {
-        "recent": "Son",
-        "joined": "Katıldıklarım",
+        "recent": "Son ziyaretler",
+        "joined": "Üye olunan",
         "managed": "Yönetilen"
       },
       "editOpen": "Düzenle",
-      "editClose": "Düzenlemeyi kapat",
+      "editClose": "Düzenlemeyi bitir",
       "cancel": "İptal",
       "save": "Kaydet",
-      "empty": "Veri yok",
+      "empty": "Burada bir şey yok",
       "noData": "Veri yok",
       "clickChangeAvatar": "Avatarı değiştirmek için tıklayın",
-      "badgeShowTime": "Şuna kadar göster:",
+      "badgeShowTime": "Gösterim sonu:",
       "badgeShownUntil": "{date} tarihine kadar gösterilir",
       "permanent": "Kalıcı",
       "close": "Kapat",
-      "displayName": "Görünen Ad",
-      "birthDate": "Doğum Tarihi",
+      "displayName": "Görünen ad",
+      "birthDate": "Doğum tarihi",
       "gender": "Cinsiyet",
       "genderMale": "Erkek",
       "genderFemale": "Kadın",
       "country": "Ülke",
-      "select": "Seç",
+      "select": "Seçin",
       "signature": "İmza",
-      "about": "Hakkında",
-      "displayId": "Kullanıcı Adı",
+      "about": "Hakkımda",
+      "displayId": "Kullanıcı adı",
       "email": "E-posta",
-      "permission": "İzin",
+      "permission": "İzinler",
       "uploadCancel": "İptal",
       "uploadApplyNoCrop": "Kırpmadan uygula",
       "uploading": "Yükleniyor...",
       "uploadApply": "Uygula",
-      "uploadFailed": "Yükleme başarısız",
+      "uploadFailed": "Yüklenemedi",
       "emailTitle": "E-posta",
       "newEmailTitle": "Yeni e-posta",
-      "emailNotBound": "E-posta bağlı değil",
+      "emailNotBound": "Bağlı e-posta yok",
       "emailBound": "E-posta bağlı",
-      "emailAction": "E-postayı bağla/değiştir",
-      "emailBindAction": "E-postayı bağla",
-      "emailChangeAction": "Değiştir",
-      "emailInputPlaceholder": "E-postanızı girin",
+      "emailAction": "E-posta bağla/değiştir",
+      "emailBindAction": "E-posta bağla",
+      "emailChangeAction": "E-postayı değiştir",
+      "emailInputPlaceholder": "E-posta adresinizi girin",
       "emailCode": "Doğrulama kodu",
       "emailSendCode": "Kod gönder",
       "emailSending": "Gönderiliyor...",
-      "emailBindConfirm": "Bağlamayı onayla",
+      "emailBindConfirm": "Bağla",
       "emailBinding": "Bağlanıyor...",
       "emailSendLink": "Doğrulama bağlantısı gönder",
       "emailSendingLink": "Gönderiliyor...",
-      "emailOld": "Geçerli e-posta",
-      "emailOldPlaceholder": "Şu anda bağlı e-postanızı girin",
-      "emailOldMismatch": "Geçerli e-posta yanlış",
+      "emailOld": "Şimdiki e-posta",
+      "emailOldPlaceholder": "Şu anda bağlı olan e-postayı girin",
+      "emailOldMismatch": "Şimdiki e-posta doğru değil",
       "emailVerifyTitle": "E-postayı doğrula",
-      "emailBindTitle": "E-postayı bağla",
+      "emailBindTitle": "E-posta bağla",
       "emailChangeTitle": "E-postayı değiştir",
       "emailPageSubmit": "Gönder",
-      "emailChangeSuccess": "E-posta başarıyla değiştirildi!",
-      "emailBindFailed": "E-posta bağlama başarısız veya bağlantı süresi doldu. Lütfen yeniden isteyin.",
+      "emailChangeSuccess": "E-posta adresiniz değiştirildi!",
+      "emailBindFailed": "E-posta bağlanamadı veya bağlantının süresi doldu. Yeni bir bağlantı isteyin",
       "emailGoProfile": "Profile dön",
       "emailVerifying": "Doğrulanıyor...",
-      "passwordReset": "Sıfırla",
-      "passwordBindAction": "Parolayı bağla",
-      "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu, lütfen daha sonra tekrar deneyin.",
+      "passwordReset": "Şifreyi değiştir",
+      "passwordBindAction": "Şifre belirle",
+      "recaptchaFailed": "reCAPTCHA doğrulaması başarısız oldu. Lütfen daha sonra yeniden deneyin",
       "emailSuccess": "E-posta adresiniz güncellendi",
       "serverModal": {
-        "createdAt": "Oluşturulma tarihi",
+        "createdAt": "Oluşturulma",
         "notice": "Grup bildirimi",
-        "wealth": "Varlık"
+        "wealth": "Servet"
       },
-      "birthDateInvalid": "Geçersiz doğum tarihi",
-      "cropZoom": "Yakınlaştır",
-      "emailVerifyBadge": "E-posta doğrulama",
+      "birthDateInvalid": "Doğum tarihi geçerli değil",
+      "cropZoom": "Yakınlaştırma",
+      "emailVerifyBadge": "Doğrulama",
       "emailBindBadge": "E-posta bağlama",
       "emailChangeBadge": "E-posta değişikliği"
     },
     "forget": {
       "forgetTitle": "Şifremi unuttum",
-      "enterAccount": "Lütfen hesap numaranızı girin, bağlı e-posta adresinize bir şifre sıfırlama bağlantısı göndereceğiz.",
-      "account": "Hesap numarası",
-      "sendEmail": "Sıfırlama Bağlantısını Gönder",
+      "enterAccount": "Hesabınızı girin. Bağlı e-posta adresine şifre sıfırlama bağlantısı göndereceğiz.",
+      "account": "Hesap",
+      "sendEmail": "Bağlantıyı gönder",
       "sendingEmail": "Gönderiliyor...",
-      "backLogin": "Girişe Dön"
+      "backLogin": "Girişe dön"
     },
     "password": {
-      "resetTitle": "Parolayı sıfırla",
+      "resetTitle": "Şifreyi sıfırla",
       "verifyProcessing": "Doğrulanıyor...",
-      "verifyFailed": "Doğrulama başarısız veya bağlantının süresi doldu. Lütfen yeniden isteyin.",
+      "verifyFailed": "Doğrulama başarısız oldu veya bağlantının süresi doldu. Yenisini isteyin.",
       "fields": {
-        "newPassword": "Yeni parola",
-        "confirmPassword": "Yeni parolayı onayla"
+        "newPassword": "Yeni şifre",
+        "confirmPassword": "Yeni şifreyi onayla"
       },
       "submit": "Gönder",
       "submitting": "Gönderiliyor...",
       "errors": {
-        "passwordMismatch": "Parolalar eşleşmiyor",
-        "passwordTooShort": "Parola en az 8 karakter olmalıdır"
+        "passwordMismatch": "Şifreler aynı değil",
+        "passwordTooShort": "Şifre en az 8 karakter olmalıdır"
       },
-      "badge": "Parola sıfırlama"
+      "badge": "Şifre sıfırlama"
     },
     "valid": {
-      "accountRequired": "Hesap zorunludur",
-      "accountMinLength": "Hesap en az 4 karakter olmalıdır",
-      "accountMaxLength": "Hesap en fazla 16 karakter olmalıdır",
-      "accountInvalidFormat": "Hesap yalnızca İngilizce harfler, sayılar, alt çizgi ve nokta içermelidir",
-      "passwordRequired": "Parola zorunludur",
-      "passwordMinLength": "Parola en az 8 karakter olmalıdır",
-      "passwordMaxLength": "Parola en fazla 20 karakter olmalıdır",
-      "passwordInvalidFormat": "Parola yalnızca İngilizce harfler, sayılar ve özel karakterler içermelidir",
-      "usernameInvalidFormat": "Takma ad yalnızca İngilizce harfler ve sayılar içermelidir",
-      "usernameMinLength": "Kullanıcı adları en az 4 karakter uzunluğunda olmalıdır.",
-      "usernameMaxLength": "Kullanıcı adları en fazla 16 karakter uzunluğunda olabilir.",
-      "usernameRequired": "Lütfen bir takma ad girin"
+      "accountRequired": "Hesap adını girin",
+      "accountMinLength": "Hesap adı en az 4 karakter olmalıdır",
+      "accountMaxLength": "Hesap adı en fazla 16 karakter olabilir",
+      "accountInvalidFormat": "Hesap adında yalnızca harf, rakam, alt çizgi ve nokta kullanılabilir",
+      "passwordRequired": "Şifreyi girin",
+      "passwordMinLength": "Şifre en az 8 karakter olmalıdır",
+      "passwordMaxLength": "Şifre en fazla 20 karakter olabilir",
+      "passwordInvalidFormat": "Şifrede yalnızca harf, rakam ve özel karakter kullanılabilir",
+      "usernameInvalidFormat": "Takma adda yalnızca Çince karakter, harf ve rakam kullanılabilir",
+      "usernameMinLength": "Takma ad en az 1 karakter olmalıdır",
+      "usernameMaxLength": "Takma ad en fazla 32 karakter olabilir",
+      "usernameRequired": "Bir takma ad girin"
     },
     "join": {
-      "joinTitle": "Ses grubuna katılın",
-      "readyingOpen": "RiceCall'ı başlatmaya hazırlanıyor...",
-      "invalidSid": "Geçersiz SID",
-      "opening": "RiceCall başlatılıyor...",
-      "warning": "Otomatik olarak yönlendirilmezseniz lütfen RiceCall'ın yüklü olup olmadığını kontrol edin.",
-      "tryConnect": "Ses grubu kimliğine bağlanmayı deneyin:",
+      "joinTitle": "Ses grubuna gir",
+      "readyingOpen": "RiceCall açılmaya hazırlanıyor...",
+      "invalidSid": "Grup ID'si geçerli değil",
+      "opening": "RiceCall açılıyor...",
+      "warning": "Kendiliğinden açılmazsa RiceCall'un kurulu olduğundan emin olun",
+      "tryConnect": "Bağlanılan ses grubunun ID'si:",
       "connectingTo": "{id} ID numaralı ses grubuna bağlanılıyor",
-      "retryOpen": "RiceCall'ı yeniden başlatmayı deneyin",
-      "loading": "Başlangıç...",
-      "unsupported": "Platformunuz şu anda desteklenmiyor.",
-      "badge": "Gruba katıl"
+      "retryOpen": "RiceCall'u yeniden açmayı dene",
+      "loading": "Açılıyor...",
+      "unsupported": "Platformunuz henüz desteklenmiyor",
+      "badge": "Ses grubuna katıl"
     },
     "notFound": {
       "badge": "Sayfa bulunamadı",
-      "title": "Bu sayfayı bulamıyoruz",
-      "description": "Aradığınız sayfa mevcut değil, kaldırılmış veya adres yanlış.",
-      "hint": "Adresi kontrol edin veya ana sayfaya dönüp yeniden başlayın.",
+      "title": "Bu sayfayı bulamadık",
+      "description": "Sayfa yok, kaldırılmış veya adres yanlış.",
+      "hint": "Adresi denetleyin veya ana sayfaya dönün.",
       "backHome": "Ana sayfaya dön"
     },
     "error": {
       "badge": "Bir hata oluştu",
       "title": "Bu sayfa şu anda gösterilemiyor",
-      "description": "Sayfa yüklenirken bir sorun oluştu. Bu sizin yaptığınız bir şeyden kaynaklanmıyor.",
-      "hint": "Birazdan sayfayı yenileyin veya ana sayfaya dönüp yeniden başlayın.",
+      "description": "Sayfa yüklenirken bir sorun oldu. Sizin yaptığınız bir şeyden kaynaklanmıyor.",
+      "hint": "Sayfayı daha sonra yenileyin veya ana sayfaya dönün.",
       "backHome": "Ana sayfaya dön"
     },
     "rules": {
-      "title": "Topluluk Kuralları",
+      "title": "Kurallar",
       "lastUpdated": "Son güncelleme",
-      "badge": "Kurallar"
+      "badge": "Topluluk"
     },
     "report": {
-      "badge": "Şikayetler",
-      "title": "Şikayet",
-      "subtitle": "Topluluk kurallarını ihlal eden bir kullanıcı veya grup görürseniz bize bildirin. Moderasyon ekibi en kısa sürede inceleyecek ve şikayetinizi gizli tutacaktır.",
-      "loginRequired": "Şikayette bulunmak için lütfen önce giriş yapın.",
-      "login": "Giriş yap",
-      "targetType": "Şikayet edilen",
+      "badge": "Kural ihlalini şikâyet et",
+      "title": "Şikâyet et",
+      "subtitle": "Kurallara uymayan bir kullanıcı veya grup görürseniz bize bildirin. Moderasyon ekibi en kısa sürede ilgilenir ve şikâyet edenin kim olduğunu gizli tutar.",
+      "loginRequired": "Şikâyet etmeden önce giriş yapın.",
+      "login": "Girişe git",
+      "targetType": "Şikâyet konusu",
       "targetUser": "Kullanıcı",
       "targetServer": "Grup",
-      "targetId": "ID",
+      "targetId": "Kullanıcı veya grup ID'si",
       "targetIdPlaceholder": "Kullanıcının veya grubun ID'si",
       "targetName": "Ad",
-      "targetNotFound": "Bu ID'ye sahip bir kullanıcı veya grup bulunamadı",
+      "targetNotFound": "Bu ID'ye sahip kullanıcı veya grup yok",
       "reason": "Neden",
       "reasons": {
-        "harassment": "Hakaret veya taciz",
+        "harassment": "Hakaret veya rahatsız etme",
         "sexual": "Cinsel veya uygunsuz içerik",
         "scam": "Dolandırıcılık",
         "spam": "Reklam veya spam",
-        "impersonation": "Başkasının kimliğine bürünme",
+        "impersonation": "Başkasının yerine geçme",
         "cheating": "Hile veya saldırı",
         "other": "Diğer"
       },
       "description": "Ayrıntılar",
-      "descriptionPlaceholder": "Ne oldu, hangi kanalda ve yaklaşık ne zaman",
+      "descriptionPlaceholder": "Ne olduğunu, hangi kanalda ve yaklaşık saat kaçta olduğunu yazın",
       "screenshots": "Ekran görüntüleri (isteğe bağlı)",
       "attachments": "Ekler (isteğe bağlı)",
-      "submit": "Şikayeti gönder",
+      "submit": "Şikâyeti gönder",
       "submitting": "Gönderiliyor…",
-      "success": "Şikayetinizi aldık. RiceCall'ı güvenli tutmaya yardımcı olduğunuz için teşekkür ederiz.",
-      "submitAnother": "Başka bir şikayet gönder",
-      "requiredField": "Lütfen “{field}” alanını doldurun",
-      "submitError": "Şikayet gönderilemedi, lütfen daha sonra tekrar deneyin",
-      "rulesLink": "Topluluk kurallarını oku"
+      "success": "Şikâyetinizi aldık. RiceCall'u korumaya yardım ettiğiniz için teşekkürler.",
+      "submitAnother": "Başka şikâyet gönder",
+      "requiredField": "\"{field}\" alanını doldurun",
+      "submitError": "Gönderilemedi. Lütfen daha sonra yeniden deneyin",
+      "rulesLink": "Kuralları gör"
     },
     "feedback": {
-      "badge": "Geri bildirim",
-      "title": "Geri Bildirim",
-      "subtitle": "RiceCall ile ilgili bir öneriniz veya yaşadığınız bir sorun mu var? Bize bildirin. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
+      "badge": "Görüşünüz",
+      "title": "Geri bildirim",
+      "subtitle": "RiceCall ile ilgili bir öneriniz veya sorununuz mu var? Bize yazın. Geliştirme ekibi her mesajı okur ve en kısa sürede yanıt verir.",
       "signedInAs": "{name} hesabıyla gönderilecek",
-      "nickname": "RiceCall takma adı / hesabı",
-      "version": "Kullandığınız sürüm",
-      "versionPlaceholder": "ör. RiceCall 0.X.X, web sürümü",
-      "content": "Geri bildirim",
-      "contentPlaceholder": "Önerinizi veya karşılaştığınız sorunu anlatın",
+      "nickname": "RiceCall takma adı/hesabı",
+      "version": "Şu anda kullandığınız sürüm",
+      "versionPlaceholder": "Örneğin: RiceCall 0.X.X, web sürümü",
+      "content": "Geri bildiriminiz",
+      "contentPlaceholder": "Önerinizi veya sorunu anlatın",
       "attachments": "Ekler (isteğe bağlı)",
-      "contactConsent": "Sizinle iletişime geçmemizi ister misiniz?",
+      "contactConsent": "Sizinle iletişime geçebilir miyiz?",
       "contactYes": "Evet",
       "contactNo": "Gerek yok",
       "contact": "İletişim bilgileri",
-      "contactPlaceholder": "ör. RiceCall ID, Discord",
+      "contactPlaceholder": "Örneğin: RiceCall ID, Discord",
       "submit": "Gönder",
       "submitting": "Gönderiliyor…",
       "successTitle": "Geri bildiriminiz için teşekkürler!",
-      "successMessage": "Geri bildiriminizi aldık, en kısa sürede inceleyeceğiz.",
-      "submitAnother": "Bir tane daha gönder",
-      "submitError": "Gönderilemedi, lütfen daha sonra tekrar deneyin",
-      "requiredField": "Lütfen “{field}” alanını doldurun"
+      "successMessage": "Geri bildiriminizi aldık, en kısa sürede ilgileneceğiz.",
+      "submitAnother": "Yeni bir tane gönder",
+      "submitError": "Gönderilemedi. Lütfen daha sonra yeniden deneyin",
+      "requiredField": "\"{field}\" alanını doldurun"
     },
     "vip": {
       "badge": {
-        "faq": "VIP SSS",
-        "growth": "VIP Gelişim",
-        "privileges": "VIP Ayrıcalıkları",
-        "system": "VIP Sistemi"
+        "faq": "VIP soruları",
+        "growth": "VIP gelişimi",
+        "privileges": "VIP ayrıcalıkları",
+        "system": "VIP sistemi"
       },
       "billing": {
         "badge": {
-          "quarterly": "%10 tasarruf",
-          "yearly": "En avantajlı"
+          "quarterly": "%10 indirim",
+          "yearly": "En uygun"
         },
         "buyNow": "Hemen satın al",
-        "comingSoon": "Çok yakında",
+        "comingSoon": "Yakında",
         "monthly": "Aylık",
         "per3Months": "3 ayda bir",
-        "perMonth": "aylık",
-        "perYear": "yıllık",
-        "quarterly": "3 Aylık",
+        "perMonth": "ayda",
+        "perYear": "yılda",
+        "quarterly": "3 aylık",
         "yearly": "Yıllık",
         "price": "NT$ {price}"
       },
@@ -528,44 +528,44 @@
         "items": {
           "q1": {
             "question": "RC Voice VIP üyeliği nedir?",
-            "answer": "RC Voice VIP üyeliği, RC Voice platformunun kullanıcılarına sunduğu ücretli bir ek hizmettir. Platformun ücretsiz hizmetlerinden yararlanmaya devam eder, ödeme yaparak daha iyi bir deneyim ve ücretsiz ayrıcalıkların ötesinde daha fazla ayrıcalık elde edersiniz."
+            "answer": "VIP üyeliği, RC Voice platformunun ücretli ek hizmetidir. Normal ücretsiz özelliklerin hepsi sizde kalır; üstüne daha iyi bir deneyim ve ücretsiz olanlardan daha çok ayrıcalık elde edersiniz."
           },
           "q2": {
             "question": "VIP üyelerin hangi ayrıcalıkları var?",
-            "answer": "Toplam 7 VIP ayrıcalığı vardır: özel VIP rozeti, RC seviye puanı çarpanı, daha yüksek arkadaş sınırı, daha yüksek ses grubu oluşturma sınırı, kanal listesinde kırmızı takma ad, özel profil kartı ve girişte özel açılır pencere. Ayrıcalıklar VIP seviyesine göre değişir."
+            "answer": "Toplam 7 VIP ayrıcalığı var: özel VIP işareti, RC puan çarpanı, daha yüksek arkadaş sınırı, daha yüksek ses grubu sınırı, kanal listesinde kırmızı takma ad, özel profil kartı ve giriş yaparken özel pencere. Ayrıcalıklar VIP seviyenize göre değişir."
           },
           "q3": {
-            "question": "VIP üye olduktan sonra ayrıcalıklardan ne zaman yararlanabilirim?",
-            "answer": "Ayrıcalıklar, VIP üyeliğiniz etkinleştirildiği anda geçerli olur. Aylık üyelik 30 gün sürer; üç aylık, altı aylık ve bir yıllık üyeliklerde de her ay 30 gün olarak hesaplanır. VIP üyeliğinizi süresi dolana kadar yenilemezseniz VIP ayrıcalıklarınız ertesi gün sona erer."
+            "question": "VIP üye olduktan sonra ayrıcalıklar ne zaman başlar?",
+            "answer": "Ayrıcalıklar VIP üyeliği açıldığı anda başlar. Bir ay 30 gün sayılır; üç ay, altı ay ve bir yıl da ayda 30 gün olarak hesaplanır. VIP üyeliği bitmeden yenilemezseniz ayrıcalıklar ertesi gün sona erer."
           },
           "q5": {
-            "question": "VIP üyeliğimin süresi dolmadan yeniden VIP alırsam ne olur?",
-            "answer": "VIP üyeliğinizin süresi dolmadıysa yalnızca aynı VIP seviyesini veya daha yüksek bir seviyeyi alabilirsiniz, daha düşük bir seviyeyi alamazsınız. Yeni süre, mevcut bitiş tarihinize eklenir."
+            "question": "VIP üyeliğim bitmeden yeniden VIP alırsam ne olur?",
+            "answer": "VIP üyeliğiniz sürerken yalnızca aynı veya daha yüksek seviyede VIP alabilirsiniz, daha düşüğünü alamazsınız. Yeni süre bitiş tarihinize eklenir."
           },
           "q6": {
-            "question": "VIP üyeliğimi yenilemezsem arkadaş sınırım nasıl hesaplanır?",
-            "answer": "Üyelik ayrıcalıklarınızın süresi dolarsa arkadaş sınırınız varsayılan 500 kişiye döner ve yeni arkadaş ekleyemezsiniz, ancak mevcut arkadaşlarınız silinmez. Yeni arkadaş eklemek için önce arkadaş sayınızı 500 kişinin altına düşürmeniz gerekir."
+            "question": "VIP üyeliğimi yenilemezsem arkadaş sınırım ne olur?",
+            "answer": "Üyelik ayrıcalıklarınız bitince arkadaş sınırınız varsayılan 500'e döner. Yeni arkadaş ekleyemezsiniz ama var olan arkadaşlarınız silinmez. Yeni arkadaş eklemek için önce arkadaş sayınızın 500'ün altına inmesi gerekir."
           }
         },
-        "title": "Sıkça Sorulan Sorular"
+        "title": "Sık sorulan sorular"
       },
       "growth": {
         "calculationTitle": "VIP gelişim puanı nasıl hesaplanır",
         "dailyValues": {
           "monthly": "Aylık VIP",
-          "quarterly": "3 Aylık VIP",
+          "quarterly": "3 aylık VIP",
           "yearly": "Yıllık VIP"
         },
         "formula": {
           "dailyGrowth": "Günlük gelişim puanı",
-          "eventBonus": "Etkinlik bonusu",
-          "usageDays": "VIP kullanım günü",
+          "eventBonus": "Etkinliklerden gelen gelişim puanı",
+          "usageDays": "VIP olunan gün sayısı",
           "vipGrowth": "VIP gelişim puanı"
         },
-        "points": "VP",
+        "points": "V puanı",
         "pointsValue": "{count} V puanı",
-        "subtitle": "Gelişim puanınız arttıkça VIP seviyeniz yükselir ve ayrıcalıklarınız artar!",
-        "title": "VIP Gelişim Sistemi"
+        "subtitle": "Gelişim puanınız arttıkça VIP seviyeniz ve ayrıcalıklarınız da artar!",
+        "title": "VIP gelişim sistemi"
       },
       "privileges": {
         "friendLimit": {
@@ -576,12 +576,12 @@
         },
         "items": {
           "exclusiveCard": "Özel profil kartı",
-          "exclusivePopup": "Özel açılır pencere",
+          "exclusivePopup": "Özel pencere",
           "friendLimit": "Arkadaş sınırı",
-          "rcPoints": "RC seviye puanı çarpanı",
+          "rcPoints": "RC puan çarpanı",
           "redName": "Kanal listesinde kırmızı takma ad",
-          "vipBadge": "Özel VIP rozeti",
-          "voiceGroupLimit": "Ses grubu oluşturma sınırı"
+          "vipBadge": "Özel VIP işareti",
+          "voiceGroupLimit": "Ses grubu sınırı"
         },
         "multiplier": {
           "vip1": "1,2x",
@@ -590,16 +590,16 @@
           "vip4": "2x",
           "vip5": "4x"
         },
-        "tableHeader": "Ayrıcalık",
-        "title": "Üyelik ayrıcalıkları",
+        "tableHeader": "Ayrıcalıklar",
+        "title": "VIP ayrıcalıkları",
         "unlimited": "Sınırsız",
         "voiceGroupExtra": {
           "vip4": "8 ses grubu daha",
           "vip5": "10 ses grubu daha"
         }
       },
-      "subtitle": "Daha iyi bir deneyim ve daha fazla ayrıcalık için VIP olun",
-      "title": "VIP Üyelik Sistemi"
+      "subtitle": "Ücretli planla daha iyi bir deneyim ve daha çok ayrıcalık",
+      "title": "VIP üyeliği"
     },
     "status": {
       "badge": "Durum",
@@ -607,8 +607,8 @@
     }
   },
   "site": {
-    "title": "RiceCall - sesli sohbet platformu",
-    "description": "Sesli sohbetten daha fazlası, ayrıca eğlenceli bir oyun topluluğu",
-    "keywords": "RC Voice, RiceCall, RC Voice İndirme, RC Yazılımı, Ses Yazılımı, Sesli Sohbet, Lonca Sesi, Ekip Yönetimi, Ekip Sohbeti, Zindan Sesi, Çok Kişilik Sesli Sohbet, Sesli Sohbet, Ekip Sesi, Oyun Sesi, Çevrimiçi Karaoke, Çevrimiçi Ağ Karaoke, Oyun Loncası, Çevrimiçi Eğitim, RC, RaidCall"
+    "title": "RiceCall - eğlenceli sesli sohbet platformu",
+    "description": "Yalnızca harika bir sesli sohbet aracı değil, aynı zamanda eğlenceli bir oyun topluluğu.",
+    "keywords": "RC Voice, RiceCall, RC Voice indir, RC programı, ses programı, sesli sohbet, lonca sesi, ekip yönetimi, ekip sohbeti, zindan sesi, toplu sesli sohbet, ekip sesi, oyun sesi, çevrimiçi karaoke, oyun loncası, çevrimiçi eğitim, RC, RaidCall"
   }
 }
