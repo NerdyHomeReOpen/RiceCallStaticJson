@@ -401,6 +401,7 @@
       "description": "詳細",
       "descriptionPlaceholder": "何が起きたか、どのチャンネルで、おおよそいつ頃かを記入してください",
       "screenshots": "スクリーンショット（任意）",
+      "attachments": "添付ファイル（任意）",
       "submit": "通報する",
       "submitting": "送信中…",
       "success": "通報を受け付けました。RiceCall の安全維持にご協力いただきありがとうございます。",

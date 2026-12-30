@@ -401,6 +401,7 @@
       "description": "Ayrıntılar",
       "descriptionPlaceholder": "Ne oldu, hangi kanalda ve yaklaşık ne zaman",
       "screenshots": "Ekran görüntüleri (isteğe bağlı)",
+      "attachments": "Ekler (isteğe bağlı)",
       "submit": "Şikayeti gönder",
       "submitting": "Gönderiliyor…",
       "success": "Şikayetinizi aldık. RiceCall'ı güvenli tutmaya yardımcı olduğunuz için teşekkür ederiz.",
