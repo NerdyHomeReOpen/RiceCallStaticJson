@@ -616,7 +616,7 @@
     "prefix": "我正在",
     "suffix": "樂翻天，麻吉趕快一起來玩！"
   },
-  "server-invitation-text": "我正在 <0/> 樂翻天，麻吉趕快一起來玩！",
+  "server-invitation-text": "我正在<0/>樂翻天，麻吉趕快一起來玩！",
   "server-link": "網址",
   "server-name": "群名稱",
   "server-name-placeholder": "1-32個字元組成，首尾輸入的空格無效，不能包含不雅詞彙。",
