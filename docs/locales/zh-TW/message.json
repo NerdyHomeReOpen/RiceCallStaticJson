@@ -34,7 +34,7 @@
   "block-user-from-channel-failed": "頻道封鎖失敗。",
   "block-user-from-server": "【{{target}}】被管理員【{{operator}}】封鎖。",
   "block-user-from-server-failed": "封鎖使用者失敗，請稍後再試。",
-  "blocked-by-admin-voice": "您不能排麥，管理員已經禁止排麥。",
+  "blocked-by-admin-voice": "您不能排麥，此頻道只有管理員可以拿麥發言。",
   "blocked-by-channel": "您已被該頻道封鎖，無法加入頻道。",
   "blocked-by-channel-visibility": "該頻道為會員專屬頻道，請先加入群成為會員。",
   "blocked-by-controlled-queue": "您不能說話，管理員已經控麥，只有管理員能說話。",

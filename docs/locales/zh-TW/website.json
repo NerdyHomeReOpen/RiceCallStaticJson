@@ -152,7 +152,7 @@
           },
           "verificationMail": {
             "question": "註冊後無法登入，或沒收到驗證信？",
-            "answer": "新帳號要先打開驗證信裡的連結才能登入。沒收到時請先檢查垃圾郵件，再到官方網站重新發送驗證信。"
+            "answer": "新帳號要先打開驗證信裡的連結，才能登入 App。沒收到時請先檢查垃圾郵件，再登入官方網站，在[個人檔案](/profile)按「綁定信箱」，就能重新寄送驗證信。"
           },
           "versionTooLow": {
             "question": "顯示「版本過低」怎麼辦？",
@@ -172,11 +172,11 @@
           },
           "cannotHear": {
             "question": "聽不到別人，或別人聽不到我？",
-            "answer": "打開左上角選單 → 系統設定 → 音頻音效：\n◎ 聽不到別人：確認「語音輸出設備」選對了，並確認喇叭沒有靜音。\n◎ 別人聽不到您：確認「語音輸入設備」選對了、已經按下「拿麥發言」，而且電腦允許 RiceCall 使用麥克風。"
+            "answer": "打開右上角選單 → 系統設定 → 音頻音效：\n◎ 聽不到別人：確認「語音輸出設備」選對了，並確認喇叭沒有靜音。\n◎ 別人聽不到您：確認「語音輸入設備」選對了、已經按下「拿麥發言」，而且電腦允許 RiceCall 使用麥克風。"
           },
           "voiceInterrupted": {
             "question": "聲音斷斷續續，或突然中斷？",
-            "answer": "通常是網路不穩，RiceCall 會自動重新連線。經常發生時，請改用有線網路，並關閉 VPN 再試一次。\n還是不行的話，請用桌面版左上角選單的「連線診斷」匯出報表，寫下發生的時間，一起附在[意見回饋](/feedback)裡。"
+            "answer": "通常是網路不穩，RiceCall 會自動重新連線。經常發生時，請改用有線網路，並關閉 VPN 再試一次。\n還是不行的話，請用桌面版右上角選單的「連線診斷」匯出報表，寫下發生的時間，一起附在[意見回饋](/feedback)裡。"
           },
           "cannotSpeak": {
             "question": "按了「拿麥發言」，為什麼還是不能說話？",
@@ -208,7 +208,7 @@
           },
           "reportProblem": {
             "question": "遇到問題要去哪裡回報？",
-            "answer": "打開左上角選單 → 意見反饋，或到官方網站的「[意見回饋](/feedback)」。請寫下您的版本、發生的時間和步驟，並附上截圖。\n桌面版也可以附上記錄檔 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
+            "answer": "打開右上角選單 → 意見反饋，或到官方網站的「[意見回饋](/feedback)」。請寫下您的版本、發生的時間和步驟，並附上截圖。\n桌面版也可以附上記錄檔 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
           }
         },
         "badge": "問答",

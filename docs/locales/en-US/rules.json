@@ -1,65 +1,69 @@
 {
-  "intro": "RiceCall is a place to chat, sing and make friends together. To keep it safe for everyone, please follow these rules. Accounts or groups that break them may be warned, muted, suspended or disbanded by the moderation team, depending on the case.",
+  "intro": "RiceCall is a place where everyone can chat, sing and make friends. Please follow the rules below so that everyone feels safe here. If an account or a group breaks the rules, the moderation team may give a warning, disable its voice, suspend the account or disband the group, depending on how serious the case is.",
   "sections": [
     {
       "title": "1. Respect others",
       "items": [
         "Do not insult, harass, threaten or bully other users",
-        "Do not post content that discriminates by race, gender, religion, nationality, sexual orientation or disability",
-        "Do not share other people's personal information (real name, address, phone number, photos and so on)"
+        "Do not make remarks that discriminate against race, gender, religion, nationality, sexual orientation or disability",
+        "Do not publish other people's personal data (real name, address, phone number, photos, etc.)"
       ]
     },
     {
       "title": "2. Content",
       "items": [
-        "Do not send pornographic, nude or sexually suggestive content; anything involving minors is strictly forbidden and will be reported to the authorities",
-        "Do not send gory or violent content, or content that encourages self-harm or crime",
-        "Do not spread rumours, false information or content that infringes copyright"
+        "Do not send pornographic, nude or sexually suggestive content; any such content that involves minors is strictly forbidden and will be handed over to the authorities",
+        "Do not send content that shows gore, violence or self-harm, or that encourages crime",
+        "Do not spread rumors, false information or content that infringes copyright"
       ]
     },
     {
       "title": "3. Scams and advertising",
       "items": [
-        "Do not scam others or ask for money, items, accounts or passwords",
-        "Do not send unsolicited ads, promotions, floods or repeated messages",
+        "Do not scam anyone in any way, or ask for money, valuables, accounts or passwords",
+        "Do not send advertising or promotions, flood the chat or send many repeated messages without permission",
         "Do not promote gambling, illegal trade or other unlawful activities"
       ]
     },
     {
       "title": "4. Accounts and identity",
-      "items": ["Do not impersonate staff, moderators or other users", "Do not buy, sell, rent or share accounts", "Do not use additional accounts to evade a suspension or penalty"]
+      "items": ["Do not impersonate official staff, admins or other users", "Do not sell, buy, rent out or share accounts", "Do not use several accounts to get around a suspension or a penalty"]
     },
     {
-      "title": "5. Groups and channels",
+      "title": "5. Managing groups and channels",
       "items": [
-        "Group owners and admins must moderate their groups by these rules and must not allow violations",
-        "Group names, avatars, announcements and channel names are covered by these rules too",
-        "Do not abuse moderation powers to harass or target members"
+        "Group owners and admins must manage their groups according to these rules and must not tolerate content that breaks them",
+        "These rules also apply to the group name, avatar, announcement and channel names",
+        "Do not abuse admin permissions to harass or target members"
       ]
     },
     {
-      "title": "6. Voice and streaming",
+      "title": "6. Voice and live streams",
       "items": [
-        "Do not play disruptive noise or music in voice channels",
-        "Do not record or rebroadcast other people's voice or video without consent",
-        "Streams and performances are covered by these rules too"
+        "Do not disturb others by playing annoying noise or music in voice chat",
+        "Do not record or rebroadcast other people's voice or video without their consent",
+        "These rules also apply to live streams and performances"
       ]
     },
     {
-      "title": "7. Security",
-      "items": ["Do not use cheats, bots or modified clients", "Do not attack, break into or disrupt RiceCall services", "Report vulnerabilities to us; do not exploit or share them"]
+      "title": "7. System security",
+      "items": [
+        "Do not use cheats, automated programs or modified clients",
+        "Do not attack, break into or disrupt the RiceCall services",
+        "If you find a vulnerability, report it to us. Do not exploit or spread it"
+      ]
     },
     {
       "title": "8. Reports and appeals",
       "items": [
-        "To report a violation, choose Report in the direct message window or the group settings, and attach screenshots or other evidence",
-        "Do not file false or repeated reports",
-        "To appeal a penalty, use the feedback form"
+        "If you see a violation, select \"Report\" in the direct message window or in the group settings, and attach evidence such as screenshots",
+        "Do not submit false or repeated reports",
+        "If you disagree with a penalty, you can appeal through the feedback form"
       ]
     },
     {
-      "title": "9. Changes",
-      "paragraph": "These rules may change at any time; continuing to use RiceCall means you accept the changes. Cases not listed here are decided by the moderation team under the Terms of Service."
+      "title": "9. Updates to the rules",
+      "paragraph": "These rules may be updated at any time. If you continue to use RiceCall after an update, you agree to it. The moderation team decides cases that are not listed here according to the Terms of Service."
     }
   ]
 }
