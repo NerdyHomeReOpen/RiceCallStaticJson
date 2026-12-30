@@ -148,7 +148,7 @@
         "questions": {
           "forgotPassword": {
             "question": "Şifremi unutursam ne yapmalıyım?",
-            "answer": "Giriş penceresinde \"[şifreyi unuttum](/password/forget)\" seçeneğine tıklayın ve hesabınızı girin. Şifre sıfırlama bağlantısı, hesabınıza bağlı e-posta adresine gönderilir. E-postayı göremezseniz önce spam klasörünü kontrol edin."
+            "answer": "Giriş penceresinde \"[Şifreyi unuttum](/password/forget)\" seçeneğine tıklayın ve hesabınızı girin. Şifre sıfırlama bağlantısı, hesabınıza bağlı e-posta adresine gönderilir. E-postayı göremezseniz önce spam klasörünü kontrol edin."
           },
           "verificationMail": {
             "question": "Kayıttan sonra giriş yapamıyor musunuz veya doğrulama e-postası gelmedi mi?",
@@ -180,7 +180,7 @@
           },
           "cannotSpeak": {
             "question": "\"Mikrofonu al ve konuş\" düğmesine bastım, neden hâlâ konuşamıyorum?",
-            "answer": "◎ \"Bas konuş\" kullanırken sesiniz yalnızca ayarladığınız tuşu basılı tuttuğunuzda gönderilir.\n◎ Kanal sırayla konuşma modundaysa (\"Mikrofonu al ve konuş\") sıranızın gelmesini bekleyin.\n◎ Kanal ziyaretçilerin konuşmasına izin vermiyor olabilir veya bir yönetici sesinizi yasaklamış olabilir."
+            "answer": "◎ \"Bas konuş\" kullanırken sesiniz yalnızca ayarladığınız tuşu basılı tuttuğunuzda gönderilir.\n◎ Kanal \"Sıralı konuşma\" modundaysa sıranızın gelmesini bekleyin.\n◎ Kanal ziyaretçilerin konuşmasına izin vermiyor olabilir veya bir yönetici sesinizi yasaklamış olabilir."
           },
           "joinServer": {
             "question": "Bir ses grubuna nasıl girerim?",
