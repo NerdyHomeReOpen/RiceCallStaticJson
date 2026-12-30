@@ -1,27 +1,27 @@
 {
-  "intro": "O RiceCall é um lugar para conversar, cantar e fazer amigos. Para que todos possam usá-lo com tranquilidade, siga as regras abaixo. Conforme a gravidade do caso, a equipe de moderação pode advertir, silenciar, suspender ou dissolver as contas ou os grupos que violarem as regras.",
+  "intro": "O RiceCall é um lugar para conversar, cantar e fazer amigos. Para que todos possam usar com tranquilidade, siga as regras abaixo. Se uma conta ou um grupo desrespeitar as regras, a equipe de moderação pode dar um aviso, proibir a voz, suspender a conta ou encerrar o grupo, conforme a gravidade.",
   "sections": [
     {
       "title": "1. Respeite os outros",
       "items": [
-        "Não insulte, assedie, ameace nem intimide outros usuários",
-        "Não publique conteúdo que discrimine por raça, gênero, religião, nacionalidade, orientação sexual ou deficiência",
-        "Não divulgue dados pessoais de outras pessoas (nome real, endereço, telefone, fotos etc.)"
+        "Não ofenda, assedie, ameace nem intimide outros usuários",
+        "Não faça comentários que discriminem raça, gênero, religião, nacionalidade, orientação sexual ou deficiência",
+        "Não divulgue dados pessoais de outras pessoas (nome real, endereço, telefone, fotos, etc.)"
       ]
     },
     {
       "title": "2. Conteúdo",
       "items": [
-        "Não envie conteúdo pornográfico, nudez ou insinuações sexuais; tudo o que envolver menores é estritamente proibido e será encaminhado às autoridades competentes",
-        "Não envie conteúdo sangrento, violento, de automutilação ou que incentive crimes",
-        "Não espalhe boatos, informações falsas ou conteúdo que viole os direitos autorais de outras pessoas"
+        "Não envie conteúdo pornográfico, com nudez ou insinuações sexuais; tudo o que envolver menores é totalmente proibido e será encaminhado às autoridades",
+        "Não envie conteúdo com sangue, violência ou automutilação, nem que incentive crimes",
+        "Não espalhe boatos, informações falsas ou conteúdo que viole direitos autorais"
       ]
     },
     {
-      "title": "3. Golpes e publicidade",
+      "title": "3. Golpes e propaganda",
       "items": [
-        "Não aplique golpes de nenhuma forma nem peça dinheiro, bens, contas ou senhas",
-        "Não envie sem permissão anúncios, promoções, flood ou grandes quantidades de mensagens repetidas",
+        "Não aplique golpes de nenhuma forma, nem peça dinheiro, bens, contas ou senhas",
+        "Não envie sem permissão propaganda, promoções, spam ou muitas mensagens repetidas",
         "Não divulgue jogos de azar, comércio ilegal ou outras atividades ilícitas"
       ]
     },
@@ -30,44 +30,44 @@
       "items": [
         "Não se passe pela equipe oficial, por administradores ou por outros usuários",
         "Não compre, venda, alugue nem compartilhe contas",
-        "Não use várias contas para burlar uma suspensão ou punição"
+        "Não use várias contas para fugir de uma suspensão ou punição"
       ]
     },
     {
-      "title": "5. Grupos e canais",
+      "title": "5. Gestão de grupos e canais",
       "items": [
-        "O dono e os administradores de um grupo devem administrá-lo conforme estas regras e não podem tolerar conteúdo que as viole",
-        "Estas regras também se aplicam aos nomes de grupos, avatares, anúncios e nomes de canais",
-        "Não abuse das permissões de administração para assediar ou perseguir membros"
+        "Criadores e administradores de grupos devem cuidar deles conforme estas regras e não tolerar conteúdo que as viole",
+        "Estas regras também valem para o nome, o avatar e o anúncio do grupo e para os nomes dos canais",
+        "Não abuse das permissões de administrador para assediar ou perseguir membros"
       ]
     },
     {
       "title": "6. Voz e transmissões ao vivo",
       "items": [
-        "Não reproduza nos canais de voz ruídos ou músicas que perturbem os outros",
+        "Não atrapalhe os outros com barulhos ou músicas no chat de voz",
         "Não grave nem retransmita a voz ou a imagem de outras pessoas sem consentimento",
-        "Estas regras também se aplicam às transmissões ao vivo e às apresentações"
+        "Estas regras também valem para transmissões ao vivo e apresentações"
       ]
     },
     {
       "title": "7. Segurança do sistema",
       "items": [
-        "Não use trapaças, programas automatizados nem clientes modificados",
-        "Não ataque, invada nem interfira nos serviços do RiceCall",
-        "Se descobrir uma vulnerabilidade, avise-nos; não a explore nem a divulgue"
+        "Não use trapaças, programas automáticos ou clientes modificados",
+        "Não ataque, invada nem atrapalhe os serviços do RiceCall",
+        "Se encontrar uma falha de segurança, avise a equipe oficial; não a explore nem a divulgue"
       ]
     },
     {
       "title": "8. Denúncias e recursos",
       "items": [
-        "Se encontrar uma violação, escolha “Denunciar” na janela de mensagens privadas ou nas configurações do grupo e anexe capturas de tela ou outras provas",
-        "Não faça denúncias mal-intencionadas nem repetidas",
-        "Se discordar de uma punição, você pode recorrer pelo formulário de feedback"
+        "Se vir uma violação, escolha \"Denunciar\" na janela de mensagens diretas ou nas configurações do grupo e anexe provas, como capturas de tela",
+        "Não faça denúncias falsas ou repetidas",
+        "Se não concordar com uma punição, você pode recorrer pelo formulário de feedback"
       ]
     },
     {
       "title": "9. Atualização das regras",
-      "paragraph": "Estas regras podem ser atualizadas a qualquer momento; continuar usando o RiceCall após uma atualização significa aceitá-la. Nos casos não previstos aqui, a equipe de moderação decidirá com base nos Termos de Serviço."
+      "paragraph": "Estas regras podem ser atualizadas a qualquer momento. Se você continuar usando o RiceCall depois disso, concorda com elas. Nos casos que não estão aqui, a equipe de moderação decide conforme os Termos de serviço."
     }
   ]
 }

@@ -1,74 +1,77 @@
 {
-  "intro": "Estes Termos de Serviço regem seu acesso e uso do RiceCall.",
+  "intro": "Estes Termos de serviço regulam seu uso do RiceCall.",
   "sections": [
     {
       "title": "1. Aceitação e alterações",
-      "items": ["Instalar, entrar ou usar o serviço significa que você aceita estes Termos", "Podemos atualizar estes Termos; alterações materiais serão notificadas"]
+      "items": ["Ao instalar o serviço, entrar nele ou usá-lo, você concorda com estes termos", "Estes termos podem ser atualizados; mudanças importantes serão avisadas de forma adequada"]
     },
     {
-      "title": "2. Serviço",
-      "items": ["Voz em tempo real, mensagens de voz, comunidades e recursos relacionados", "Recursos podem ser adicionados/alterados/suspensos por necessidades operacionais ou de segurança"]
+      "title": "2. O serviço",
+      "items": ["Recursos como voz em tempo real, mensagens de voz e comunidade", "Podemos adicionar, ajustar ou suspender recursos por motivos operacionais ou de segurança"]
     },
     {
       "title": "3. Conta e segurança",
-      "items": ["Forneça informações precisas e mantenha suas credenciais confidenciais", "Avise-nos sobre uso não autorizado; você é responsável por má gestão"]
+      "items": ["Informe dados corretos e guarde bem suas credenciais", "Avise imediatamente sobre qualquer uso não autorizado; você é responsável por seus próprios descuidos"]
     },
     {
-      "title": "4. Uso aceitável",
+      "title": "4. Regras de uso",
       "items": [
-        "Proibido conteúdo ilegal/infrator (assédio, fraude, ódio, abuso sexual/infantil)",
-        "Proibido malware, ataques, acesso não autorizado ou interrupções",
-        "Proibido scraping/coleta ou distribuição não autorizada de dados de terceiros",
-        "Proibida a personificação, spam ou anúncios não autorizados"
+        "Não publique conteúdo ilegal ou que viole direitos (assédio, fraude, ódio, conteúdo sexual ou impróprio envolvendo menores, etc.)",
+        "Não espalhe programas maliciosos, não ataque, não acesse sem autorização e não danifique o serviço",
+        "Não colete nem divulgue dados de outras pessoas sem permissão",
+        "Não se passe por outras pessoas nem envie spam ou propaganda não autorizada"
       ]
     },
     {
-      "title": "5. Termos específicos de voz",
+      "title": "5. Condições especiais do serviço de voz",
       "items": [
-        "Chamadas usam criptografia em trânsito; conteúdo não é armazenado por padrão",
-        "Gravações/mensagens são armazenadas enquanto mantidas",
-        "A transcrição requer consentimento expresso e pode usar processadores confiáveis",
-        "Métricas de qualidade podem ser coletadas para diagnóstico"
+        "As chamadas são criptografadas na transmissão e, por padrão, o conteúdo não é armazenado",
+        "Gravações e mensagens de voz são guardadas durante o período de retenção",
+        "A transcrição precisa ser ativada de forma explícita e pode depender de parceiros de confiança",
+        "Podemos coletar métricas de qualidade para diagnóstico"
       ]
     },
     {
-      "title": "6. Pagamentos e assinaturas (se houver)",
-      "items": ["Taxas do plano e regras de renovação são exibidas na compra", "As taxas não são reembolsáveis, salvo exigência legal"]
+      "title": "6. Pagamentos e assinaturas (se aplicável)",
+      "items": ["Os preços e as regras de renovação são os da página de compra", "Os pagamentos não são reembolsados, exceto quando a lei exigir"]
     },
     {
       "title": "7. Conteúdo do usuário e licença",
-      "items": ["Você é responsável pelo seu conteúdo", "Você nos concede uma licença não exclusiva, mundial e revogável para operar o serviço (backup, transmissão, exibição)"]
+      "items": [
+        "Você é responsável pelo conteúdo que envia",
+        "Você nos autoriza a fazer cópias de segurança, transmitir e exibir seu conteúdo na medida necessária para oferecer o serviço (não exclusiva, mundial, revogável)"
+      ]
     },
     {
-      "title": "8. Direitos de PI",
-      "paragraph": "Software, logotipos e design são de propriedade da RiceCall ou de seus licenciadores."
+      "title": "8. Propriedade intelectual",
+      "paragraph": "Os direitos sobre o software, os logotipos, o design e outras partes do serviço pertencem ao RiceCall ou aos seus titulares."
     },
     {
       "title": "9. Serviços de terceiros",
-      "paragraph": "Serviços de terceiros são regidos por seus próprios termos/políticas."
+      "paragraph": "Os serviços de terceiros seguem seus próprios termos e políticas."
     },
     {
-      "title": "10. Isenção de responsabilidade",
-      "paragraph": "O serviço é fornecido no estado em que se encontra e conforme disponibilidade; sem garantias."
+      "title": "10. Isenção de garantias",
+      "paragraph": "O serviço é oferecido como está e conforme a disponibilidade. Não garantimos que ele sirva para um fim específico, não seja interrompido ou não tenha erros."
     },
     {
       "title": "11. Limitação de responsabilidade",
-      "paragraph": "Sem responsabilidade por danos indiretos/especiais; danos diretos limitados conforme especificado ou por um teto nominal para serviços gratuitos."
+      "paragraph": "Na máxima extensão permitida por lei, não respondemos por danos indiretos ou especiais; os danos diretos se limitam ao valor definido no seu plano ou, no serviço gratuito, a um valor simbólico."
     },
     {
-      "title": "12. Suspensão/encerramento",
-      "paragraph": "Podemos suspender/encerrar por violações ou riscos."
+      "title": "12. Encerramento e suspensão",
+      "paragraph": "Se você violar os termos ou colocar em risco a segurança ou os direitos de outras pessoas, podemos suspender ou encerrar seu acesso."
     },
     {
-      "title": "13. Lei aplicável",
-      "paragraph": "Veja o adendo local para sua jurisdição, se aplicável."
+      "title": "13. Lei aplicável e foro",
+      "paragraph": "Valem as leis e os tribunais do lugar onde você mora; veja o anexo local (se aplicável)."
     },
     {
-      "title": "14. Alterações",
-      "paragraph": "Atualizações podem ocorrer; o uso contínuo significa aceitação."
+      "title": "14. Atualização dos termos",
+      "paragraph": "Estes termos podem ser atualizados; se você continuar usando o serviço, concorda com a atualização."
     },
     {
-      "title": "15. Contato",
+      "title": "15. Fale conosco",
       "paragraph": "support@ricecall.com"
     }
   ]
