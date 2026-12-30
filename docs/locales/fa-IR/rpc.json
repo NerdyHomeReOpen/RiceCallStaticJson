@@ -1,12 +1,12 @@
 {
-  "chat-with-members": "چت با {{0}} عضو",
-  "friend-page": "لیست دوستان",
-  "home-page": "صفحه اصلی",
-  "join-discord-server": "پیوستن به سرور دیسکورد",
+  "chat-with-members": "در گفتگو با {{0}} عضو",
+  "friend-page": "فهرست دوستان",
+  "home-page": "خانه",
+  "join-discord-server": "به سرور Discord ما بپیوندید",
   "login-page": "صفحه ورود",
-  "server-page": "صفحه سرور",
-  "un-login": "وارد نشده‌اید",
+  "server-page": "گفتگوی گروه صوتی",
+  "un-login": "وارد نشده",
   "user": "کاربر: {{0}}",
-  "viewing-friend-page": "مرور لیست دوستان",
-  "viewing-home-page": "مشاهده صفحه اصلی"
+  "viewing-friend-page": "در حال دیدن فهرست دوستان",
+  "viewing-home-page": "در حال دیدن صفحه خانه"
 }
