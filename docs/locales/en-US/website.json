@@ -406,8 +406,8 @@
       "passwordMaxLength": "The password can have at most 20 characters",
       "passwordInvalidFormat": "The password can only contain letters, numbers and special characters",
       "usernameInvalidFormat": "The nickname can only contain Chinese characters, letters and numbers",
-      "usernameMinLength": "The username must have at least 4 characters",
-      "usernameMaxLength": "The username can have at most 16 characters",
+      "usernameMinLength": "The nickname must have at least 1 character",
+      "usernameMaxLength": "The nickname can have at most 32 characters",
       "usernameRequired": "Enter a nickname"
     },
     "join": {

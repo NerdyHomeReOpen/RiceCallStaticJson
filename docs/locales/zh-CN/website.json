@@ -10,11 +10,11 @@
     "closePopup": "关闭弹窗",
     "upload": {
       "choose": "点击选择文件",
-      "limit": "最多 {count} 个，每个不超过 {size} MB",
+      "limit": "最多 {count} 个，每个 {size} MB 以内",
       "remove": "移除文件",
-      "tooMany": "最多只能添加 {count} 个文件",
-      "tooLarge": "每个文件不能超过 {size} MB",
-      "invalidType": "不支持该文件格式"
+      "tooMany": "最多只能附上 {count} 个文件",
+      "tooLarge": "每个文件须在 {size} MB 以内",
+      "invalidType": "不支持这种文件格式"
     },
     "ok": "确定",
     "close": "关闭",
@@ -72,11 +72,11 @@
           },
           "voiceChat": {
             "title": "语音聊天",
-            "desc": "降噪、回音消除、自动增益，清晰传声"
+            "desc": "降噪、回声消除、自动增益，清晰传声"
           },
           "screenShare": {
-            "title": "分享画面（即将推出）",
-            "desc": "支持窗口/整个屏幕分享，720p/1080p"
+            "title": "共享屏幕（即将推出）",
+            "desc": "支持共享窗口/整个屏幕，720p/1080p"
           },
           "roomPerms": {
             "title": "房间与权限管理",
@@ -88,7 +88,7 @@
           },
           "lightweight": {
             "title": "轻量高性能",
-            "desc": "低 CPU 与内存占用，游戏中也流畅"
+            "desc": "CPU 与内存占用低，游戏中也流畅"
           }
         },
         "badge": "功能"
@@ -109,53 +109,53 @@
         "items": {
           "q1": {
             "question": "如何增加个人的经验值？",
-            "answer": "个人的经验值是根据在线时长来计算的。\n登录 RC 后，每在线一个小时增加一个积分，每天增加的积分最高上限为 24，\n不足一小时的部分会累积到下一次的计算。\n系统每天更新一次积分，时间为每日的上午 8 时。\n如遇突发情况导致在当日的 8 时积分未更新，未加的积分会累积到第二天的更新。"
+            "answer": "个人的经验值是根据在线时长来计算的。\n登录 RC 后，每在线一个小时增加一个积分，每天最多增加 24 个积分，\n不足一小时的部分会累积到下一次计算。\n系统每天更新一次积分，时间为每天上午 8 点。\n如果遇到突发情况，导致当天 8 点积分没有更新，未加的积分会在第二天更新时补上。"
           },
           "q2": {
             "question": "听不到别人讲话 / 别人听不到我讲话？",
-            "answer": "若您听不到别人讲话，请依序检查：\n\n◎ 先确认耳麦是否插好，且可正常使用（可用 RC 的语音检测功能测试）。\n  位置：窗口左上方 RC 语音 → 系统设置 → 音频音效 → 语音设备调节设定\n\n◎ 检查选择的设备是否正确：\n  ◆ 听不到声音：请在 RC 语音 → 系统设置 → 音频音效，调整输出设备\n  ◆ 别人听不到您：请在同页面调整输入设备",
+            "answer": "如果您听不到别人讲话，请依次检查：\n\n◎ 先确认耳麦是否插好，且可以正常使用（可用 RC 的语音检测功能测试）。\n  位置：窗口右上方菜单 → 系统设置 → 音频音效 → 语音设备设置\n\n◎ 检查选择的设备是否正确：\n  ◆ 听不到声音：请在系统设置 → 音频音效，调整输出设备\n  ◆ 别人听不到您：请在同一页面调整输入设备",
             "image": "/img/faqs/1.png"
           },
           "q3": {
             "question": "这里是原本的RC语音官方吗？",
-            "answer": "不是，我们是一群由热忱组成的团队，跟原官方无任何关系。"
+            "answer": "不是，我们是一群充满热情的人组成的团队，与原官方没有任何关系。"
           },
           "q4": {
             "question": "为什么没有语音群？",
-            "answer": "目前没有推荐语音群，无聊没事可以去 10 或 2000000 逛逛喔。"
+            "answer": "目前没有推荐语音群，闲来无事可以去 10 或 2000000 逛逛。"
           },
           "q5": {
-            "question": "怎么样获得 VIP？",
-            "answer": "目前未开放购买，将会在正式版开放时提供渠道。"
+            "question": "怎么获得 VIP？",
+            "answer": "目前未开放购买，正式版开放时会提供购买渠道。"
           },
           "q6": {
-            "question": "我要多久才能升一次等级？",
+            "question": "我要多久才能升一级？",
             "answer": "请在 [这里](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) 查看。"
           },
           "q7": {
-            "question": "登录后转圈圈怎么办？",
-            "answer": "退出登录后重新登录，若频繁触发请至 Discord 群「问题及建议」回报。"
+            "question": "登录后一直转圈怎么办？",
+            "answer": "请退出登录后重新登录，如果经常出现，请到 Discord 群“问题及建议”反馈。"
           },
           "q8": {
             "question": "弹出错误窗口怎么办？",
-            "answer": "请截图并附上触发方式至 Discord 群「问题及建议」回报。"
+            "answer": "请截图并附上触发方式，到 Discord 群“问题及建议”反馈。"
           },
           "q9": {
             "question": "我无法登录怎么办？",
-            "answer": "请先确定自己下载的是最新版本，对照版本号，若持续发生请至 Discord 群「问题及建议」回报。"
+            "answer": "请先确认自己下载的是最新版本（对照版本号），如果问题持续，请到 Discord 群“问题及建议”反馈。"
           }
         },
         "questions": {
           "forgotPassword": {
             "question": "忘记密码怎么办？",
-            "answer": "在登录窗口点击「[忘记密码](/password/forget)」，输入您的账号，重置密码的链接会发送到您绑定的邮箱。没看到邮件时，请先检查垃圾邮件。"
+            "answer": "在登录窗口点击“[忘记密码](/password/forget)”，输入您的账号，重置密码的链接会发送到您绑定的邮箱。没看到邮件时，请先检查垃圾邮件。"
           },
           "verificationMail": {
             "question": "注册后无法登录，或没收到验证邮件？",
-            "answer": "新账号要先打开验证邮件里的链接才能登录。没收到时请先检查垃圾邮件，再到官方网站重新发送验证邮件。"
+            "answer": "新账号要先打开验证邮件里的链接，才能登录 App。没收到时请先检查垃圾邮件，再登录官方网站，在[个人资料](/profile)点击“绑定邮箱”，就能重新发送验证邮件。"
           },
           "versionTooLow": {
-            "question": "显示「版本过低」怎么办？",
+            "question": "显示“版本过低”怎么办？",
             "answer": "桌面版请到官方网站首页下载最新版安装，账号和设置都会保留。网页版刷新页面就会更新。"
           },
           "signedOutSuddenly": {
@@ -172,15 +172,15 @@
           },
           "cannotHear": {
             "question": "听不到别人，或别人听不到我？",
-            "answer": "打开左上角菜单 → 系统设置 → 音频音效：\n◎ 听不到别人：确认「语音输出设备」选对了，并确认喇叭没有静音。\n◎ 别人听不到您：确认「语音输入设备」选对了、已经按下「拿麦发言」，而且电脑允许 RiceCall 使用麦克风。"
+            "answer": "打开右上角菜单 → 系统设置 → 音频音效：\n◎ 听不到别人：确认“语音输出设备”选对了，并确认扬声器没有静音。\n◎ 别人听不到您：确认“语音输入设备”选对了、已经按下“拿麦发言”，而且电脑允许 RiceCall 使用麦克风。"
           },
           "voiceInterrupted": {
             "question": "声音断断续续，或突然中断？",
-            "answer": "通常是网络不稳，RiceCall 会自动重新连接。经常发生时，请改用有线网络，并关闭 VPN 再试一次。\n还是不行的话，请用桌面版左上角菜单的「网络诊断」导出报表，写下发生的时间，一起附在[意见反馈](/feedback)里。"
+            "answer": "通常是网络不稳定，RiceCall 会自动重新连接。经常发生时，请改用有线网络，并关闭 VPN 再试一次。\n还是不行的话，请用桌面版右上角菜单的“网络诊断”导出报表，写下发生的时间，一起附在[意见反馈](/feedback)里。"
           },
           "cannotSpeak": {
-            "question": "按了「拿麦发言」，为什么还是不能说话？",
-            "answer": "◎ 使用「按键说话」时，要按住设置的按键才会送出声音。\n◎ 频道是「排麦发言」时，要等轮到您。\n◎ 频道可能不开放游客发言，或管理员禁止了您的语音。"
+            "question": "按了“拿麦发言”，为什么还是不能说话？",
+            "answer": "◎ 使用“按键说话”时，要按住设置的按键才会发送声音。\n◎ 频道是“排麦发言”时，要等轮到您。\n◎ 频道可能不开放游客发言，或管理员禁止了您的语音。"
           },
           "joinServer": {
             "question": "怎么加入语音群？",
@@ -200,7 +200,7 @@
           },
           "vip": {
             "question": "怎么获得 VIP？",
-            "answer": "VIP 还没有开放，开放时会在公告说明。"
+            "answer": "VIP 还没有开放，开放时会在公告中说明。"
           },
           "officialTeam": {
             "question": "这是原来的 RC 语音官方吗？",
@@ -208,7 +208,7 @@
           },
           "reportProblem": {
             "question": "遇到问题要去哪里反馈？",
-            "answer": "打开左上角菜单 → 意见反馈，或到官方网站的「[意见反馈](/feedback)」。请写下您的版本、发生的时间和步骤，并附上截图。\n桌面版也可以附上日志文件 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
+            "answer": "打开右上角菜单 → 意见反馈，或到官方网站的“[意见反馈](/feedback)”。请写下您的版本、发生的时间和步骤，并附上截图。\n桌面版也可以附上日志文件 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\\\RiceCall\\\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
           }
         },
         "badge": "问答",
@@ -231,16 +231,16 @@
     },
     "contact": {
       "title": "联系我们",
-      "empty": "暂无资讯",
+      "empty": "暂无信息",
       "jobs": {
         "CEO": "首席执行官",
         "CTO": "首席技术官",
         "COO-taiwan": "台湾首席运营官",
-        "COO-russia": "COO-俄罗斯",
-        "COO-brazil": "COO-巴西",
-        "COO-iran": "伊朗营运长",
-        "COO-turkey": "土耳其营运长",
-        "COO-spain": "西班牙营运长",
+        "COO-russia": "俄罗斯首席运营官",
+        "COO-brazil": "巴西首席运营官",
+        "COO-iran": "伊朗首席运营官",
+        "COO-turkey": "土耳其首席运营官",
+        "COO-spain": "西班牙首席运营官",
         "customer-service": "客服",
         "developer": "开发",
         "machine-network": "机器网络",
@@ -261,7 +261,7 @@
       "badge": "使用条款"
     },
     "register": {
-      "title": "注册",
+      "title": "创建账号",
       "subtitle": "填写以下信息以开始使用 RiceCall。",
       "fields": {
         "username": "昵称",
@@ -281,7 +281,7 @@
     "login": {
       "backHome": "返回首页",
       "title": "登录",
-      "subtitle": "请输入你的资料以继续。",
+      "subtitle": "请输入您的信息以继续。",
       "fields": {
         "account": "账号",
         "password": "密码"
@@ -294,7 +294,7 @@
       }
     },
     "profile": {
-      "title": "个人档案",
+      "title": "个人资料",
       "level": "等级",
       "badgesTitle": "徽章墙",
       "serversTitle": "语音群",
@@ -308,8 +308,8 @@
       "editClose": "关闭编辑",
       "cancel": "取消",
       "save": "保存",
-      "empty": "没有数据",
-      "noData": "无数据",
+      "empty": "没有内容",
+      "noData": "暂无数据",
       "clickChangeAvatar": "点击更换头像",
       "badgeShowTime": "展示至:",
       "permanent": "永久",
@@ -327,12 +327,12 @@
       "email": "邮箱",
       "permission": "权限",
       "uploadCancel": "取消",
-      "uploadApplyNoCrop": "不裁切直接应用",
+      "uploadApplyNoCrop": "不裁剪直接应用",
       "uploading": "上传中...",
       "uploadApply": "应用",
       "uploadFailed": "上传失败",
-      "emailTitle": "电子邮箱",
-      "newEmailTitle": "新电子邮箱",
+      "emailTitle": "邮箱",
+      "newEmailTitle": "新邮箱",
       "emailNotBound": "尚未绑定邮箱",
       "emailBound": "已绑定邮箱",
       "emailAction": "绑定/修改邮箱",
@@ -347,7 +347,7 @@
       "emailSendLink": "发送验证链接",
       "emailSendingLink": "发送中...",
       "emailOld": "原邮箱",
-      "emailOldPlaceholder": "请输入目前已绑定的邮箱",
+      "emailOldPlaceholder": "请输入当前绑定的邮箱",
       "emailOldMismatch": "原邮箱不正确",
       "emailVerifyTitle": "验证邮箱",
       "emailBindTitle": "绑定邮箱",
@@ -370,7 +370,7 @@
       "cropZoom": "缩放",
       "emailVerifyBadge": "邮箱验证",
       "emailBindBadge": "邮箱绑定",
-      "emailChangeBadge": "邮箱变更"
+      "emailChangeBadge": "邮箱更改"
     },
     "forget": {
       "forgetTitle": "忘记密码",
@@ -400,39 +400,39 @@
       "accountRequired": "账号不能为空",
       "accountMinLength": "账号长度至少 4 位",
       "accountMaxLength": "账号长度最多 16 位",
-      "accountInvalidFormat": "账号只能包含英文、数字、下划线与点号",
+      "accountInvalidFormat": "账号只能包含英文字母、数字、下划线与点号",
       "passwordRequired": "密码不能为空",
       "passwordMinLength": "密码长度至少 8 位",
       "passwordMaxLength": "密码长度最多 20 位",
       "passwordInvalidFormat": "密码只能包含英文、数字、特殊符号",
       "usernameInvalidFormat": "昵称只能包含中文、英文、数字",
-      "usernameMinLength": "用户名长度至少 4 位",
-      "usernameMaxLength": "用户名长度最多 16 位",
+      "usernameMinLength": "昵称长度至少 1 位",
+      "usernameMaxLength": "昵称长度最多 32 位",
       "usernameRequired": "请输入昵称"
     },
     "join": {
       "joinTitle": "进入语音群",
-      "readyingOpen": "准备开启RiceCall...",
-      "invalidSid": "无效的sid",
-      "opening": "正在开启 RiceCall...",
+      "readyingOpen": "准备打开 RiceCall...",
+      "invalidSid": "无效的群 ID",
+      "opening": "正在打开 RiceCall...",
       "warning": "如果未自动跳转，请确认是否已安装 RiceCall",
       "tryConnect": "尝试连接至语音群 ID：",
-      "retryOpen": "重新尝试开启RiceCall",
-      "loading": "正在开启...",
+      "retryOpen": "重新尝试打开 RiceCall",
+      "loading": "正在打开...",
       "unsupported": "您的平台目前不受支持",
       "badge": "加入语音群"
     },
     "notFound": {
       "badge": "找不到页面",
       "title": "找不到这个页面",
-      "description": "您要访问的页面不存在、已被删除，或网址输入有误。",
+      "description": "您要浏览的页面不存在、已被移除，或是网址输入有误。",
       "hint": "请检查网址，或返回首页重新开始。",
       "backHome": "返回首页"
     },
     "error": {
       "badge": "发生错误",
       "title": "这个页面暂时无法显示",
-      "description": "加载页面时出现了问题，这不是您的操作造成的。",
+      "description": "加载页面时发生了问题，这不是您的操作造成的。",
       "hint": "请稍后刷新，或返回首页重新开始。",
       "backHome": "返回首页"
     },
@@ -444,7 +444,7 @@
     "report": {
       "badge": "违规举报",
       "title": "举报",
-      "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人信息保密。",
+      "subtitle": "发现违反平台规范的用户或群，请告诉我们。管理团队会尽快处理，并对举报人保密。",
       "loginRequired": "请先登录再举报。",
       "login": "前往登录",
       "targetType": "举报对象",
@@ -453,7 +453,7 @@
       "targetId": "对象 ID",
       "targetIdPlaceholder": "用户或群的 ID",
       "targetName": "名称",
-      "targetNotFound": "找不到该对象，请确认 ID",
+      "targetNotFound": "找不到这个对象，请确认 ID",
       "reason": "原因",
       "reasons": {
         "harassment": "辱骂或骚扰",
@@ -470,8 +470,8 @@
       "attachments": "附件（选填）",
       "submit": "提交举报",
       "submitting": "提交中…",
-      "success": "已收到你的举报，感谢你协助维护 RiceCall。",
-      "submitAnother": "继续举报",
+      "success": "已收到您的举报，感谢协助维护 RiceCall。",
+      "submitAnother": "再提交一条举报",
       "requiredField": "请填写“{field}”",
       "submitError": "提交失败，请稍后再试",
       "rulesLink": "查看平台规范"
@@ -485,17 +485,17 @@
       "version": "您当前使用的版本",
       "versionPlaceholder": "例如：RiceCall 0.X.X、网页版",
       "content": "反馈内容",
-      "contentPlaceholder": "请描述你的建议或遇到的问题",
+      "contentPlaceholder": "请描述您的建议或遇到的问题",
       "attachments": "附件（选填）",
-      "contactConsent": "你是否愿意让我们联系你？",
-      "contactYes": "愿意",
+      "contactConsent": "您是否接受我们联系您？",
+      "contactYes": "接受",
       "contactNo": "不需要",
       "contact": "联系方式",
       "contactPlaceholder": "例如：RiceCall ID、Discord",
       "submit": "提交",
       "submitting": "提交中…",
-      "successTitle": "感谢你的反馈！",
-      "successMessage": "我们已收到你的反馈，会尽快处理。",
+      "successTitle": "感谢您的反馈！",
+      "successMessage": "我们已收到您的反馈，会尽快处理。",
       "submitAnother": "再提交一条",
       "submitError": "提交失败，请稍后再试",
       "requiredField": "请填写“{field}”"
@@ -526,7 +526,7 @@
         "items": {
           "q1": {
             "question": "什么是 RC语音 VIP 会员？",
-            "answer": "RC语音 VIP 会员是 RC语音平台提供给用户的增值服务，在享受 RC语音平台一般免费服务的同时，通过付费获得更好的付费体验，并享有免费特权以外的更多增值特权。"
+            "answer": "RC语音 VIP 会员是 RC语音平台提供给用户的增值服务。在享受 RC语音平台一般免费服务的同时，您可以通过付费获得更好的体验，并享有免费特权以外的更多增值特权。"
           },
           "q2": {
             "question": "VIP 会员拥有什么特权？",
@@ -534,15 +534,15 @@
           },
           "q3": {
             "question": "成为 VIP 会员后，什么时候能享受到特权？",
-            "answer": "VIP 会员从开通那一刻起特权生效。包月以 30 天计算，以此类推，三个月、半年和一年也是按照每个月 30 天计算。若在 VIP 会员到期时未续费，VIP 会员特权将于第二天失效。"
+            "answer": "VIP 会员从开通那一刻起特权生效。包月按 30 天计算，以此类推，三个月、半年和一年也按每个月 30 天计算。如果 VIP 会员到期时未续费，VIP 会员特权将于次日失效。"
           },
           "q5": {
             "question": "VIP 会员未过期，继续开通 VIP 会员会怎么样？",
-            "answer": "如果您的 VIP 会员未过期，您只能开通原有等级或更高等级的 VIP，而不能开通较低等级的 VIP，开通的时间将会累加到您的到期时间。"
+            "answer": "如果您的 VIP 会员未过期，您只能开通原有等级或更高等级的 VIP，不能开通较低等级的 VIP，开通的时间会累加到您的到期时间。"
           },
           "q6": {
-            "question": "开通 VIP 会员后未续费，好友人数上限将怎么计算？",
-            "answer": "如果您的会员特权过期，好友人数上限将会变回默认的 500 人，您不能再添加好友，但您现有的好友不会被移除。若需要添加好友，必须先将好友人数降低到 500 人以下。"
+            "question": "开通 VIP 会员后未续费，好友人数上限怎么计算？",
+            "answer": "如果您的会员特权过期，好友人数上限将恢复为默认的 500 人，您不能再添加好友，但现有的好友不会被移除。如果需要添加好友，必须先将好友人数降到 500 人以下。"
           }
         },
         "title": "常见问题"
@@ -561,7 +561,7 @@
           "vipGrowth": "VIP成长值"
         },
         "points": "V点",
-        "subtitle": "成长值越高，VIP等级越高，特权就越多！",
+        "subtitle": "成长值越高，VIP等级越高，特权就越高！",
         "title": "VIP成长体系"
       },
       "privileges": {
@@ -588,14 +588,14 @@
           "vip5": "4倍"
         },
         "tableHeader": "特权",
-        "title": "会员特权一览",
+        "title": "会员特权",
         "unlimited": "无上限",
         "voiceGroupExtra": {
           "vip4": "多建8个语音群",
           "vip5": "多建10个语音群"
         }
       },
-      "subtitle": "开通付费会员，获得更好的使用体验，享受更多增值特权",
+      "subtitle": "通过付费获得更好的体验，享有更多增值特权",
       "title": "VIP 会员系统"
     },
     "status": {
@@ -606,6 +606,6 @@
   "site": {
     "title": "RiceCall - 有趣的语音聊天平台",
     "description": "不仅仅是一个优秀的语音工具，还是一个有趣的游戏社区。",
-    "keywords": "RC语音,RiceCall,RC官网下载,RC软件,语音软件,语音聊天,公会语音,团队管理,团队聊天,副本语音,多人语聊,语音聊天,团队语音,游戏语音,在线K歌,网络K歌,游戏公会,网路教育"
+    "keywords": "RC语音,RiceCall,RC官网下载,RC软件,语音软件,语音聊天,公会语音,团队管理,团队聊天,副本语音,多人语聊,语音聊天,团队语音,游戏语音,在线K歌,网络K歌,游戏公会,网络教育"
   }
 }
