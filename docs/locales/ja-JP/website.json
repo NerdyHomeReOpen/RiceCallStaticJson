@@ -312,6 +312,7 @@
       "noData": "データなし",
       "clickChangeAvatar": "クリックしてアイコンを変更",
       "badgeShowTime": "表示期限:",
+      "badgeShownUntil": "{date} まで表示",
       "permanent": "無期限",
       "close": "閉じる",
       "displayName": "表示名",
@@ -417,6 +418,7 @@
       "opening": "RiceCall を開いています...",
       "warning": "自動的に切り替わらない場合は、RiceCall がインストールされているか確認してください",
       "tryConnect": "接続先のボイスグループ ID：",
+      "connectingTo": "ID {id} のボイスグループに接続しています",
       "retryOpen": "もう一度 RiceCall を開く",
       "loading": "起動中...",
       "unsupported": "お使いの環境にはまだ対応していません",
@@ -561,6 +563,7 @@
           "vipGrowth": "VIP 成長値"
         },
         "points": "V ポイント",
+        "pointsValue": "{count} V ポイント",
         "subtitle": "成長値が高いほど VIP レベルが上がり、特典も増えます！",
         "title": "VIP の成長の仕組み"
       },

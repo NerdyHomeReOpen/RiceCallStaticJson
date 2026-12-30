@@ -7,7 +7,10 @@ const DOCS_DIR = join(import.meta.dirname, '..', 'docs');
 const LOCALES_DIR = join(DOCS_DIR, 'locales');
 const SOURCE_LOCALE = 'zh-TW';
 const LOCALES = ['en-US', 'es-ES', 'fa-IR', 'ja-JP', 'pt-BR', 'ru-RU', 'tr-TR', 'zh-CN', 'zh-TW'];
-const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}/g;
+
+// <0/> stands for a part of the screen, <0>text</0> for a link or a colored text.
+const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}|<\/?\d+\/?>/g;
+
 const FINAL_COLON = /[:：]\s*$/;
 
 function getJsonFiles(dir) {
@@ -38,7 +41,7 @@ function getEntries(value, path = []) {
 }
 
 function getPlaceholders(text) {
-  return [...new Set(text.match(PLACEHOLDER) ?? [])].sort();
+  return (text.match(PLACEHOLDER) ?? []).sort();
 }
 
 function getDifferences(label, actual, expected) {
@@ -108,7 +111,7 @@ test('no string under docs/ is empty', () => {
   assert.deepEqual(failures, []);
 });
 
-test('every translation uses the same placeholders as zh-TW', () => {
+test('every translation uses the same placeholders and tags as zh-TW, as many times', () => {
   const failures = [];
 
   for (const file of getLocaleFiles(SOURCE_LOCALE)) {

@@ -312,6 +312,7 @@
       "noData": "暂无数据",
       "clickChangeAvatar": "点击更换头像",
       "badgeShowTime": "展示至:",
+      "badgeShownUntil": "展示至 {date}",
       "permanent": "永久",
       "close": "关闭",
       "displayName": "显示名称",
@@ -417,6 +418,7 @@
       "opening": "正在打开 RiceCall...",
       "warning": "如果未自动跳转，请确认是否已安装 RiceCall",
       "tryConnect": "尝试连接至语音群 ID：",
+      "connectingTo": "尝试连接至语音群 ID：{id}",
       "retryOpen": "重新尝试打开 RiceCall",
       "loading": "正在打开...",
       "unsupported": "您的平台目前不受支持",
@@ -561,6 +563,7 @@
           "vipGrowth": "VIP成长值"
         },
         "points": "V点",
+        "pointsValue": "{count} V点",
         "subtitle": "成长值越高，VIP等级越高，特权就越高！",
         "title": "VIP成长体系"
       },

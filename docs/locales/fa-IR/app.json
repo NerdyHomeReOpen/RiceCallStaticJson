@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "زمان انتظار برای اجازه ارسال پیام متنی به مهمانان",
   "has-new-message": "{{0}} سپس پیام جدید",
   "help-center": "مرکز راهنما",
+  "hidden-favorite-servers": "این کاربر گروه‌های موردعلاقه‌اش را\nعمومی نکرده است",
+  "hidden-joined-servers": "این کاربر گروه‌های خود را\nعمومی نکرده است",
+  "hidden-recent-servers": "این کاربر بازدیدهای اخیرش را\nعمومی نکرده است",
   "hide-online-to-friend": "وضعیت آنلاین خود را از دوستان پنهان کنید",
   "home": "خانه",
   "hot-key-decrease-volume-label": "کم کردن صدا",
@@ -384,6 +387,7 @@
     "link": "درخواست عضویت",
     "suffix": " دهید."
   },
+  "members-only-server-apply-label": "برای ورود، لطفاً <0>درخواست عضویت</0> بدهید.",
   "members-only-server-description": "طبق تنظیمات مدیر این گروه، فقط اعضا می‌توانند وارد شوند.",
   "message-history": "تاریخچه پیام",
   "message-history-setting": "تاریخچه پیام ها",
@@ -473,6 +477,7 @@
   "official-server": "گروه صوتی رسمی",
   "official-servers": "گروه صوتی رسمی",
   "official-title": "من هستم",
+  "official-user": "من <0>کارمند رسمی RC Voice</0> هستم",
   "official-verified-server": "سرور رسمی",
   "official-website": "وبسایت رسمی",
   "online": "آنلاین",
@@ -611,6 +616,7 @@
     "prefix": "الان در ",
     "suffix": " خیلی خوش می‌گذرد، بیا بپیوند! "
   },
+  "server-invitation-text": "در <0/> خیلی خوش می‌گذرد. تو هم بیا!",
   "server-link": "پیوند گروه صوتی",
   "server-name": "نام سرور",
   "server-name-placeholder": "۱ تا ۳۲ کاراکتر، فاصله‌های ابتدا و انتها نادیده گرفته می‌شوند، نمی‌تواند حاوی کلمات نامناسب باشد.",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "شروع گفتگوی موقت",
   "start-test": "شروع تست",
   "status-auto-dnd-label": "هنگام اجرای بازی‌ها یا برنامه‌ها در حالت تمام صفحه، وضعیت کاربری خود را به حالت \"مشغول\" تغییر دهید",
+  "status-auto-idle-label": "اگر ماوس و کیبورد <0/> دقیقه استفاده نشوند، وضعیت به «دور از سیستم» تغییر کند",
   "status-auto-idle-label-1": "ماوس و کیبورد هیچ عملکردی ندارند",
   "status-auto-idle-label-2": "پس از چند دقیقه غیر فعال بودن وضعیت کاربری شما به حالت \"دور از سیستم\" در می آید",
   "status-setting": "تنظیمات وضعیت کاربری",
@@ -709,6 +716,7 @@
   "unset-server-admin": "پاک کردن ادمین سرور",
   "untake-mic": "کنار گذاشتن میکروفون / ترک میکروفون",
   "until": "تا",
+  "until-date": "تا {{0}}",
   "update": "به‌روزرسانی",
   "update-channel-dev-label": "نسخه توسعه‌دهندگان",
   "update-channel-label": "منبع به‌روزرسانی",
@@ -755,5 +763,6 @@
   "year": "سال",
   "years-ago": "{{0}} سال پیش",
   "years-later": "{{0}} سال دیگر",
-  "yesterday": "دیروز"
+  "yesterday": "دیروز",
+  "yesterday-at": "دیروز ساعت {{0}}"
 }

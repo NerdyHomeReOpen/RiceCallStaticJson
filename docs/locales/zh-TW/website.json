@@ -312,6 +312,7 @@
       "noData": "無資料",
       "clickChangeAvatar": "點擊更換頭像",
       "badgeShowTime": "展示至:",
+      "badgeShownUntil": "展示至 {date}",
       "permanent": "永久",
       "close": "關閉",
       "displayName": "顯示名稱",
@@ -417,6 +418,7 @@
       "opening": "正在開啟 RiceCall...",
       "warning": "如果未自動跳轉，請確認是否已安裝 RiceCall",
       "tryConnect": "嘗試連線至語音群 ID：",
+      "connectingTo": "嘗試連線至語音群 ID：{id}",
       "retryOpen": "重新嘗試開啟RiceCall",
       "loading": "正在開啟...",
       "unsupported": "您的平台目前不受支援",
@@ -561,6 +563,7 @@
           "vipGrowth": "VIP成長值"
         },
         "points": "V點",
+        "pointsValue": "{count} V點",
         "subtitle": "成長值越高，VIP等級越高，特權就越高！",
         "title": "VIP成長體系"
       },

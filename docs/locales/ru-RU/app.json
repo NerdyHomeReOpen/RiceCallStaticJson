@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "Время ожидания гостей для возможности отправить сообщений",
   "has-new-message": "{{0}} затем новое сообщение",
   "help-center": "Центр поддержки",
+  "hidden-favorite-servers": "Пользователь скрыл\nсвои избранные группы",
+  "hidden-joined-servers": "Пользователь скрыл\nгруппы, в которых состоит",
+  "hidden-recent-servers": "Пользователь скрыл\nнедавние посещения",
   "hide-online-to-friend": "Не показывать, когда я online",
   "home": "Главная",
   "hot-key-decrease-volume-label": "Уменьшить громкость",
@@ -384,6 +387,7 @@
     "link": "подайте заявку участника",
     "suffix": "."
   },
+  "members-only-server-apply-label": "Чтобы войти, <0>подайте заявку на вступление</0>.",
   "members-only-server-description": "Администратор этой группы разрешил вход только участникам.",
   "message-history": "История сообщений",
   "message-history-setting": "История сообщений",
@@ -473,6 +477,7 @@
   "official-server": "Официальные группы",
   "official-servers": "Официальные группы",
   "official-title": "Я",
+  "official-user": "Я — <0>официальный сотрудник RC Voice</0>",
   "official-verified-server": "Проверенная группа",
   "official-website": "Официальный сайт",
   "online": "В сети",
@@ -611,6 +616,7 @@
     "prefix": "Я сейчас веселюсь в ",
     "suffix": ". Присоединяйся! "
   },
+  "server-invitation-text": "Мне очень весело в группе <0/>. Заходи к нам!",
   "server-link": "Ссылка на группу",
   "server-name": "Название группы",
   "server-name-placeholder": "От 1 до 32 символов, пробелы в начале и в конце не учитываются, нельзя использовать нецензурные слова.",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "Начать временный чат",
   "start-test": "Начать тест",
   "status-auto-dnd-label": "Установить статус \"Занят\" при игре в полноэкранном режиме",
+  "status-auto-idle-label": "Менять статус на «Нет на месте», если мышь и клавиатура не используются <0/> мин.",
   "status-auto-idle-label-1": "Переход в статус \"Отошел\" после",
   "status-auto-idle-label-2": "минут бездействия",
   "status-setting": "Настройки статуса",
@@ -709,6 +716,7 @@
   "unset-server-admin": "Снять админа группы",
   "untake-mic": "Отключить микрофон",
   "until": "До",
+  "until-date": "До {{0}}",
   "update": "Обновления",
   "update-channel-dev-label": "Версия разработчика",
   "update-channel-label": "Источник обновления",
@@ -755,5 +763,6 @@
   "year": "год",
   "years-ago": "{{0}} лет назад",
   "years-later": "через {{0}} лет",
-  "yesterday": "Вчера"
+  "yesterday": "Вчера",
+  "yesterday-at": "Вчера в {{0}}"
 }

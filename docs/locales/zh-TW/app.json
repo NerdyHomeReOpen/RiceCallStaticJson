@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "遊客允許發送文字訊息的等待時間",
   "has-new-message": "{{0}} 則新訊息",
   "help-center": "幫助中心",
+  "hidden-favorite-servers": "對方沒有對外\n公開收藏的群",
+  "hidden-joined-servers": "對方沒有對外\n公開加入的群",
+  "hidden-recent-servers": "對方沒有對外\n公開最近訪問",
   "hide-online-to-friend": "對此好友隱藏上線",
   "home": "首頁",
   "hot-key-decrease-volume-label": "降低音量",
@@ -384,6 +387,7 @@
     "link": "申請會員",
     "suffix": "。"
   },
+  "members-only-server-apply-label": "如需訪問，請 <0>申請會員</0>。",
   "members-only-server-description": "該群的管理員已設定只有會員才能訪問。",
   "message-history": "訊息記錄",
   "message-history-setting": "訊息歷史記錄",
@@ -473,6 +477,7 @@
   "official-server": "官方語音群",
   "official-servers": "官方語音群",
   "official-title": "本人是",
+  "official-user": "本人是 <0>RC語音官方人員</0>",
   "official-verified-server": "官方認證語音群",
   "official-website": "官方網站",
   "online": "線上",
@@ -611,6 +616,7 @@
     "prefix": "我正在",
     "suffix": "樂翻天，麻吉趕快一起來玩！"
   },
+  "server-invitation-text": "我正在 <0/> 樂翻天，麻吉趕快一起來玩！",
   "server-link": "網址",
   "server-name": "群名稱",
   "server-name-placeholder": "1-32個字元組成，首尾輸入的空格無效，不能包含不雅詞彙。",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "發起臨時會話",
   "start-test": "開始測試",
   "status-auto-dnd-label": "運行全屏遊戲 (程式) 時，自動切換為忙碌狀態",
+  "status-auto-idle-label": "滑鼠鍵盤無動作 <0/> 分鐘，狀態自動切換離開",
   "status-auto-idle-label-1": "滑鼠鍵盤無動作",
   "status-auto-idle-label-2": "分鐘，狀態自動切換離開",
   "status-setting": "狀態",
@@ -709,6 +716,7 @@
   "unset-server-admin": "移除群管理身份",
   "untake-mic": "下麥",
   "until": "直至",
+  "until-date": "直至 {{0}}",
   "update": "更新",
   "update-channel-dev-label": "開發版",
   "update-channel-label": "更新來源",
@@ -755,5 +763,6 @@
   "year": "年",
   "years-ago": "{{0}} 年前",
   "years-later": "{{0}} 年後",
-  "yesterday": "昨天"
+  "yesterday": "昨天",
+  "yesterday-at": "昨天 {{0}}"
 }

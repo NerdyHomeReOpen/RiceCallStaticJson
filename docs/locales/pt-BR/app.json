@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "Tempo de espera para visitantes mandarem mensagens",
   "has-new-message": "{{0}} nova(s) mensagem(ns)",
   "help-center": "Central de ajuda",
+  "hidden-favorite-servers": "Este usuário não mostra\nos grupos favoritos",
+  "hidden-joined-servers": "Este usuário não mostra\nos grupos de que participa",
+  "hidden-recent-servers": "Este usuário não mostra\nas visitas recentes",
   "hide-online-to-friend": "Esconder status de conectado",
   "home": "Início",
   "hot-key-decrease-volume-label": "Diminuir volume",
@@ -384,6 +387,7 @@
     "link": "peça para se tornar membro",
     "suffix": "."
   },
+  "members-only-server-apply-label": "Para entrar, você precisa <0>pedir para ser membro</0>.",
   "members-only-server-description": "O administrador deste grupo definiu que apenas membros podem entrar.",
   "message-history": "Histórico de mensagens",
   "message-history-setting": "Histórico de mensagens",
@@ -473,6 +477,7 @@
   "official-server": "Grupos oficiais",
   "official-servers": "Grupos oficiais",
   "official-title": "Eu sou",
+  "official-user": "Sou da <0>equipe oficial do RC Voice</0>",
   "official-verified-server": "Grupo oficial",
   "official-website": "Site oficial",
   "online": "Disponível",
@@ -611,6 +616,7 @@
     "prefix": "Estou me divertindo em ",
     "suffix": ". Venha jogar comigo! "
   },
+  "server-invitation-text": "Estou me divertindo muito em <0/>. Venha também!",
   "server-link": "Link do grupo",
   "server-name": "Nome do grupo",
   "server-name-placeholder": "Tamanho de 1-32 caracteres. Espaços no início e no final são inválidos sendo proibido o uso de palavras obscenas.",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "Iniciar chat temporário",
   "start-test": "Iniciar teste",
   "status-auto-dnd-label": "Definir o status para \"Ocupado\" quando executar um jogo/programa em tela cheia",
+  "status-auto-idle-label": "Mudar o status para Ausente depois de <0/> minutos sem usar o mouse ou o teclado",
   "status-auto-idle-label-1": "Sem ação de mouse ou teclado por",
   "status-auto-idle-label-2": "minutos para mudar o status para \"Ausente\"",
   "status-setting": "Configurações de status",
@@ -709,6 +716,7 @@
   "unset-server-admin": "Remover como admin do grupo",
   "untake-mic": "Soltar microfone",
   "until": "Até",
+  "until-date": "Até {{0}}",
   "update": "Atualizações",
   "update-channel-dev-label": "Versão para desenvolvedores",
   "update-channel-label": "Atualizar fonte",
@@ -755,5 +763,6 @@
   "year": "ano",
   "years-ago": "há {{0}} anos",
   "years-later": "em {{0}} anos",
-  "yesterday": "Ontem"
+  "yesterday": "Ontem",
+  "yesterday-at": "Ontem às {{0}}"
 }

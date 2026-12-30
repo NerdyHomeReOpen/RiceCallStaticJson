@@ -1,8 +1,10 @@
 {
   "ui.flower": "Rosa",
   "ui.flowerCooldownPrefix": "Próxima en",
+  "ui.flowerCooldown": "Próxima en {time}",
   "ui.giftFailedTip": "No se ha podido enviar el regalo. Inténtalo de nuevo más tarde",
   "ui.gifted": "ha regalado",
+  "ui.giftLog": "[{sender}] ha regalado {gift}",
   "ui.heart": "Corazón",
   "ui.heartCooldownTip": "Próximo corazón en {time}",
   "ui.loading": "Cargando…",
