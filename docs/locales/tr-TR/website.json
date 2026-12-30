@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Odalar ve izinler",
-            "desc": "Moderatör denetimi, konuşma izni, susturma ve atma"
+            "desc": "Moderatör denetimi, konuşma izni, konuşmayı yasaklama ve atma"
           },
           "crossPlatform": {
             "title": "Her platformda",

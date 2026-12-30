@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Rooms and permissions",
-            "desc": "Host controls, permission to speak, mute and kick"
+            "desc": "Host controls, permission to speak, disabling voice and kicking"
           },
           "crossPlatform": {
             "title": "Cross-platform",
@@ -609,6 +609,6 @@
   "site": {
     "title": "RiceCall - a fun voice chat platform",
     "description": "More than a great voice chat tool: RiceCall is also a fun gaming community.",
-    "keywords": "RC Voice, RiceCall, RC Voice download, RC software, voice software, voice chat, guild voice, team management, team chat, raid voice, group voice chat, team voice, game voice, online karaoke, game guild, online education, RaidCall, РК, RC, download RaidCall, download RC"
+    "keywords": "RC Voice, RiceCall, RC Voice download, RC software, voice software, voice chat, guild voice, team management, team chat, raid voice, group voice chat, team voice, game voice, online karaoke, game guild, online education, RaidCall, RC, download RaidCall, download RC"
   }
 }

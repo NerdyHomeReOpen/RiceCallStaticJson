@@ -46,7 +46,7 @@
     "login": "登录",
     "logout": "退出登录",
     "register": "注册",
-    "account": "我的账户",
+    "account": "我的账号",
     "closeMenu": "关闭菜单",
     "openMenu": "打开菜单",
     "selectLocale": "选择语言",
@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "房间与权限管理",
-            "desc": "主持人控制、发言权限、静音与踢出"
+            "desc": "主持人控制、发言权限、禁言与踢出"
           },
           "crossPlatform": {
             "title": "跨平台支持",

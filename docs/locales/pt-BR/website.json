@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "Salas e permissões",
-            "desc": "Controle do apresentador, permissão para falar, silenciar e expulsar"
+            "desc": "Controle do apresentador, permissão para falar, proibir a voz e expulsar"
           },
           "crossPlatform": {
             "title": "Multiplataforma",
