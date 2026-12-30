@@ -514,7 +514,7 @@
   "please-input-password-again": "رمز عبور را دوباره وارد کنید",
   "please-input-user-account": "حساب را وارد کنید و برای جستجو \"Enter\" را بزنید",
   "please-select-server-type": "نوع گروه را انتخاب کنید",
-  "press-key-to-speak": "برای صحبت، {{0}} را نگه دارید",
+  "press-key-to-speak": "فشردن برای صحبت: {{0}}",
   "preview": "پیش‌نمایش",
   "previous": "قبلی",
   "privacy-setting": "حریم خصوصی",
