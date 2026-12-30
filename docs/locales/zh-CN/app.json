@@ -616,7 +616,7 @@
     "prefix": "我正在",
     "suffix": "玩得很开心，快来一起玩！"
   },
-  "server-invitation-text": "我正在 <0/> 玩得很开心，快来一起玩！",
+  "server-invitation-text": "我正在<0/>玩得很开心，快来一起玩！",
   "server-link": "网址",
   "server-name": "群名称",
   "server-name-placeholder": "1-32 个字符，首尾的空格无效，不能包含不雅词汇。",
