@@ -29,7 +29,7 @@
   "app-only-feature": "Este recurso só está disponível no aplicativo para computador",
   "app-update-checking": "Procurando atualizações…",
   "app-update-continue": "Continuar",
-  "app-update-downloaded-in-background": "{{version}} foi baixada e será instalada na próxima vez que você abrir o RiceCall",
+  "app-update-downloaded-in-background": "Baixando {{version}} em segundo plano. Depois, será instalada ao encerrar o RiceCall",
   "app-update-downloading": "Baixando {{version}} ({{percent}}%)",
   "app-update-failed-major": "Esta versão não funciona mais. Baixe a {{version}} no [site oficial]({{url}}) e instale novamente.",
   "app-update-failed-minor": "Não foi possível atualizar para a {{version}} automaticamente. Baixe no [site oficial]({{url}}) e instale novamente.",
