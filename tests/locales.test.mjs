@@ -13,6 +13,9 @@ const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}|<\/?\d+\/?>/g;
 
 const FINAL_COLON = /[:：]\s*$/;
 
+// Discord refuses the whole status when the text of a button is longer.
+const DISCORD_BUTTON_TEXT_MAX_LENGTH = 32;
+
 function getJsonFiles(dir) {
   return readdirSync(dir, { recursive: true })
     .filter((file) => file.endsWith('.json'))
@@ -167,6 +170,20 @@ test('every locale has an invalid-country message in app.json', () => {
     const app = getLocaleJson(locale, 'app.json');
     return typeof app['invalid-country'] !== 'string' || app['invalid-country'].trim() === '';
   });
+
+  assert.deepEqual(failures, []);
+});
+
+test('the text of the Discord button fits in every locale', () => {
+  const failures = [];
+
+  for (const locale of LOCALES) {
+    const text = getLocaleJson(locale, 'rpc.json')['join-discord-server'];
+
+    if (text.length > DISCORD_BUTTON_TEXT_MAX_LENGTH) {
+      failures.push(`${locale}/rpc.json join-discord-server: ${text.length} characters, at most ${DISCORD_BUTTON_TEXT_MAX_LENGTH}: ${JSON.stringify(text)}`);
+    }
+  }
 
   assert.deepEqual(failures, []);
 });
