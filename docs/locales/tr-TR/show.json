@@ -1,7 +1,7 @@
 {
   "ui.flower": "Gül",
   "ui.flowerCooldownPrefix": "Yenilenme",
-  "ui.flowerCooldown": "{time} sonra yenilenir",
+  "ui.flowerCooldown": "{time} kaldı",
   "ui.giftFailedTip": "Hediye gönderilemedi. Lütfen daha sonra yeniden deneyin",
   "ui.gifted": "gönderdi",
   "ui.giftLog": "[{sender}] {gift} gönderdi",
