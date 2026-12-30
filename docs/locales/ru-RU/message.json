@@ -142,7 +142,7 @@
   "increase-queue-time-failed": "Не удалось увеличить время речи. Попробуйте позже.",
   "internal-server-error": "Ошибка сервера. Попробуйте позже.",
   "invalid-account-or-password": "Неверный аккаунт или пароль",
-  "invalid-admin-permission-name": "Название своего права должно иметь вид custom:категория:действие (строчные буквы и подчёркивания).",
+  "invalid-admin-permission-name": "Название своего права должно иметь вид custom:category:action (только строчные латинские буквы и подчёркивания).",
   "invalid-admin-role": "Выберите роль из списка.",
   "invalid-email": "Неправильный адрес эл. почты.",
   "invalid-file": "Неправильный файл.",

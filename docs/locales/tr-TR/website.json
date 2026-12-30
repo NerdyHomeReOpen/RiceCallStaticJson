@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "Puan ve seviye nasıl hesaplanır?",
-            "answer": "Çevrimiçi geçirdiğiniz her 1 saat için 1 puan kazanırsınız; 1 saatten kısa süreler bir sonraki sefere aktarılır. Toplam yaklaşık 22 saat çevrimiçi kalınca seviye 10, yaklaşık 107 saatte seviye 20, yaklaşık 470 saatte seviye 30 olursunuz."
+            "answer": "Bir grupta geçirdiğiniz her 1 saat için 1 puan kazanırsınız; 1 saatten kısa süreler bir sonraki sefere aktarılır. Gruplarda toplam yaklaşık 22 saat geçirince seviye 10, yaklaşık 107 saatte seviye 20, yaklaşık 470 saatte seviye 30 olursunuz."
           },
           "vip": {
             "question": "VIP nasıl alınır?",
@@ -405,7 +405,7 @@
       "passwordRequired": "Şifreyi girin",
       "passwordMinLength": "Şifre en az 8 karakter olmalıdır",
       "passwordMaxLength": "Şifre en fazla 20 karakter olabilir",
-      "passwordInvalidFormat": "Şifrede yalnızca harf, rakam ve özel karakter kullanılabilir",
+      "passwordInvalidFormat": "Şifrede yalnızca İngiliz alfabesindeki harfler, rakamlar ve şu semboller kullanılabilir: @$!%*#?&",
       "usernameInvalidFormat": "Takma adda yalnızca Çince karakter, harf ve rakam kullanılabilir",
       "usernameMinLength": "Takma ad en az 1 karakter olmalıdır",
       "usernameMaxLength": "Takma ad en fazla 32 karakter olabilir",

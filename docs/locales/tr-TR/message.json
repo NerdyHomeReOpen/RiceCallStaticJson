@@ -142,7 +142,7 @@
   "increase-queue-time-failed": "Konuşma süresi uzatılamadı. Lütfen daha sonra yeniden deneyin.",
   "internal-server-error": "Sunucu hatası. Lütfen daha sonra yeniden deneyin.",
   "invalid-account-or-password": "Hesap veya şifre yanlış",
-  "invalid-admin-permission-name": "Özel izin adı custom:kategori:işlem biçiminde olmalıdır (küçük harf ve alt çizgi).",
+  "invalid-admin-permission-name": "Özel izin adı custom:category:action biçiminde olmalıdır (yalnızca İngiliz alfabesindeki küçük harfler ve alt çizgi).",
   "invalid-admin-role": "Geçerli bir rol seçin.",
   "invalid-email": "Geçersiz e-posta adresi.",
   "invalid-file": "Geçersiz dosya.",

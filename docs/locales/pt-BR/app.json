@@ -345,7 +345,7 @@
   "kick": "Expulsar",
   "kick-all-users-from-server": "Expulsar todos do grupo",
   "kick-channel": "Expulsar do canal",
-  "kick-channel-users-from-server": "Expulsar todos deste canal",
+  "kick-channel-users-from-server": "Expulsar do grupo todos deste canal",
   "kick-reason": "Motivo da expulsão",
   "kick-server": "Expulsar do grupo",
   "kick-time": "Duração da expulsão",

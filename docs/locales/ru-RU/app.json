@@ -345,7 +345,7 @@
   "kick": "Исключить",
   "kick-all-users-from-server": "Исключить всех из группы",
   "kick-channel": "Исключить из канала",
-  "kick-channel-users-from-server": "Исключить всех из этого канала",
+  "kick-channel-users-from-server": "Исключить из группы всех, кто в этом канале",
   "kick-reason": "Причина исключения",
   "kick-server": "Исключить из группы",
   "kick-time": "Срок исключения",

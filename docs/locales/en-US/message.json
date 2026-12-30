@@ -142,7 +142,7 @@
   "increase-queue-time-failed": "Could not increase the talk time. Please try again later.",
   "internal-server-error": "Server error. Please try again later.",
   "invalid-account-or-password": "Incorrect account or password",
-  "invalid-admin-permission-name": "A custom permission name must have the form custom:category:action (lowercase letters and underscores).",
+  "invalid-admin-permission-name": "A custom permission name must have the form custom:category:action (only lowercase English letters and underscores).",
   "invalid-admin-role": "Please select a valid role.",
   "invalid-email": "Invalid email address.",
   "invalid-file": "Invalid file.",
