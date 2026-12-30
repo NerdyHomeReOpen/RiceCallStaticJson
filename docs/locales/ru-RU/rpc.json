@@ -1,12 +1,12 @@
 {
-  "chat-with-members": "Чат с {{0}} участниками",
+  "chat-with-members": "Участников в чате: {{0}}",
   "friend-page": "Список друзей",
   "home-page": "Главная",
-  "join-discord-server": "Присоединяйтесь к нашему серверу Discord",
-  "login-page": "Страница авторизации",
-  "server-page": "Групповой чат",
-  "un-login": "Вы не вошли в систему",
+  "join-discord-server": "Наш сервер Discord",
+  "login-page": "Страница входа",
+  "server-page": "Чат голосовой группы",
+  "un-login": "Вход не выполнен",
   "user": "Пользователь: {{0}}",
-  "viewing-friend-page": "Просмотр списка друзей",
-  "viewing-home-page": "Просмотр главной страницы"
+  "viewing-friend-page": "Смотрит список друзей",
+  "viewing-home-page": "Смотрит главную страницу"
 }
