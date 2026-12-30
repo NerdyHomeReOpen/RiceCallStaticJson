@@ -1,8 +1,10 @@
 {
   "ui.flower": "玫瑰花",
   "ui.flowerCooldownPrefix": "恢復",
+  "ui.flowerCooldown": "恢復 {time}",
   "ui.giftFailedTip": "送禮失敗，請稍後再試",
   "ui.gifted": "贈送了",
+  "ui.giftLog": "[{sender}] 贈送了 {gift} 給 [{receiver}]",
   "ui.heart": "愛心",
   "ui.heartCooldownTip": "愛心將於 {time} 後恢復",
   "ui.loading": "載入中…",

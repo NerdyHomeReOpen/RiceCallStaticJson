@@ -312,6 +312,7 @@
       "noData": "No data",
       "clickChangeAvatar": "Click to change the avatar",
       "badgeShowTime": "Shown until:",
+      "badgeShownUntil": "Shown until {date}",
       "permanent": "Permanent",
       "close": "Close",
       "displayName": "Display name",
@@ -417,6 +418,7 @@
       "opening": "Opening RiceCall...",
       "warning": "If nothing happens, make sure that RiceCall is installed",
       "tryConnect": "Connecting to the voice group with ID:",
+      "connectingTo": "Connecting to the voice group with ID {id}",
       "retryOpen": "Try to open RiceCall again",
       "loading": "Opening...",
       "unsupported": "Your platform is not supported yet",
@@ -561,6 +563,7 @@
           "vipGrowth": "VIP growth points"
         },
         "points": "V points",
+        "pointsValue": "{count} V points",
         "subtitle": "More growth points mean a higher VIP level and better benefits!",
         "title": "VIP growth system"
       },

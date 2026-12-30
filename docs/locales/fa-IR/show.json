@@ -1,8 +1,10 @@
 {
   "ui.flower": "گل رز",
   "ui.flowerCooldownPrefix": "بازیابی",
+  "ui.flowerCooldown": "گل بعدی تا {time}",
   "ui.giftFailedTip": "ارسال هدیه ناموفق بود، بعداً دوباره امتحان کنید",
   "ui.gifted": "هدیه داد",
+  "ui.giftLog": "[{sender}] به [{receiver}] {gift} هدیه داد",
   "ui.heart": "قلب",
   "ui.heartCooldownTip": "قلب در مدت {time} بازیابی می‌شود",
   "ui.loading": "در حال بارگذاری…",

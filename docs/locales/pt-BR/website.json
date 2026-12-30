@@ -312,6 +312,7 @@
       "noData": "Sem dados",
       "clickChangeAvatar": "Clique para alterar o avatar",
       "badgeShowTime": "Exibir até:",
+      "badgeShownUntil": "Mostrado até {date}",
       "permanent": "Permanente",
       "close": "Fechar",
       "displayName": "Nome de exibição",
@@ -417,6 +418,7 @@
       "opening": "Iniciando o RiceCall...",
       "warning": "Se você não for redirecionado automaticamente, verifique se o RiceCall está instalado.",
       "tryConnect": "Tente conectar-se ao ID do grupo de voz:",
+      "connectingTo": "Conectando ao grupo de voz com o ID {id}",
       "retryOpen": "Tente reiniciar o RiceCall.",
       "loading": "Começando...",
       "unsupported": "Sua plataforma não é compatível no momento.",
@@ -561,6 +563,7 @@
           "vipGrowth": "Crescimento VIP"
         },
         "points": "VP",
+        "pointsValue": "{count} pontos V",
         "subtitle": "Quanto mais crescimento, maior o nível VIP e melhores os privilégios!",
         "title": "Sistema de crescimento VIP"
       },

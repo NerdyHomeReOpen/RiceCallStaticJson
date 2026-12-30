@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "ゲストがテキストを送れるまでの待ち時間",
   "has-new-message": "新着メッセージ {{0}} 件",
   "help-center": "ヘルプ",
+  "hidden-favorite-servers": "相手はお気に入りのグループを\n公開していません",
+  "hidden-joined-servers": "相手は参加中のグループを\n公開していません",
+  "hidden-recent-servers": "相手は最近訪れたグループを\n公開していません",
   "hide-online-to-friend": "このフレンドにオンラインを隠す",
   "home": "ホーム",
   "hot-key-decrease-volume-label": "音量を下げる",
@@ -384,6 +387,7 @@
     "link": "メンバー申請",
     "suffix": "をしてください。"
   },
+  "members-only-server-apply-label": "入るには<0>メンバー申請</0>をしてください。",
   "members-only-server-description": "このグループの管理者は、メンバーだけが入れるように設定しています。",
   "message-history": "メッセージ履歴",
   "message-history-setting": "メッセージ履歴",
@@ -473,6 +477,7 @@
   "official-server": "公式グループ",
   "official-servers": "公式グループ",
   "official-title": "私は",
+  "official-user": "私は <0>RC ボイスの公式スタッフ</0> です",
   "official-verified-server": "公式認証グループ",
   "official-website": "公式サイト",
   "online": "オンライン",
@@ -611,6 +616,7 @@
     "prefix": "今、",
     "suffix": "で盛り上がっています。一緒に遊ぼう！"
   },
+  "server-invitation-text": "今、<0/> で盛り上がっています。一緒に遊ぼう！",
   "server-link": "URL",
   "server-name": "グループ名",
   "server-name-placeholder": "1～32 文字。前後の空白は無効です。不適切な言葉は使えません。",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "一時チャットを始める",
   "start-test": "テスト開始",
   "status-auto-dnd-label": "全画面のゲーム (アプリ) の実行中は、状態を自動で取り込み中にする",
+  "status-auto-idle-label": "マウスとキーボードの操作がないまま <0/> 分たったら、状態を自動で退席中にする",
   "status-auto-idle-label-1": "マウスとキーボードの操作がないまま",
   "status-auto-idle-label-2": "分たったら、状態を自動で退席中にする",
   "status-setting": "状態",
@@ -709,6 +716,7 @@
   "unset-server-admin": "グループ管理者から外す",
   "untake-mic": "マイクを置く",
   "until": "期限",
+  "until-date": "{{0}} まで",
   "update": "更新",
   "update-channel-dev-label": "開発版",
   "update-channel-label": "アップデートの種類",
@@ -755,5 +763,6 @@
   "year": "年",
   "years-ago": "{{0}} 年前",
   "years-later": "{{0}} 年後",
-  "yesterday": "昨日"
+  "yesterday": "昨日",
+  "yesterday-at": "昨日 {{0}}"
 }

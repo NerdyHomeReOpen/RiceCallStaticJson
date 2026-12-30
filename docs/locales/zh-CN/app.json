@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "游客可以发送文字消息前的等待时间",
   "has-new-message": "{{0}} 条新消息",
   "help-center": "帮助中心",
+  "hidden-favorite-servers": "对方没有公开\n收藏的群",
+  "hidden-joined-servers": "对方没有公开\n加入的群",
+  "hidden-recent-servers": "对方没有公开\n最近的访问记录",
   "hide-online-to-friend": "对此好友隐身",
   "home": "首页",
   "hot-key-decrease-volume-label": "降低音量",
@@ -384,6 +387,7 @@
     "link": "申请会员",
     "suffix": "。"
   },
+  "members-only-server-apply-label": "如需访问，请<0>申请会员</0>。",
   "members-only-server-description": "该群的管理员已设置只有会员才能访问。",
   "message-history": "消息记录",
   "message-history-setting": "消息历史记录",
@@ -473,6 +477,7 @@
   "official-server": "官方语音群",
   "official-servers": "官方语音群",
   "official-title": "本人是",
+  "official-user": "本人是 <0>RC语音官方人员</0>",
   "official-verified-server": "官方认证语音群",
   "official-website": "官方网站",
   "online": "在线",
@@ -611,6 +616,7 @@
     "prefix": "我正在",
     "suffix": "玩得很开心，快来一起玩！"
   },
+  "server-invitation-text": "我正在 <0/> 玩得很开心，快来一起玩！",
   "server-link": "网址",
   "server-name": "群名称",
   "server-name-placeholder": "1-32 个字符，首尾的空格无效，不能包含不雅词汇。",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "发起临时会话",
   "start-test": "开始测试",
   "status-auto-dnd-label": "运行全屏游戏 (程序) 时，自动切换为请勿打扰状态",
+  "status-auto-idle-label": "鼠标键盘无操作 <0/> 分钟后，自动切换为闲置状态",
   "status-auto-idle-label-1": "鼠标键盘无操作",
   "status-auto-idle-label-2": "分钟后，自动切换为闲置状态",
   "status-setting": "状态",
@@ -709,6 +716,7 @@
   "unset-server-admin": "移除群管理身份",
   "untake-mic": "下麦",
   "until": "直至",
+  "until-date": "直至 {{0}}",
   "update": "更新",
   "update-channel-dev-label": "开发版",
   "update-channel-label": "更新来源",
@@ -755,5 +763,6 @@
   "year": "年",
   "years-ago": "{{0}} 年前",
   "years-later": "{{0}} 年后",
-  "yesterday": "昨天"
+  "yesterday": "昨天",
+  "yesterday-at": "昨天 {{0}}"
 }

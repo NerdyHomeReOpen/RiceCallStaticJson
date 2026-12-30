@@ -312,6 +312,7 @@
       "noData": "بدون داده",
       "clickChangeAvatar": "برای تغییر آواتار کلیک کنید",
       "badgeShowTime": "نمایش تا:",
+      "badgeShownUntil": "نمایش تا {date}",
       "permanent": "دائمی",
       "close": "بستن",
       "displayName": "نام نمایشی",
@@ -417,6 +418,7 @@
       "opening": "در حال شروع RiceCall...",
       "warning": "اگر به طور خودکار به صفحه دیگری منتقل نشدید، لطفاً بررسی کنید که آیا RiceCall نصب شده است یا خیر.",
       "tryConnect": "سعی کنید به شناسه گروه صوتی متصل شوید:",
+      "connectingTo": "در حال اتصال به گروه صوتی با شناسه {id}",
       "retryOpen": "RiceCall را دوباره راه‌اندازی کنید",
       "loading": "شروع ...",
       "unsupported": "پلتفرم شما در حال حاضر پشتیبانی نمی‌شود.",
@@ -561,6 +563,7 @@
           "vipGrowth": "امتیاز رشد VIP"
         },
         "points": "VP",
+        "pointsValue": "{count} امتیاز V",
         "subtitle": "هرچه امتیاز رشد بیشتر باشد، سطح VIP بالاتر و امتیازات ویژه بیشتر است!",
         "title": "سیستم رشد VIP"
       },

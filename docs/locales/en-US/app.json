@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "Time before guests can send text messages",
   "has-new-message": "{{0}} new messages",
   "help-center": "Help center",
+  "hidden-favorite-servers": "This user has not made\ntheir favorite groups public",
+  "hidden-joined-servers": "This user has not made\ntheir joined groups public",
+  "hidden-recent-servers": "This user has not made\ntheir recent visits public",
   "hide-online-to-friend": "Appear offline to this friend",
   "home": "Home",
   "hot-key-decrease-volume-label": "Volume down",
@@ -384,6 +387,7 @@
     "link": "request membership",
     "suffix": "."
   },
+  "members-only-server-apply-label": "To enter, please <0>request membership</0>.",
   "members-only-server-description": "The admins of this group only let members enter.",
   "message-history": "Message history",
   "message-history-setting": "Message history",
@@ -473,6 +477,7 @@
   "official-server": "Official groups",
   "official-servers": "Official groups",
   "official-title": "I am",
+  "official-user": "I am <0>official staff of RC Voice</0>",
   "official-verified-server": "Officially verified group",
   "official-website": "Official website",
   "online": "Online",
@@ -611,6 +616,7 @@
     "prefix": "I'm having a great time in ",
     "suffix": ". Come and join me! "
   },
+  "server-invitation-text": "I'm having a great time in <0/>. Come and join me!",
   "server-link": "Link",
   "server-name": "Group name",
   "server-name-placeholder": "1-32 characters. Spaces at the start and the end are ignored. No offensive words.",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "Start temporary chat",
   "start-test": "Start test",
   "status-auto-dnd-label": "Set status to Do not disturb when a full-screen game (or app) is running",
+  "status-auto-idle-label": "Set status to Idle after <0/> minutes without mouse or keyboard activity",
   "status-auto-idle-label-1": "Set status to Idle after",
   "status-auto-idle-label-2": "minutes without mouse or keyboard activity",
   "status-setting": "Status",
@@ -709,6 +716,7 @@
   "unset-server-admin": "Remove group admin role",
   "untake-mic": "Release mic",
   "until": "Until",
+  "until-date": "Until {{0}}",
   "update": "Update",
   "update-channel-dev-label": "Development",
   "update-channel-label": "Update source",
@@ -755,5 +763,6 @@
   "year": "Years",
   "years-ago": "{{0}} years ago",
   "years-later": "{{0}} years later",
-  "yesterday": "Yesterday"
+  "yesterday": "Yesterday",
+  "yesterday-at": "Yesterday at {{0}}"
 }

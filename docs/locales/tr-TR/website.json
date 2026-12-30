@@ -312,6 +312,7 @@
       "noData": "Veri yok",
       "clickChangeAvatar": "Avatarı değiştirmek için tıklayın",
       "badgeShowTime": "Şuna kadar göster:",
+      "badgeShownUntil": "{date} tarihine kadar gösterilir",
       "permanent": "Kalıcı",
       "close": "Kapat",
       "displayName": "Görünen Ad",
@@ -417,6 +418,7 @@
       "opening": "RiceCall başlatılıyor...",
       "warning": "Otomatik olarak yönlendirilmezseniz lütfen RiceCall'ın yüklü olup olmadığını kontrol edin.",
       "tryConnect": "Ses grubu kimliğine bağlanmayı deneyin:",
+      "connectingTo": "{id} ID numaralı ses grubuna bağlanılıyor",
       "retryOpen": "RiceCall'ı yeniden başlatmayı deneyin",
       "loading": "Başlangıç...",
       "unsupported": "Platformunuz şu anda desteklenmiyor.",
@@ -561,6 +563,7 @@
           "vipGrowth": "VIP gelişim puanı"
         },
         "points": "VP",
+        "pointsValue": "{count} V puanı",
         "subtitle": "Gelişim puanınız arttıkça VIP seviyeniz yükselir ve ayrıcalıklarınız artar!",
         "title": "VIP Gelişim Sistemi"
       },

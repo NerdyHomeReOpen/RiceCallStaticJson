@@ -287,6 +287,9 @@
   "guest-text-wait-time-label": "Ziyaretçilerin kısa mesaj göndermesine izin verilen bekleme süresi",
   "has-new-message": "{{0}} sonra yeni mesaj",
   "help-center": "Yardım merkezi",
+  "hidden-favorite-servers": "Bu kullanıcı favori\ngruplarını göstermiyor",
+  "hidden-joined-servers": "Bu kullanıcı üye olduğu\ngrupları göstermiyor",
+  "hidden-recent-servers": "Bu kullanıcı son\nziyaretlerini göstermiyor",
   "hide-online-to-friend": "Çevrimiçi durumunuzu arkadaşlarınızdan gizleyin",
   "home": "ön sayfa",
   "hot-key-decrease-volume-label": "Sesi azalt",
@@ -384,6 +387,7 @@
     "link": "üyelik başvurusunda bulunun",
     "suffix": "."
   },
+  "members-only-server-apply-label": "Girmek için <0>üyelik başvurusu yapın</0>.",
   "members-only-server-description": "Grup yöneticisi bu gruba yalnızca üyelerin erişmesine izin veriyor.",
   "message-history": "Mesaj geçmişi",
   "message-history-setting": "Mesaj geçmişi",
@@ -473,6 +477,7 @@
   "official-server": "Resmi ses grubu",
   "official-servers": "Resmi ses grubu",
   "official-title": "Ben",
+  "official-user": "Ben <0>RC Voice resmi ekibindenim</0>",
   "official-verified-server": "Resmi olarak sertifikalı ses grubu",
   "official-website": "Resmi web sitesi",
   "online": "çevrimiçi",
@@ -611,6 +616,7 @@
     "prefix": "Şu anda ",
     "suffix": " grubunda çok eğleniyorum, gel katıl! "
   },
+  "server-invitation-text": "<0/> grubunda çok eğleniyorum. Sen de gel!",
   "server-link": "Ses grubu bağlantısı",
   "server-name": "Grup adı",
   "server-name-placeholder": "1-32 karakterden oluşmalı, baştaki ve sondaki boşluklar geçersiz, uygunsuz içerik içeremez.",
@@ -660,6 +666,7 @@
   "start-temporary-chat": "Geçici sohbet başlat",
   "start-test": "Testi başlat",
   "status-auto-dnd-label": "Tam ekran oyunlar (programlar) çalıştırıldığında otomatik olarak meşgul durumuna geç",
+  "status-auto-idle-label": "Fare ve klavye <0/> dakika kullanılmazsa durumu Boşta yap",
   "status-auto-idle-label-1": "Fare ve klavyenin hiçbir eylemi yok",
   "status-auto-idle-label-2": "Dakikalar geçtikçe durum otomatik olarak ayrılmaya geçer",
   "status-setting": "Durum ayarı",
@@ -709,6 +716,7 @@
   "unset-server-admin": "Grup yöneticisini kaldır",
   "untake-mic": "Mikrofonu aç",
   "until": "Değin",
+  "until-date": "{{0}} tarihine kadar",
   "update": "Güncelleme",
   "update-channel-dev-label": "Geliştirici sürümü",
   "update-channel-label": "Kaynağı güncelle",
@@ -755,5 +763,6 @@
   "year": "yıllar",
   "years-ago": "{{0}} yıl önce",
   "years-later": "{{0}} yıl sonra",
-  "yesterday": "Dün"
+  "yesterday": "Dün",
+  "yesterday-at": "Dün {{0}}"
 }

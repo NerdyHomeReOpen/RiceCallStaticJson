@@ -1,8 +1,10 @@
 {
   "ui.flower": "バラ",
   "ui.flowerCooldownPrefix": "回復まで",
+  "ui.flowerCooldown": "回復まで {time}",
   "ui.giftFailedTip": "ギフトを贈れませんでした。しばらくしてからもう一度お試しください",
   "ui.gifted": "が贈りました",
+  "ui.giftLog": "[{sender}] が [{receiver}] に {gift} を贈りました",
   "ui.heart": "ハート",
   "ui.heartCooldownTip": "次のハートまで {time}",
   "ui.loading": "読み込み中…",

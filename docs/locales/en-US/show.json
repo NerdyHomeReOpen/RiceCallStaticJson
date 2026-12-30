@@ -1,8 +1,10 @@
 {
   "ui.flower": "Rose",
   "ui.flowerCooldownPrefix": "Next in",
+  "ui.flowerCooldown": "Next in {time}",
   "ui.giftFailedTip": "Could not send the gift. Please try again later",
   "ui.gifted": "gave",
+  "ui.giftLog": "[{sender}] gave {gift} to [{receiver}]",
   "ui.heart": "Heart",
   "ui.heartCooldownTip": "Next heart in {time}",
   "ui.loading": "Loading…",
