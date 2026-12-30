@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "Não foi possível carregar o status dos presentes. Tente novamente mais tarde.",
   "global-permission-not-found": "Permissão global não encontrada.",
   "google-account-already-linked": "Esta conta do Google já está vinculada a outro administrador.",
+  "google-email-not-verified": "O e-mail desta conta do Google não foi verificado, então não é possível entrar com ela.",
   "increase-queue-time": "O administrador [{{operator}}] dobrou o tempo de fala de [{{target}}].",
   "increase-queue-time-failed": "Não foi possível aumentar o tempo de fala. Tente novamente mais tarde.",
   "internal-server-error": "Erro no servidor. Tente novamente mais tarde.",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "A verificação do reCAPTCHA falhou. Atualize a página e tente novamente.",
   "receive-member-invitation": "Você recebeu um convite para ser membro.",
   "receive-shake-window": "O outro usuário enviou um tremor da janela",
+  "recommend-server-already-exists": "Este grupo de voz já está na lista de recomendados.",
   "register-failed": "Não foi possível criar a conta. Tente novamente mais tarde.",
   "register-success": "Sua conta foi criada. Verifique seu e-mail em {{0}} para ativar a conta. Você só poderá entrar depois da ativação. Se não recebeu o e-mail de verificação, reenvie pelo [site oficial](https://ricecall.com).",
   "reject-friend-application-failed": "Não foi possível recusar o pedido de amizade. Tente novamente mais tarde.",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "O usuário já está no canal.",
   "user-badge-already-exists": "O usuário já tem este emblema.",
   "user-badge-not-found": "Emblema do usuário não encontrado.",
+  "user-badges-changed": "Os emblemas deste usuário acabaram de mudar e foram carregados novamente. Ordene-os outra vez.",
   "user-not-found": "Usuário não encontrado.",
   "user-not-in-channel": "O usuário não está no canal.",
   "user-not-in-server": "O usuário não está no grupo de voz.",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "O administrador [{{operator}}] fechou a fila neste canal.",
   "voice-change-to-free": "Este canal agora está no modo livre.",
   "voice-change-to-queue": "Este canal agora está no modo fila. Clique em \"Pegar microfone\" e espere sua vez.",
-  "weak-password": "A senha precisa ter de 12 a 128 caracteres, com letras maiúsculas e minúsculas, números e caracteres especiais. Não pode ser uma repetição simples, uma sequência ou uma senha comum.",
+  "weak-password": "A senha precisa ter de 12 a 72 caracteres, com letras maiúsculas e minúsculas, números e caracteres especiais. Não pode ser uma repetição simples, uma sequência ou uma senha comum.",
   "web-version-too-low": "A versão é muito antiga. Atualize a página para usar a versão mais recente.",
   "wrong-password": "Senha incorreta. Digite novamente"
 }

@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "ギフトの状態を読み込めませんでした。しばらくしてからもう一度お試しください。",
   "global-permission-not-found": "グローバル権限が見つかりません。",
   "google-account-already-linked": "この Google アカウントは、すでに別の管理者と連携しています。",
+  "google-email-not-verified": "この Google アカウントはメールアドレスが認証されていないため、ログインに使えません。",
   "increase-queue-time": "管理者[{{operator}}]が[{{target}}]の発言時間を 2 倍にしました。",
   "increase-queue-time-failed": "発言時間を延ばせませんでした。しばらくしてからもう一度お試しください。",
   "internal-server-error": "サーバーエラーです。しばらくしてからもう一度お試しください。",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "reCAPTCHA の認証に失敗しました。ページを再読み込みしてもう一度お試しください。",
   "receive-member-invitation": "グループのメンバー招待が届きました。",
   "receive-shake-window": "相手からウィンドウシェイクが届きました",
+  "recommend-server-already-exists": "このボイスグループは、すでにおすすめに登録されています。",
   "register-failed": "登録できませんでした。しばらくしてからもう一度お試しください。",
   "register-success": "アカウントを登録しました。{{0}} でメールアドレスを認証し、アカウントを有効にしてください。有効にするまでログインできません。認証メールが届かない場合は、[公式サイト](https://ricecall.com)からもう一度送信してください。",
   "reject-friend-application-failed": "フレンド申請を拒否できませんでした。しばらくしてからもう一度お試しください。",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "このユーザーはすでにチャンネルにいます。",
   "user-badge-already-exists": "このユーザーはすでにこのバッジを持っています。",
   "user-badge-not-found": "ユーザーのバッジが見つかりません。",
+  "user-badges-changed": "このユーザーのバッジが変更されたため、再読み込みしました。もう一度並べ替えてください。",
   "user-not-found": "ユーザーが見つかりません。",
   "user-not-in-channel": "このユーザーはチャンネルにいません。",
   "user-not-in-server": "このユーザーはボイスグループにいません。",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "管理者[{{operator}}]がこのチャンネルの順番待ちを禁止しました。",
   "voice-change-to-free": "このチャンネルはフリーモードになりました。",
   "voice-change-to-queue": "このチャンネルは順番モードになりました。「マイクを取る」を押して順番をお待ちください。",
-  "weak-password": "パスワードは 12～128 文字で、英大文字・英小文字・数字・記号をすべて含めてください。単純な繰り返し、連続した文字、よくあるパスワードは使えません。",
+  "weak-password": "パスワードは 12～72 文字で、英大文字・英小文字・数字・記号をすべて含めてください。単純な繰り返し、連続した文字、よくあるパスワードは使えません。",
   "web-version-too-low": "バージョンが古すぎます。ページを再読み込みして最新バージョンをお使いください。",
   "wrong-password": "パスワードが違います。もう一度入力してください"
 }

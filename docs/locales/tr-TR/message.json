@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "Hediye durumu yüklenemedi. Lütfen daha sonra yeniden deneyin.",
   "global-permission-not-found": "Genel izin bulunamadı.",
   "google-account-already-linked": "Bu Google hesabı zaten başka bir yöneticiye bağlı.",
+  "google-email-not-verified": "Bu Google hesabının e-posta adresi doğrulanmamış, bu yüzden hesap giriş için kullanılamaz.",
   "increase-queue-time": "Yönetici [{{operator}}], [{{target}}] adlı kişinin konuşma süresini iki katına çıkardı.",
   "increase-queue-time-failed": "Konuşma süresi uzatılamadı. Lütfen daha sonra yeniden deneyin.",
   "internal-server-error": "Sunucu hatası. Lütfen daha sonra yeniden deneyin.",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "reCAPTCHA doğrulaması başarısız oldu. Sayfayı yenileyip yeniden deneyin.",
   "receive-member-invitation": "Bir grup üyeliği daveti aldınız.",
   "receive-shake-window": "Karşı taraf pencere titretme gönderdi",
+  "recommend-server-already-exists": "Bu ses grubu zaten önerilenler listesinde.",
   "register-failed": "Kayıt olunamadı. Lütfen daha sonra yeniden deneyin.",
   "register-success": "Hesabınız oluşturuldu, kayıt tamam. Etkinleştirmek için {{0}} adresinden e-postanızı doğrulayın. Hesap etkin olmadan giriş yapılamaz. Doğrulama e-postası gelmediyse [resmi siteden](https://ricecall.com) yeniden gönderin.",
   "reject-friend-application-failed": "Arkadaşlık isteği reddedilemedi. Lütfen daha sonra yeniden deneyin.",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "Kullanıcı zaten kanalda.",
   "user-badge-already-exists": "Kullanıcının bu rozeti zaten var.",
   "user-badge-not-found": "Kullanıcının rozeti bulunamadı.",
+  "user-badges-changed": "Bu kullanıcının rozetleri az önce değişti ve yeniden yüklendi. Lütfen yeniden sıralayın.",
   "user-not-found": "Kullanıcı bulunamadı.",
   "user-not-in-channel": "Kullanıcı kanalda değil.",
   "user-not-in-server": "Kullanıcı ses grubunda değil.",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "Yönetici [{{operator}}] bu kanalda sırayı kapattı.",
   "voice-change-to-free": "Bu kanalda serbest konuşma açıldı.",
   "voice-change-to-queue": "Bu kanalda sıralı konuşma açıldı. \"Mikrofonu al\" düğmesine tıklayıp sıranızı bekleyin.",
-  "weak-password": "Şifre 12-128 karakter olmalı; büyük ve küçük harf, rakam ve özel karakter içermelidir. Basit tekrarlar, ardışık karakterler ve yaygın şifreler kullanılamaz.",
+  "weak-password": "Şifre 12-72 karakter olmalı; büyük ve küçük harf, rakam ve özel karakter içermelidir. Basit tekrarlar, ardışık karakterler ve yaygın şifreler kullanılamaz.",
   "web-version-too-low": "Sürüm çok eski. En son sürüme geçmek için sayfayı yenileyin.",
   "wrong-password": "Şifre yanlış. Yeniden girin"
 }

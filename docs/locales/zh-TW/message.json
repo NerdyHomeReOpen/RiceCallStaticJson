@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "取得送禮狀態失敗，請稍後再試。",
   "global-permission-not-found": "找不到全域權限。",
   "google-account-already-linked": "此 Google 帳號已綁定其他管理員。",
+  "google-email-not-verified": "這個 Google 帳號的電子郵件尚未驗證，不能用來登入。",
   "increase-queue-time": "管理員【{{operator}}】將【{{target}}】的發言時間增加一倍。",
   "increase-queue-time-failed": "增加發言時間失敗，請稍後再試。",
   "internal-server-error": "伺服器錯誤，請稍後再試。",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "reCAPTCHA 驗證失敗，請重新整理後再試。",
   "receive-member-invitation": "您收到了群會員邀請。",
   "receive-shake-window": "對方發送了一次視窗震動",
+  "recommend-server-already-exists": "這個語音群已經在推薦名單中。",
   "register-failed": "註冊失敗，請稍後再試。",
   "register-success": "帳號註冊成功，請至 {{0}} 驗證您的電子郵件以啟用帳號，帳號未啟用前將無法登入。若未收到驗證信件，請至[官方網站](https://ricecall.com)重新發送驗證信件。",
   "reject-friend-application-failed": "拒絕好友請求失敗，請稍後再試。",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "使用者已經在頻道中。",
   "user-badge-already-exists": "使用者已擁有此徽章。",
   "user-badge-not-found": "找不到使用者徽章。",
+  "user-badges-changed": "這個使用者的徽章剛才有變動，已重新讀取，請再排一次。",
   "user-not-found": "找不到使用者。",
   "user-not-in-channel": "使用者不在頻道中。",
   "user-not-in-server": "使用者不在語音群中。",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "此頻道被管理員【{{operator}}】設定為禁止排麥。",
   "voice-change-to-free": "此頻道被設為自由發言。",
   "voice-change-to-queue": "此頻道被設為排麥才能發言，請點擊“拿麥發言”等候發言。",
-  "weak-password": "密碼須為 12～128 個字元，包含大小寫英文字母、數字與特殊字元，且不可為簡單重複、連續字元或常見密碼。",
+  "weak-password": "密碼須為 12～72 個字元，包含大小寫英文字母、數字與特殊字元，且不可為簡單重複、連續字元或常見密碼。",
   "web-version-too-low": "版本過低，請重新整理頁面以使用最新版本。",
   "wrong-password": "密碼錯誤，請重新輸入"
 }

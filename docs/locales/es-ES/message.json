@@ -138,6 +138,7 @@
   "get-show-viewer-failed": "No se ha podido cargar el estado de los regalos. Inténtalo de nuevo más tarde.",
   "global-permission-not-found": "No se ha encontrado el permiso global.",
   "google-account-already-linked": "Esta cuenta de Google ya está vinculada a otro administrador.",
+  "google-email-not-verified": "El correo electrónico de esta cuenta de Google no está verificado, así que no puedes iniciar sesión con ella.",
   "increase-queue-time": "El administrador [{{operator}}] ha duplicado el tiempo para hablar de [{{target}}].",
   "increase-queue-time-failed": "No se ha podido aumentar el tiempo para hablar. Inténtalo de nuevo más tarde.",
   "internal-server-error": "Error del servidor. Inténtalo de nuevo más tarde.",
@@ -177,6 +178,7 @@
   "recaptcha-failed": "La verificación de reCAPTCHA ha fallado. Actualiza la página e inténtalo de nuevo.",
   "receive-member-invitation": "Has recibido una invitación de membresía.",
   "receive-shake-window": "El otro usuario te ha enviado una vibración de ventana",
+  "recommend-server-already-exists": "Este grupo de voz ya está en la lista de recomendados.",
   "register-failed": "No se ha podido completar el registro. Inténtalo de nuevo más tarde.",
   "register-success": "Tu cuenta se ha creado. Verifica tu correo electrónico en {{0}} para activarla. No podrás iniciar sesión hasta que la cuenta esté activada. Si no has recibido el correo de verificación, vuelve a enviarlo desde el [sitio oficial](https://ricecall.com).",
   "reject-friend-application-failed": "No se ha podido rechazar la solicitud de amistad. Inténtalo de nuevo más tarde.",
@@ -285,6 +287,7 @@
   "user-already-in-channel": "El usuario ya está en el canal.",
   "user-badge-already-exists": "El usuario ya tiene esta insignia.",
   "user-badge-not-found": "No se ha encontrado la insignia del usuario.",
+  "user-badges-changed": "Las insignias de este usuario acaban de cambiar y se han vuelto a cargar. Ordénalas de nuevo.",
   "user-not-found": "No se ha encontrado el usuario.",
   "user-not-in-channel": "El usuario no está en el canal.",
   "user-not-in-server": "El usuario no está en el grupo de voz.",
@@ -295,7 +298,7 @@
   "voice-change-to-forbid-queue": "El administrador [{{operator}}] ha cerrado la cola en este canal.",
   "voice-change-to-free": "Este canal está ahora en modo libre.",
   "voice-change-to-queue": "Este canal está ahora en modo cola. Haz clic en \"Tomar micrófono\" y espera tu turno.",
-  "weak-password": "La contraseña debe tener entre 12 y 128 caracteres, con mayúsculas, minúsculas, números y caracteres especiales. No puede ser una repetición simple, una secuencia ni una contraseña común.",
+  "weak-password": "La contraseña debe tener entre 12 y 72 caracteres, con mayúsculas, minúsculas, números y caracteres especiales. No puede ser una repetición simple, una secuencia ni una contraseña común.",
   "web-version-too-low": "La versión es demasiado antigua. Actualiza la página para usar la última versión.",
   "wrong-password": "La contraseña no es correcta. Vuelve a introducirla"
 }
