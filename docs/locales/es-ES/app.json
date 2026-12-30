@@ -29,7 +29,7 @@
   "app-only-feature": "Esta función solo está disponible en la aplicación de escritorio",
   "app-update-checking": "Buscando actualizaciones…",
   "app-update-continue": "Continuar",
-  "app-update-downloaded-in-background": "{{version}} se ha descargado y se instalará al cerrar RiceCall",
+  "app-update-downloaded-in-background": "Descargando {{version}} en segundo plano. Luego se instalará al salir de RiceCall",
   "app-update-downloading": "Descargando {{version}} ({{percent}}%)",
   "app-update-failed-major": "Esta versión ya no funciona. Descarga {{version}} desde el [sitio oficial]({{url}}) y vuelve a instalar RiceCall.",
   "app-update-failed-minor": "No se ha podido actualizar a {{version}} automáticamente. Descárgala desde el [sitio oficial]({{url}}) y vuelve a instalar RiceCall.",

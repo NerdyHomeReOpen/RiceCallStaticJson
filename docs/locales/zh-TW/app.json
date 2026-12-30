@@ -29,7 +29,7 @@
   "app-only-feature": "此功能僅應用程式可用",
   "app-update-checking": "正在檢查更新…",
   "app-update-continue": "繼續使用",
-  "app-update-downloaded-in-background": "已在背景下載 {{version}}，關閉 RiceCall 時會安裝",
+  "app-update-downloaded-in-background": "正在背景下載 {{version}}，完成後會在退出 RiceCall 時安裝",
   "app-update-downloading": "正在下載 {{version}}（{{percent}}%）",
   "app-update-failed-major": "這個版本已無法使用，請到[官方網站]({{url}})下載 {{version}} 並重新安裝。",
   "app-update-failed-minor": "無法自動更新到 {{version}}，請到[官方網站]({{url}})下載並重新安裝。",

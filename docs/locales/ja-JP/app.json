@@ -29,7 +29,7 @@
   "app-only-feature": "この機能はデスクトップ版でのみ使えます",
   "app-update-checking": "アップデートを確認しています…",
   "app-update-continue": "このまま使う",
-  "app-update-downloaded-in-background": "{{version}} をダウンロードしました。RiceCall の終了時にインストールします",
+  "app-update-downloaded-in-background": "{{version}} をダウンロード中です。完了後、RiceCall の終了時にインストールします",
   "app-update-downloading": "{{version}} をダウンロードしています（{{percent}}%）",
   "app-update-failed-major": "このバージョンはもう使えません。[公式サイト]({{url}})から {{version}} をダウンロードして、もう一度インストールしてください。",
   "app-update-failed-minor": "{{version}} に自動更新できませんでした。[公式サイト]({{url}})からダウンロードして、もう一度インストールしてください。",
