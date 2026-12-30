@@ -6,7 +6,7 @@ This repository follows the RiceCall Blueprint (`RiceCallBlueprint/`, next to th
 
 1. Read `RiceCallBlueprint/README.md` and the documents in its reading order; it starts with `RiceCallBlueprint/AGENTS.md`.
 2. Read `RiceCallBlueprint/docs/services/static-json.md`: what this repository owns and the contracts it keeps with other repositories.
-3. Rules this repository deliberately does not follow are the rows for it in the `### 例外` tables of `RiceCallBlueprint/docs/`; every other rule applies here.
+3. Of the rules in `RiceCallBlueprint/docs/`, only `product-docs.md`, `git.md` and the Prettier version in `delivery.md` apply here.
 
 ## Before you finish
 
@@ -18,5 +18,5 @@ Before a change that departs from the Blueprint or changes one of its rules, sto
 
 ## Notes for this repository
 
-- Everything under `docs/` is published to `https://docs.ricecall.com`; `scripts/build.cjs` copies it to `dist/`. Put nothing there that must not be public.
-- The key contract (when a key may be added, renamed or deleted, and the source locale) is in `RiceCallBlueprint/docs/services/static-json.md` § 契約.
+- `scripts/build.cjs` copies every `.json` file under `docs/` to `dist/`, which Cloudflare Pages publishes: `main` to `https://docs.ricecall.com`, `dev` to `https://docs-dev.ricecall.com`. Put nothing there that must not be public.
+- Before adding, renaming or deleting a key, read 「修改 key」 in `RiceCallBlueprint/docs/services/static-json.md`.
