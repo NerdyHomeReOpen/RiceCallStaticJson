@@ -406,8 +406,8 @@
       "passwordMaxLength": "密碼長度最多 20 碼",
       "passwordInvalidFormat": "密碼只能包含英文、數字、特殊符號",
       "usernameInvalidFormat": "暱稱只能包含中文、英文、數字",
-      "usernameMinLength": "使用者名稱長度至少 4 碼",
-      "usernameMaxLength": "使用者名稱長度最多 16 碼",
+      "usernameMinLength": "暱稱長度至少 1 碼",
+      "usernameMaxLength": "暱稱長度最多 32 碼",
       "usernameRequired": "請輸入暱稱"
     },
     "join": {
