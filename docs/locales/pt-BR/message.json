@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "Não foi possível carregar o status dos presentes. Tente novamente mais tarde.",
   "global-permission-not-found": "Permissão global não encontrada.",
   "google-account-already-linked": "Esta conta do Google já está vinculada a outro administrador.",
-  "google-email-not-verified": "O e-mail desta conta do Google não foi verificado, então não é possível entrar com ela.",
+  "google-email-not-verified": "O e-mail desta conta do Google não foi verificado, então não é possível usá-la.",
   "increase-queue-time": "O administrador [{{operator}}] dobrou o tempo de fala de [{{target}}].",
   "increase-queue-time-failed": "Não foi possível aumentar o tempo de fala. Tente novamente mais tarde.",
   "internal-server-error": "Erro no servidor. Tente novamente mais tarde.",

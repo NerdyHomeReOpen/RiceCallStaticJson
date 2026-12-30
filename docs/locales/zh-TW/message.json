@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "取得送禮狀態失敗，請稍後再試。",
   "global-permission-not-found": "找不到全域權限。",
   "google-account-already-linked": "此 Google 帳號已綁定其他管理員。",
-  "google-email-not-verified": "這個 Google 帳號的電子郵件尚未驗證，不能用來登入。",
+  "google-email-not-verified": "這個 Google 帳號的電子郵件尚未驗證，不能使用。",
   "increase-queue-time": "管理員【{{operator}}】將【{{target}}】的發言時間增加一倍。",
   "increase-queue-time-failed": "增加發言時間失敗，請稍後再試。",
   "internal-server-error": "伺服器錯誤，請稍後再試。",

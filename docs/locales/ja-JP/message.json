@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "ギフトの状態を読み込めませんでした。しばらくしてからもう一度お試しください。",
   "global-permission-not-found": "グローバル権限が見つかりません。",
   "google-account-already-linked": "この Google アカウントは、すでに別の管理者と連携しています。",
-  "google-email-not-verified": "この Google アカウントはメールアドレスが認証されていないため、ログインに使えません。",
+  "google-email-not-verified": "この Google アカウントはメールアドレスが認証されていないため、使えません。",
   "increase-queue-time": "管理者[{{operator}}]が[{{target}}]の発言時間を 2 倍にしました。",
   "increase-queue-time-failed": "発言時間を延ばせませんでした。しばらくしてからもう一度お試しください。",
   "internal-server-error": "サーバーエラーです。しばらくしてからもう一度お試しください。",

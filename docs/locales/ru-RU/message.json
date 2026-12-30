@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "Не удалось загрузить данные о подарках. Попробуйте позже.",
   "global-permission-not-found": "Общее право не найдено.",
   "google-account-already-linked": "Этот аккаунт Google уже связан с другим администратором.",
-  "google-email-not-verified": "Адрес эл. почты этого аккаунта Google не подтверждён, поэтому войти через этот аккаунт нельзя.",
+  "google-email-not-verified": "Адрес эл. почты этого аккаунта Google не подтверждён, поэтому использовать этот аккаунт нельзя.",
   "increase-queue-time": "Администратор [{{operator}}] удвоил время речи [{{target}}].",
   "increase-queue-time-failed": "Не удалось увеличить время речи. Попробуйте позже.",
   "internal-server-error": "Ошибка сервера. Попробуйте позже.",

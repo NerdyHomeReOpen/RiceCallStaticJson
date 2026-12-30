@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "Could not load the gift status. Please try again later.",
   "global-permission-not-found": "Global permission not found.",
   "google-account-already-linked": "This Google account is already linked to another admin.",
-  "google-email-not-verified": "The email address of this Google account is not verified, so it cannot be used to log in.",
+  "google-email-not-verified": "The email address of this Google account is not verified, so the account cannot be used.",
   "increase-queue-time": "Admin [{{operator}}] doubled the talk time of [{{target}}].",
   "increase-queue-time-failed": "Could not increase the talk time. Please try again later.",
   "internal-server-error": "Server error. Please try again later.",

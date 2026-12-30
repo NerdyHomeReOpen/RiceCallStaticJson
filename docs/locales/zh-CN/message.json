@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "获取送礼状态失败，请稍后再试。",
   "global-permission-not-found": "找不到全局权限。",
   "google-account-already-linked": "此 Google 账号已绑定其他管理员。",
-  "google-email-not-verified": "这个 Google 账号的邮箱尚未验证，不能用来登录。",
+  "google-email-not-verified": "这个 Google 账号的邮箱尚未验证，不能使用。",
   "increase-queue-time": "管理员【{{operator}}】将【{{target}}】的发言时间增加一倍。",
   "increase-queue-time-failed": "增加发言时间失败，请稍后再试。",
   "internal-server-error": "服务器错误，请稍后再试。",

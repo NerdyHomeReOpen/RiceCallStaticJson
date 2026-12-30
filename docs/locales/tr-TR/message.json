@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "Hediye durumu yüklenemedi. Lütfen daha sonra yeniden deneyin.",
   "global-permission-not-found": "Genel izin bulunamadı.",
   "google-account-already-linked": "Bu Google hesabı zaten başka bir yöneticiye bağlı.",
-  "google-email-not-verified": "Bu Google hesabının e-posta adresi doğrulanmamış, bu yüzden hesap giriş için kullanılamaz.",
+  "google-email-not-verified": "Bu Google hesabının e-posta adresi doğrulanmamış, bu yüzden hesap kullanılamaz.",
   "increase-queue-time": "Yönetici [{{operator}}], [{{target}}] adlı kişinin konuşma süresini iki katına çıkardı.",
   "increase-queue-time-failed": "Konuşma süresi uzatılamadı. Lütfen daha sonra yeniden deneyin.",
   "internal-server-error": "Sunucu hatası. Lütfen daha sonra yeniden deneyin.",

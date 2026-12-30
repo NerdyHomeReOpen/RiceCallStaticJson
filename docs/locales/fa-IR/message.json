@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "بارگیری وضعیت هدیه ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "global-permission-not-found": "مجوز سراسری پیدا نشد.",
   "google-account-already-linked": "این حساب Google به ادمین دیگری متصل است.",
-  "google-email-not-verified": "ایمیل این حساب Google تأیید نشده است و نمی‌توان با آن وارد شد.",
+  "google-email-not-verified": "ایمیل این حساب Google تأیید نشده است و نمی‌توان از این حساب استفاده کرد.",
   "increase-queue-time": "ادمین [{{operator}}] زمان صحبت [{{target}}] را دو برابر کرد.",
   "increase-queue-time-failed": "افزایش زمان صحبت ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "internal-server-error": "خطای سرور. لطفاً بعداً دوباره تلاش کنید.",

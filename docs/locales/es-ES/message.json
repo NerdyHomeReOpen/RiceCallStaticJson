@@ -138,7 +138,7 @@
   "get-show-viewer-failed": "No se ha podido cargar el estado de los regalos. Inténtalo de nuevo más tarde.",
   "global-permission-not-found": "No se ha encontrado el permiso global.",
   "google-account-already-linked": "Esta cuenta de Google ya está vinculada a otro administrador.",
-  "google-email-not-verified": "El correo electrónico de esta cuenta de Google no está verificado, así que no puedes iniciar sesión con ella.",
+  "google-email-not-verified": "El correo electrónico de esta cuenta de Google no está verificado, así que no puedes usarla.",
   "increase-queue-time": "El administrador [{{operator}}] ha duplicado el tiempo para hablar de [{{target}}].",
   "increase-queue-time-failed": "No se ha podido aumentar el tiempo para hablar. Inténtalo de nuevo más tarde.",
   "internal-server-error": "Error del servidor. Inténtalo de nuevo más tarde.",
