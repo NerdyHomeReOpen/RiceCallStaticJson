@@ -401,6 +401,7 @@
   "mic-order": "順番待ち",
   "mic-queued": "順番待ち中",
   "mic-taken": "発言できます",
+  "mic-unavailable": "マイクを使えません",
   "microphone": "マイク",
   "microphone-amplification-label": "マイクの増幅",
   "minimize": "最小化",

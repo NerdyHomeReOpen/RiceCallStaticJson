@@ -401,6 +401,7 @@
   "mic-order": "Mic queue",
   "mic-queued": "In the queue",
   "mic-taken": "Mic taken",
+  "mic-unavailable": "Mic unavailable",
   "microphone": "Microphone",
   "microphone-amplification-label": "Microphone boost",
   "minimize": "Minimize",
