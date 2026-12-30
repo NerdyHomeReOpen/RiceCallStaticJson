@@ -1,74 +1,77 @@
 {
-  "intro": "These Terms of Service govern your access to and use of RiceCall.",
+  "intro": "These Terms of Service govern your use of RiceCall.",
   "sections": [
     {
-      "title": "1. Acceptance & changes",
-      "items": ["Installing, logging in or using the Service means you accept these Terms", "We may update these Terms; material changes will be notified"]
+      "title": "1. Acceptance and changes",
+      "items": ["By installing, logging in to or using the service, you agree to these terms", "These terms may be updated; we will announce major changes in an appropriate way"]
     },
     {
-      "title": "2. Service",
-      "items": ["Real-time voice, voice messages, communities and related features", "Features may be added/changed/suspended for operational or security needs"]
+      "title": "2. The service",
+      "items": ["Features such as real-time voice, voice messages and community functions", "We may add, change or suspend features for operational or security reasons"]
     },
     {
-      "title": "3. Account & security",
-      "items": ["Provide accurate information and keep credentials confidential", "Notify us of unauthorized use; you are responsible for poor management"]
+      "title": "3. Account and security",
+      "items": ["Provide correct information and keep your credentials safe", "Tell us at once about any unauthorized use; you are responsible for your own negligence"]
     },
     {
-      "title": "4. Acceptable use",
+      "title": "4. Rules of use",
       "items": [
-        "No illegal/infringing content (harassment, fraud, hate, sexual/child abuse)",
-        "No malware, attacks, unauthorized access or disruption",
-        "No scraping/unauthorized collection or distribution of others' data",
-        "No impersonation, spam or unauthorized ads"
+        "Do not post illegal or infringing content (harassment, fraud, hate, sexual content or content that harms children, etc.)",
+        "Do not spread malware, attack, access without authorization or damage the service",
+        "Do not collect or spread other people's data without permission",
+        "Do not impersonate others or send spam or unauthorized advertising"
       ]
     },
     {
-      "title": "5. Voice-specific terms",
+      "title": "5. Special terms for the voice service",
       "items": [
-        "Calls use transport encryption; content is not stored by default",
-        "Recordings/messages stored while retained",
-        "Transcription requires opt-in and may use trusted processors",
-        "Quality metrics may be collected for diagnostics"
+        "Calls are encrypted in transit and their content is not stored by default",
+        "Recordings and voice messages are kept during the retention period",
+        "Transcription must be explicitly enabled and may rely on trusted processors",
+        "Quality metrics may be collected for diagnosis"
       ]
     },
     {
-      "title": "6. Payments & subscriptions (if any)",
-      "items": ["Plan fees and renewal rules are shown at purchase", "Fees are non-refundable unless required by law"]
+      "title": "6. Payment and subscription (if applicable)",
+      "items": ["The purchase page sets the fees and the renewal rules", "Fees are not refunded, except where the law requires it"]
     },
     {
-      "title": "7. User content & license",
-      "items": ["You are responsible for your content", "You grant us a non-exclusive, worldwide, revocable license to operate the Service (backup, transmit, display)"]
+      "title": "7. User content and license",
+      "items": [
+        "You are responsible for the content that you upload or send",
+        "You allow us to back up, transmit and display your content as far as necessary to provide the service (non-exclusive, worldwide, revocable)"
+      ]
     },
     {
-      "title": "8. IP rights",
-      "paragraph": "Software, logos, design are owned by RiceCall or licensors."
+      "title": "8. Intellectual property",
+      "paragraph": "The rights to the software, logos, designs and other parts of the service belong to RiceCall or their respective owners."
     },
     {
       "title": "9. Third-party services",
-      "paragraph": "Third-party services are governed by their own terms/policies."
+      "paragraph": "Third-party services are subject to their own terms and policies."
     },
     {
       "title": "10. Disclaimer",
-      "paragraph": "Service is provided as-is and as-available; no warranties."
+      "paragraph": "The service is provided \"as is\" and \"as available\". We do not guarantee that it is fit for a particular purpose, uninterrupted or free of errors."
     },
     {
-      "title": "11. Liability limit",
-      "paragraph": "No liability for indirect/special damages; direct damages capped as specified or by a nominal cap for free services."
+      "title": "11. Limitation of liability",
+      "paragraph": "To the maximum extent permitted by law, we are not liable for indirect or special damages; direct damages are limited to the amount agreed in your plan or, for the free service, to a nominal amount."
     },
     {
-      "title": "12. Suspension/termination",
-      "paragraph": "We may suspend/terminate for violations or risks."
+      "title": "12. Termination and suspension",
+      "paragraph": "We may suspend or terminate your access if you violate these terms or endanger security or the rights of others."
     },
     {
-      "title": "13. Governing law",
-      "paragraph": "See local addendum for your jurisdiction if applicable."
+      "title": "13. Governing law and jurisdiction",
+      "paragraph": "The local laws and courts of your location apply; see the local appendix for details (if applicable)."
     },
     {
-      "title": "14. Changes",
-      "paragraph": "Updates may occur; continued use means acceptance."
+      "title": "14. Updates to the terms",
+      "paragraph": "These terms may be updated; if you continue to use the service, you agree to the update."
     },
     {
-      "title": "15. Contact",
+      "title": "15. Contact us",
       "paragraph": "support@ricecall.com"
     }
   ]
