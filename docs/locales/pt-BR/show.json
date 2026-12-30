@@ -4,7 +4,7 @@
   "ui.flowerCooldown": "Próxima em {time}",
   "ui.giftFailedTip": "Não foi possível enviar o presente, tente mais tarde",
   "ui.gifted": "presenteou",
-  "ui.giftLog": "[{sender}] enviou {gift} para [{receiver}]",
+  "ui.giftLog": "[{sender}] enviou {gift}",
   "ui.heart": "Coração",
   "ui.heartCooldownTip": "O coração será recarregado em {time}",
   "ui.loading": "Carregando…",

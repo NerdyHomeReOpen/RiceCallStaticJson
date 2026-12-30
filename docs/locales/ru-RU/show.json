@@ -4,7 +4,7 @@
   "ui.flowerCooldown": "Новая через {time}",
   "ui.giftFailedTip": "Не удалось отправить подарок, попробуйте позже",
   "ui.gifted": "подарил(а)",
-  "ui.giftLog": "[{sender}] дарит {gift} пользователю [{receiver}]",
+  "ui.giftLog": "[{sender}] дарит: {gift}",
   "ui.heart": "Сердце",
   "ui.heartCooldownTip": "Сердце восстановится через {time}",
   "ui.loading": "Загрузка…",
