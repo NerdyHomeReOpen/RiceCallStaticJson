@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "¿Cómo se calculan la experiencia y los niveles?",
-            "answer": "Recibes 1 punto de experiencia por cada 1 hora que pasas en un grupo; el tiempo que no llega a 1 hora se guarda para la próxima vez. Alcanzas el nivel 10 con unas 22 horas en grupos en total, el nivel 20 con unas 107 horas y el nivel 30 con unas 470 horas."
+            "answer": "Recibes 1 punto de experiencia por cada 1 hora que pasas en un grupo; el tiempo que no llega a 1 hora se guarda para la próxima vez (en un plazo de 24 horas). Alcanzas el nivel 10 con unas 22 horas en grupos en total, el nivel 20 con unas 107 horas y el nivel 30 con unas 470 horas."
           },
           "vip": {
             "question": "¿Cómo consigo VIP?",

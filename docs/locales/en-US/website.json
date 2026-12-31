@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "How are XP and levels calculated?",
-            "answer": "You get 1 XP for every 1 hour you spend in a group. Time under 1 hour is kept for next time. You reach level 10 after about 22 hours in groups in total, level 20 after about 107 hours, and level 30 after about 470 hours."
+            "answer": "You get 1 XP for every 1 hour you spend in a group. Time under 1 hour is kept for next time (within 24 hours). You reach level 10 after about 22 hours in groups in total, level 20 after about 107 hours, and level 30 after about 470 hours."
           },
           "vip": {
             "question": "How do I get VIP?",
