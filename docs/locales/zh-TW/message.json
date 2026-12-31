@@ -24,6 +24,7 @@
   "announcement-not-found": "找不到公告。",
   "approve-friend-application-failed": "接受好友請求失敗，請稍後再試。",
   "approve-member-application-failed": "接受會員申請失敗，請稍後再試。",
+  "audio-device-unavailable": "找不到「{{0}}」，已改用系統預設的裝置。",
   "avatar-not-found": "找不到頭像。",
   "badge-not-found": "找不到徽章。",
   "bind-state-expired": "綁定連結已失效，請重新以 Google 登入。",

@@ -24,6 +24,7 @@
   "announcement-not-found": "Announcement not found.",
   "approve-friend-application-failed": "Could not accept the friend request. Please try again later.",
   "approve-member-application-failed": "Could not accept the membership request. Please try again later.",
+  "audio-device-unavailable": "Could not find \"{{0}}\". The system default device is used now.",
   "avatar-not-found": "Avatar not found.",
   "badge-not-found": "Badge not found.",
   "bind-state-expired": "The link to connect your account has expired. Please log in with Google again.",

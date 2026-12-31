@@ -24,6 +24,7 @@
   "announcement-not-found": "Anúncio não encontrado.",
   "approve-friend-application-failed": "Não foi possível aceitar o pedido de amizade. Tente novamente mais tarde.",
   "approve-member-application-failed": "Não foi possível aceitar o pedido para ser membro. Tente novamente mais tarde.",
+  "audio-device-unavailable": "Não foi possível encontrar \"{{0}}\". Agora o dispositivo padrão do sistema está em uso.",
   "avatar-not-found": "Avatar não encontrado.",
   "badge-not-found": "Emblema não encontrado.",
   "bind-state-expired": "O link para vincular a conta expirou. Entre novamente com o Google.",
