@@ -196,7 +196,7 @@
           },
           "levels": {
             "question": "Puan ve seviye nasıl hesaplanır?",
-            "answer": "Bir grupta geçirdiğiniz her 1 saat için 1 puan kazanırsınız; 1 saatten kısa süreler bir sonraki sefere aktarılır. Gruplarda toplam yaklaşık 22 saat geçirince seviye 10, yaklaşık 107 saatte seviye 20, yaklaşık 470 saatte seviye 30 olursunuz."
+            "answer": "Bir grupta geçirdiğiniz her 1 saat için 1 puan kazanırsınız; 1 saatten kısa süreler bir sonraki sefere aktarılır (24 saat içinde). Gruplarda toplam yaklaşık 22 saat geçirince seviye 10, yaklaşık 107 saatte seviye 20, yaklaşık 470 saatte seviye 30 olursunuz."
           },
           "vip": {
             "question": "VIP nasıl alınır?",
