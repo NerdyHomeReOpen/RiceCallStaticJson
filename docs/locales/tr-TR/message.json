@@ -181,7 +181,7 @@
   "receive-shake-window": "Karşı taraf pencere titretme gönderdi",
   "recommend-server-already-exists": "Bu ses grubu zaten önerilenler listesinde.",
   "register-failed": "Kayıt olunamadı. Lütfen daha sonra yeniden deneyin.",
-  "register-success": "Hesabınız oluşturuldu, kayıt tamam. Etkinleştirmek için {{0}} adresinden e-postanızı doğrulayın. Hesap etkin olmadan giriş yapılamaz. Doğrulama e-postası gelmediyse resmi siteye giriş yapın ve yeniden göndermek için [Profil](https://ricecall.com/profile) sayfasında \"E-posta bağla\" düğmesine basın.",
+  "register-success": "Hesabınız oluşturuldu, kayıt tamam. Etkinleştirmek için {{0}} adresinden e-postanızı doğrulayın. Hesap etkin olmadan uygulamaya giriş yapılamaz. Doğrulama e-postası gelmediyse resmi siteye giriş yapın ve yeniden göndermek için [Profil](https://ricecall.com/profile) sayfasında \"E-posta bağla\" düğmesine basın.",
   "reject-friend-application-failed": "Arkadaşlık isteği reddedilemedi. Lütfen daha sonra yeniden deneyin.",
   "reject-member-application-failed": "Üyelik başvurusu reddedilemedi. Lütfen daha sonra yeniden deneyin.",
   "reject-member-invitation-failed": "Üyelik daveti reddedilemedi. Lütfen daha sonra yeniden deneyin.",

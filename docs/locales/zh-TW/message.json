@@ -181,7 +181,7 @@
   "receive-shake-window": "對方發送了一次視窗震動",
   "recommend-server-already-exists": "這個語音群已經在推薦名單中。",
   "register-failed": "註冊失敗，請稍後再試。",
-  "register-success": "帳號註冊成功，請至 {{0}} 驗證您的電子郵件以啟用帳號，帳號未啟用前將無法登入。若未收到驗證信件，請登入官方網站，在[個人檔案](https://ricecall.com/profile)按「綁定信箱」重新發送。",
+  "register-success": "帳號註冊成功，請至 {{0}} 驗證您的電子郵件以啟用帳號，帳號未啟用前將無法登入 App。若未收到驗證信件，請登入官方網站，在[個人檔案](https://ricecall.com/profile)按「綁定信箱」重新發送。",
   "reject-friend-application-failed": "拒絕好友請求失敗，請稍後再試。",
   "reject-member-application-failed": "拒絕會員申請失敗，請稍後再試。",
   "reject-member-invitation-failed": "拒絕會員邀請失敗，請稍後再試。",

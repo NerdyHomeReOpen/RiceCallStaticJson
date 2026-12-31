@@ -181,7 +181,7 @@
   "receive-shake-window": "O outro usuário enviou um tremor da janela",
   "recommend-server-already-exists": "Este grupo de voz já está na lista de recomendados.",
   "register-failed": "Não foi possível criar a conta. Tente novamente mais tarde.",
-  "register-success": "Sua conta foi criada. Verifique seu e-mail em {{0}} para ativar a conta. Você só poderá entrar depois da ativação. Se não recebeu o e-mail de verificação, entre na sua conta no site oficial e clique em \"Vincular e-mail\" em [Perfil](https://ricecall.com/profile) para reenviar.",
+  "register-success": "Sua conta foi criada. Verifique seu e-mail em {{0}} para ativar a conta. Você só poderá entrar no aplicativo depois da ativação. Se não recebeu o e-mail de verificação, entre na sua conta no site oficial e clique em \"Vincular e-mail\" em [Perfil](https://ricecall.com/profile) para reenviar.",
   "reject-friend-application-failed": "Não foi possível recusar o pedido de amizade. Tente novamente mais tarde.",
   "reject-member-application-failed": "Não foi possível recusar o pedido para ser membro. Tente novamente mais tarde.",
   "reject-member-invitation-failed": "Não foi possível recusar o convite para ser membro. Tente novamente mais tarde.",

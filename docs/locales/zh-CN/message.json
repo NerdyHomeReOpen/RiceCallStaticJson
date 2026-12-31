@@ -181,7 +181,7 @@
   "receive-shake-window": "对方发送了一次窗口抖动",
   "recommend-server-already-exists": "这个语音群已经在推荐名单中。",
   "register-failed": "注册失败，请稍后再试。",
-  "register-success": "账号注册成功，请到 {{0}} 验证您的邮箱以激活账号，账号激活前无法登录。如果没有收到验证邮件，请登录官方网站，在[个人资料](https://ricecall.com/profile)点击“绑定邮箱”重新发送。",
+  "register-success": "账号注册成功，请到 {{0}} 验证您的邮箱以激活账号，账号激活前无法登录 App。如果没有收到验证邮件，请登录官方网站，在[个人资料](https://ricecall.com/profile)点击“绑定邮箱”重新发送。",
   "reject-friend-application-failed": "拒绝好友请求失败，请稍后再试。",
   "reject-member-application-failed": "拒绝会员申请失败，请稍后再试。",
   "reject-member-invitation-failed": "拒绝会员邀请失败，请稍后再试。",
