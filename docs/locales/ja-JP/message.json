@@ -153,6 +153,7 @@
   "invalid-token": "ログイン情報が無効です。もう一度ログインしてください。",
   "join-queue-failed": "順番待ちに並べませんでした。しばらくしてからもう一度お試しください。",
   "kick-user-from-channel": "[{{target}}]は管理者[{{operator}}]によってチャンネルからキックされました。",
+  "kick-user-from-channel-failed": "ユーザーをチャンネルからキックできませんでした。しばらくしてからもう一度お試しください。",
   "kick-user-from-server": "[{{target}}]は管理者[{{operator}}]によってグループからキックされました。",
   "kicked-from-channel": "管理者[{{operator}}]によって[{{channel}}]からキックされました。",
   "kicked-from-server": "グループからキックされました。",

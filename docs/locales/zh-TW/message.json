@@ -153,6 +153,7 @@
   "invalid-token": "無效的憑證，請重新登入。",
   "join-queue-failed": "加入麥序失敗，請稍後再試。",
   "kick-user-from-channel": "【{{target}}】被管理員【{{operator}}】踢出頻道。",
+  "kick-user-from-channel-failed": "將使用者踢出頻道失敗，請稍後再試。",
   "kick-user-from-server": "【{{target}}】被管理員【{{operator}}】踢出群。",
   "kicked-from-channel": "您在【{{channel}}】被管理員【{{operator}}】踢出。",
   "kicked-from-server": "您已被踢出群。",

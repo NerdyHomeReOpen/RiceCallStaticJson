@@ -153,6 +153,7 @@
   "invalid-token": "Your login is no longer valid. Please log in again.",
   "join-queue-failed": "Could not join the queue. Please try again later.",
   "kick-user-from-channel": "[{{target}}] was kicked from the channel by admin [{{operator}}].",
+  "kick-user-from-channel-failed": "Could not kick the user from the channel. Please try again later.",
   "kick-user-from-server": "[{{target}}] was kicked from the group by admin [{{operator}}].",
   "kicked-from-channel": "You were kicked from [{{channel}}] by admin [{{operator}}].",
   "kicked-from-server": "You were kicked from the group.",
