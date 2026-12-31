@@ -153,6 +153,7 @@
   "invalid-token": "ورود شما دیگر معتبر نیست. دوباره وارد شوید.",
   "join-queue-failed": "رفتن به صف ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "kick-user-from-channel": "ادمین [{{operator}}] کاربر [{{target}}] را از کانال اخراج کرد.",
+  "kick-user-from-channel-failed": "اخراج کاربر از کانال ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "kick-user-from-server": "ادمین [{{operator}}] کاربر [{{target}}] را از گروه اخراج کرد.",
   "kicked-from-channel": "ادمین [{{operator}}] شما را از [{{channel}}] اخراج کرد.",
   "kicked-from-server": "از گروه اخراج شدید.",

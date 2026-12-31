@@ -153,6 +153,7 @@
   "invalid-token": "Sua sessão não é mais válida. Entre novamente.",
   "join-queue-failed": "Não foi possível entrar na fila. Tente novamente mais tarde.",
   "kick-user-from-channel": "O administrador [{{operator}}] expulsou [{{target}}] do canal.",
+  "kick-user-from-channel-failed": "Não foi possível expulsar o usuário do canal. Tente novamente mais tarde.",
   "kick-user-from-server": "O administrador [{{operator}}] expulsou [{{target}}] do grupo.",
   "kicked-from-channel": "O administrador [{{operator}}] expulsou você de [{{channel}}].",
   "kicked-from-server": "Você foi expulso do grupo.",

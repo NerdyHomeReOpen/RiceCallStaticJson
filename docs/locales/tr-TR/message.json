@@ -153,6 +153,7 @@
   "invalid-token": "Oturumunuz artık geçerli değil. Yeniden giriş yapın.",
   "join-queue-failed": "Sıraya girilemedi. Lütfen daha sonra yeniden deneyin.",
   "kick-user-from-channel": "Yönetici [{{operator}}], [{{target}}] adlı kişiyi kanaldan attı.",
+  "kick-user-from-channel-failed": "Kullanıcı kanaldan atılamadı. Lütfen daha sonra yeniden deneyin.",
   "kick-user-from-server": "Yönetici [{{operator}}], [{{target}}] adlı kişiyi gruptan attı.",
   "kicked-from-channel": "Yönetici [{{operator}}] sizi [{{channel}}] kanalından attı.",
   "kicked-from-server": "Gruptan atıldınız.",

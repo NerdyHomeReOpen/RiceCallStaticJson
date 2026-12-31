@@ -153,6 +153,7 @@
   "invalid-token": "Сеанс больше не действует. Войдите ещё раз.",
   "join-queue-failed": "Не удалось встать в очередь. Попробуйте позже.",
   "kick-user-from-channel": "Администратор [{{operator}}] исключил [{{target}}] из канала.",
+  "kick-user-from-channel-failed": "Не удалось исключить пользователя из канала. Попробуйте позже.",
   "kick-user-from-server": "Администратор [{{operator}}] исключил [{{target}}] из группы.",
   "kicked-from-channel": "Администратор [{{operator}}] исключил вас из [{{channel}}].",
   "kicked-from-server": "Вас исключили из группы.",
