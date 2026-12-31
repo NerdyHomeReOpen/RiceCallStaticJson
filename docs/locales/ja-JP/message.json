@@ -24,6 +24,7 @@
   "announcement-not-found": "お知らせが見つかりません。",
   "approve-friend-application-failed": "フレンド申請を承認できませんでした。しばらくしてからもう一度お試しください。",
   "approve-member-application-failed": "メンバー申請を承認できませんでした。しばらくしてからもう一度お試しください。",
+  "audio-device-unavailable": "「{{0}}」が見つからないため、システム標準のデバイスに切り替えました。",
   "avatar-not-found": "アイコンが見つかりません。",
   "badge-not-found": "バッジが見つかりません。",
   "bind-state-expired": "連携リンクの期限が切れました。もう一度 Google でログインしてください。",

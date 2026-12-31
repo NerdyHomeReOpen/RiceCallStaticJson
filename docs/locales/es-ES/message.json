@@ -24,6 +24,7 @@
   "announcement-not-found": "No se ha encontrado el anuncio.",
   "approve-friend-application-failed": "No se ha podido aceptar la solicitud de amistad. Inténtalo de nuevo más tarde.",
   "approve-member-application-failed": "No se ha podido aceptar la solicitud de membresía. Inténtalo de nuevo más tarde.",
+  "audio-device-unavailable": "No se ha encontrado \"{{0}}\". Ahora se usa el dispositivo predeterminado del sistema.",
   "avatar-not-found": "No se ha encontrado el avatar.",
   "badge-not-found": "No se ha encontrado la insignia.",
   "bind-state-expired": "El enlace para vincular la cuenta ha caducado. Vuelve a iniciar sesión con Google.",

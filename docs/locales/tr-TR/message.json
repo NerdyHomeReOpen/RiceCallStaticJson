@@ -24,6 +24,7 @@
   "announcement-not-found": "Duyuru bulunamadı.",
   "approve-friend-application-failed": "Arkadaşlık isteği kabul edilemedi. Lütfen daha sonra yeniden deneyin.",
   "approve-member-application-failed": "Üyelik başvurusu kabul edilemedi. Lütfen daha sonra yeniden deneyin.",
+  "audio-device-unavailable": "\"{{0}}\" bulunamadı. Artık sistemin varsayılan aygıtı kullanılıyor.",
   "avatar-not-found": "Avatar bulunamadı.",
   "badge-not-found": "Rozet bulunamadı.",
   "bind-state-expired": "Hesap bağlama bağlantısının süresi doldu. Google ile yeniden giriş yapın.",
