@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "Arkadaşlık isteği reddedilemedi. Lütfen daha sonra yeniden deneyin.",
   "reject-member-application-failed": "Üyelik başvurusu reddedilemedi. Lütfen daha sonra yeniden deneyin.",
   "reject-member-invitation-failed": "Üyelik daveti reddedilemedi. Lütfen daha sonra yeniden deneyin.",
+  "remove-recent-server-failed": "Ses grubu kaldırılamadı. Lütfen daha sonra yeniden deneyin.",
   "remove-user-from-queue": "Yönetici [{{operator}}], [{{target}}] adlı kişiyi mikrofon sırasından çıkardı.",
   "remove-user-from-queue-failed": "Kullanıcı sıradan çıkarılamadı. Lütfen daha sonra yeniden deneyin.",
   "report-disabled": "Şikâyet özelliği henüz açık değil.",

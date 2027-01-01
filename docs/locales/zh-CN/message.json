@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "拒绝好友请求失败，请稍后再试。",
   "reject-member-application-failed": "拒绝会员申请失败，请稍后再试。",
   "reject-member-invitation-failed": "拒绝会员邀请失败，请稍后再试。",
+  "remove-recent-server-failed": "移除语音群失败，请稍后再试。",
   "remove-user-from-queue": "管理员【{{operator}}】已将【{{target}}】从麦序中移除。",
   "remove-user-from-queue-failed": "将用户移出麦序失败，请稍后再试。",
   "report-disabled": "举报功能尚未开放。",

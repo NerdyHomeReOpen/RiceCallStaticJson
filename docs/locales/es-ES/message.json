@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "No se ha podido rechazar la solicitud de amistad. Inténtalo de nuevo más tarde.",
   "reject-member-application-failed": "No se ha podido rechazar la solicitud de membresía. Inténtalo de nuevo más tarde.",
   "reject-member-invitation-failed": "No se ha podido rechazar la invitación de membresía. Inténtalo de nuevo más tarde.",
+  "remove-recent-server-failed": "No se ha podido quitar el grupo de voz. Inténtalo de nuevo más tarde.",
   "remove-user-from-queue": "El administrador [{{operator}}] ha quitado a [{{target}}] de la cola del micrófono.",
   "remove-user-from-queue-failed": "No se ha podido quitar al usuario de la cola. Inténtalo de nuevo más tarde.",
   "report-disabled": "Las denuncias todavía no están disponibles.",

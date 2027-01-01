@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "رد درخواست دوستی ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "reject-member-application-failed": "رد درخواست عضویت ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "reject-member-invitation-failed": "رد دعوت به عضویت ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
+  "remove-recent-server-failed": "حذف گروه صوتی ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "remove-user-from-queue": "ادمین [{{operator}}] کاربر [{{target}}] را از صف میکروفون حذف کرد.",
   "remove-user-from-queue-failed": "حذف کاربر از صف ممکن نشد. لطفاً بعداً دوباره تلاش کنید.",
   "report-disabled": "گزارش تخلف هنوز در دسترس نیست.",

@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "Could not decline the friend request. Please try again later.",
   "reject-member-application-failed": "Could not decline the membership request. Please try again later.",
   "reject-member-invitation-failed": "Could not decline the membership invitation. Please try again later.",
+  "remove-recent-server-failed": "Could not remove the voice group. Please try again later.",
   "remove-user-from-queue": "Admin [{{operator}}] removed [{{target}}] from the mic queue.",
   "remove-user-from-queue-failed": "Could not remove the user from the queue. Please try again later.",
   "report-disabled": "Reports are not available yet.",

@@ -188,6 +188,7 @@
   "reject-friend-application-failed": "Не удалось отклонить запрос в друзья. Попробуйте позже.",
   "reject-member-application-failed": "Не удалось отклонить заявку на вступление. Попробуйте позже.",
   "reject-member-invitation-failed": "Не удалось отклонить приглашение стать участником. Попробуйте позже.",
+  "remove-recent-server-failed": "Не удалось убрать голосовую группу. Попробуйте позже.",
   "remove-user-from-queue": "Администратор [{{operator}}] убрал [{{target}}] из очереди к микрофону.",
   "remove-user-from-queue-failed": "Не удалось убрать пользователя из очереди. Попробуйте позже.",
   "report-disabled": "Подать жалобу пока нельзя.",
