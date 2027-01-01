@@ -51,7 +51,7 @@
   "attachment-program-unsupported": "為了安全，不能傳送可執行的程式",
   "attachment-remove": "移除",
   "attachment-too-large": "檔案太大，每個檔案最多 {{0}}",
-  "attachment-upload-failed": "上傳失敗，請再按一次送出",
+  "attachment-upload-failed": "上傳失敗，請再按一次「傳送」",
   "attachment-video-unsupported": "不支援傳送影片，請改貼連結",
   "audio-effect": "音效",
   "audio-latency": "音訊延遲: {{0}}ms",
