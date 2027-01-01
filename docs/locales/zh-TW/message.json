@@ -24,6 +24,8 @@
   "announcement-not-found": "找不到公告。",
   "approve-friend-application-failed": "接受好友請求失敗，請稍後再試。",
   "approve-member-application-failed": "接受會員申請失敗，請稍後再試。",
+  "attachment-quota-exceeded": "你在 24 小時內傳送的檔案已達 {{0}}，請稍後再試",
+  "attachment-storage-full": "目前無法接收檔案，請稍後再試",
   "audio-device-unavailable": "找不到「{{0}}」，已改用系統預設的裝置。",
   "avatar-not-found": "找不到頭像。",
   "badge-not-found": "找不到徽章。",

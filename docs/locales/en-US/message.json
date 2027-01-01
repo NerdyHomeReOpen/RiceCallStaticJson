@@ -24,6 +24,8 @@
   "announcement-not-found": "Announcement not found.",
   "approve-friend-application-failed": "Could not accept the friend request. Please try again later.",
   "approve-member-application-failed": "Could not accept the membership request. Please try again later.",
+  "attachment-quota-exceeded": "You have reached the limit of {{0}} of files sent within 24 hours. Please try again later.",
+  "attachment-storage-full": "Files cannot be accepted right now. Please try again later.",
   "audio-device-unavailable": "Could not find \"{{0}}\". The system default device is used now.",
   "avatar-not-found": "Avatar not found.",
   "badge-not-found": "Badge not found.",

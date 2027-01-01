@@ -24,6 +24,8 @@
   "announcement-not-found": "お知らせが見つかりません。",
   "approve-friend-application-failed": "フレンド申請を承認できませんでした。しばらくしてからもう一度お試しください。",
   "approve-member-application-failed": "メンバー申請を承認できませんでした。しばらくしてからもう一度お試しください。",
+  "attachment-quota-exceeded": "24 時間以内に送信したファイルが {{0}} に達しました。しばらくしてからもう一度お試しください。",
+  "attachment-storage-full": "現在、ファイルを受け付けていません。しばらくしてからもう一度お試しください。",
   "audio-device-unavailable": "「{{0}}」が見つからないため、システム標準のデバイスに切り替えました。",
   "avatar-not-found": "アイコンが見つかりません。",
   "badge-not-found": "バッジが見つかりません。",
