@@ -24,7 +24,7 @@
   "announcement-not-found": "Duyuru bulunamadı.",
   "approve-friend-application-failed": "Arkadaşlık isteği kabul edilemedi. Lütfen daha sonra yeniden deneyin.",
   "approve-member-application-failed": "Üyelik başvurusu kabul edilemedi. Lütfen daha sonra yeniden deneyin.",
-  "attachment-quota-exceeded": "24 saat içinde gönderebileceğiniz dosya sınırına ({{0}}) ulaştınız. Lütfen daha sonra yeniden deneyin.",
+  "attachment-quota-exceeded": "24 saat içinde gönderebileceğiniz dosya sınırına ulaştınız. Lütfen daha sonra yeniden deneyin.",
   "attachment-storage-full": "Şu anda dosya kabul edilmiyor. Lütfen daha sonra yeniden deneyin.",
   "audio-device-unavailable": "\"{{0}}\" bulunamadı. Artık sistemin varsayılan aygıtı kullanılıyor.",
   "avatar-not-found": "Avatar bulunamadı.",
