@@ -7,7 +7,7 @@
   },
   "common": {
     "all": "All",
-    "closePopup": "Close popup",
+    "closePopup": "Close window",
     "upload": {
       "choose": "Click to choose files",
       "limit": "Up to {count} files, {size} MB each",
@@ -25,27 +25,27 @@
     "sections": {
       "about": "About",
       "more": "More",
-      "social": "Social"
+      "social": "Social media"
     },
     "links": {
-      "status": "Status",
-      "announcement": "Announcements",
-      "contact": "Contact",
-      "privacy": "Privacy policy",
-      "terms": "Terms of service"
+      "status": "Server status",
+      "announcement": "Official announcements",
+      "contact": "Contact us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
     },
     "partnerLabel": "Partner: {name}",
     "copyright": "Copyright © {year} ricecall.com.tw. All rights reserved.",
-    "madeBy": "Made with ♥ by the RiceCall"
+    "madeBy": "Made with ♥ by RiceCall"
   },
   "nav": {
     "home": "Home",
     "announcement": "Announcements",
-    "contact": "Contact",
+    "contact": "Contact us",
     "status": "Status",
-    "login": "Login",
-    "logout": "Logout",
-    "register": "Register",
+    "login": "Log in",
+    "logout": "Log out",
+    "register": "Sign up",
     "account": "My account",
     "closeMenu": "Close menu",
     "openMenu": "Open menu",
@@ -55,148 +55,214 @@
   },
   "pages": {
     "home": {
-      "heroTitle": "More than voice chat",
-      "heroSubtitle": "It's also a fun gaming community",
+      "heroTitle": "More than group voice chat",
+      "heroSubtitle": "A fun gaming community, too",
       "download": {
         "loading": "Loading...",
         "now": "Download now",
-        "unsupported": "Your platform is not supported"
+        "unsupported": "Your platform is not supported yet"
       },
       "features": {
         "title": "Features",
-        "subtitle": "Capabilities",
+        "subtitle": "Packed with features",
         "items": {
           "multiCall": {
-            "title": "Group calls",
-            "desc": "Low latency and stable connections for multiple speakers"
+            "title": "Group voice chat",
+            "desc": "Low latency and stable connections, even when many people talk at once"
           },
           "voiceChat": {
-            "title": "Voice chat",
-            "desc": "Noise reduction, echo cancellation, and auto gain for clarity"
+            "title": "Clear voice",
+            "desc": "Noise reduction, echo cancellation and automatic gain keep every voice clear"
           },
           "screenShare": {
             "title": "Screen sharing (coming soon)",
-            "desc": "Share window or entire screen at 720p/1080p"
+            "desc": "Share a window or the whole screen in 720p/1080p"
           },
           "roomPerms": {
-            "title": "Rooms & permissions",
-            "desc": "Host controls, speaking permissions, mute and kick"
+            "title": "Rooms and permissions",
+            "desc": "Host controls, permission to speak, disabling voice and kicking"
           },
           "crossPlatform": {
             "title": "Cross-platform",
             "desc": "Windows / macOS / Linux, one-click install"
           },
           "lightweight": {
-            "title": "Lightweight & fast",
-            "desc": "Low CPU and memory usage, smooth in-game"
+            "title": "Light and fast",
+            "desc": "Uses little CPU and memory, so your games stay smooth"
           }
         },
         "badge": "Features"
       },
       "interface": {
-        "title": "Voice built for gaming",
-        "desc": "RiceCall provides low-latency, clear audio and group calls",
-        "imageAlt": "RiceCall interface screenshot",
+        "title": "Group voice made for gaming",
+        "desc": "RiceCall gives you low latency, clear voice and group voice chat",
+        "imageAlt": "Screenshot of RiceCall",
         "close": "Close",
-        "prev": "Previous picture",
-        "next": "Next picture",
-        "toggle": "Switch images",
+        "prev": "Previous image",
+        "next": "Next image",
+        "toggle": "Switch image",
         "badge": "Interface"
       },
       "faq": {
-        "title": "FAQs",
-        "subtitle": "FAQs",
+        "title": "FAQ",
+        "subtitle": "FAQ",
         "items": {
           "q1": {
-            "question": "How do I gain experience points?",
-            "answer": "Experience is based on online time.\nAfter logging in, each hour online grants 1 point, up to 24 per day.\nPartial hours accumulate to the next calculation.\nThe system updates daily at 8:00 AM.\nIf an unexpected issue prevents the update, points will be added on the next day."
+            "question": "How do I get more XP?",
+            "answer": "Your XP depends on the time you spend online.\nAfter you log in to RC, you get 1 XP for every hour online, up to 24 per day.\nTime under one hour carries over to the next count.\nThe system updates XP once a day, at 8 a.m.\nIf something unexpected stops the update that day, the missing XP is added the next day."
           },
           "q2": {
-            "question": "Can't hear others / others can't hear me?",
-            "answer": "If you can't hear others, check:\n\n◎ Ensure the headset is connected and working (use RiceCall's test).\n  Path: RC Voice → Settings → Audio → Device Settings\n\n◎ Verify device selection:\n  ◆ Can't hear: adjust output device in the same page\n  ◆ Others can't hear you: adjust input device in the same page",
+            "question": "Can't hear others / others can't hear you?",
+            "answer": "If you can't hear others, check these things in order:\n\n◎ Make sure that your headset is plugged in and works (you can use the voice test in RC).\n  Where: menu at the top right of the window → Settings → Audio → audio device settings\n\n◎ Make sure that the right devices are selected:\n  ◆ You can't hear others: go to Settings → Audio and change the output device\n  ◆ Others can't hear you: change the input device on the same page",
             "image": "/img/faqs/1.png"
           },
           "q3": {
-            "question": "Is this the original RC Voice official?",
-            "answer": "No. We are an independent team with no affiliation to the original."
+            "question": "Is this the original RC Voice team?",
+            "answer": "No. We are a team of enthusiasts and have no connection with the original team."
           },
           "q4": {
-            "question": "Why no voice groups?",
-            "answer": "No recommended groups yet. You can visit 10 or 2000000 for fun."
+            "question": "Why are there no voice groups?",
+            "answer": "There are no recommended voice groups at the moment. If you have nothing to do, have a look at 10 or 2000000."
           },
           "q5": {
-            "question": "How to get VIP?",
-            "answer": "Not available yet. It will be offered in the official release."
+            "question": "How do I get VIP?",
+            "answer": "VIP is not on sale yet. We will offer it when the full version is released."
           },
           "q6": {
-            "question": "How long to level up?",
-            "answer": "Please check [here](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing)."
+            "question": "How long does it take to level up?",
+            "answer": "See the table [here](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing)."
           },
           "q7": {
-            "question": "What if it keeps loading after login?",
-            "answer": "Log out and log in again. If frequent, report in Discord 'Issues'."
+            "question": "What if it keeps loading after I log in?",
+            "answer": "Log out and log in again. If it happens often, report it in our Discord server under \"Issues and suggestions\"."
           },
           "q8": {
-            "question": "Error popups?",
-            "answer": "Screenshot and describe steps to reproduce in Discord 'Issues'."
+            "question": "What if an error window appears?",
+            "answer": "Take a screenshot and report it in our Discord server under \"Issues and suggestions\", with the steps that caused it."
           },
           "q9": {
-            "question": "Can't log in?",
-            "answer": "Ensure you have the latest version. If it persists, report in Discord."
+            "question": "What if I can't log in?",
+            "answer": "First check the version number to make sure that you have the latest version. If the problem continues, report it in our Discord server under \"Issues and suggestions\"."
           }
         },
-        "badge": "FAQ",
-        "imageAlt": "FAQ illustration"
+        "questions": {
+          "forgotPassword": {
+            "question": "What if I forgot my password?",
+            "answer": "In the login window, click \"[Forgot password](/password/forget)\" and enter your account. A link to reset your password will be sent to the email address linked to your account. If you don't see the email, check your spam folder first."
+          },
+          "verificationMail": {
+            "question": "Can't log in after signing up, or didn't receive the verification email?",
+            "answer": "You can log in to the app with a new account only after you open the link in the verification email. If you didn't receive it, check your spam folder first. Then log in to the official website and click \"Link email\" in your [Profile](/profile) to send the verification email again."
+          },
+          "versionTooLow": {
+            "question": "What should I do when I see \"Your version is too old\"?",
+            "answer": "Desktop version: download the latest version from the home page of the official website and install it. Your account and settings are kept. Web version: refresh the page to update."
+          },
+          "signedOutSuddenly": {
+            "question": "Why was I suddenly logged out?",
+            "answer": "An account can be logged in at only one place at a time. After a login on another computer or web page, the earlier one is logged out automatically. If it wasn't you who logged in, change your password right away."
+          },
+          "devices": {
+            "question": "Which devices can I use?",
+            "answer": "The desktop version supports Windows, macOS and Linux. If you don't want to install it, you can use the [web version](https://app.ricecall.com). There is no mobile app at the moment."
+          },
+          "securityWarning": {
+            "question": "A security warning appears during installation. Is that normal?",
+            "answer": "Yes. RiceCall has not applied for code signing yet, so Windows and macOS warn you. Download it only from the official website or [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest). The installation steps for macOS are on the GitHub download page. If you are not comfortable with this, you can use the web version first."
+          },
+          "cannotHear": {
+            "question": "Can't hear others, or others can't hear you?",
+            "answer": "Open the menu at the top right → Settings → Audio:\n◎ You can't hear others: check that the right \"Output device\" is selected and that the speakers are not muted.\n◎ Others can't hear you: check that the right \"Input device\" is selected, that you have clicked \"Take mic\", and that your computer allows RiceCall to use the microphone."
+          },
+          "voiceInterrupted": {
+            "question": "Is the sound choppy, or does it suddenly stop?",
+            "answer": "This is usually caused by an unstable network. RiceCall reconnects automatically. If it happens often, use a wired network, turn off your VPN and try again.\nIf that doesn't help, use \"Network diagnosis\" in the top-right menu of the desktop version to export a report, write down when the problem happened, and send both to us as [Feedback](/feedback)."
+          },
+          "cannotSpeak": {
+            "question": "I clicked \"Take mic\". Why can't I speak?",
+            "answer": "◎ With \"Push to talk\", your voice is sent only while you hold down the key you set.\n◎ When the channel is in \"Queue mode\", wait for your turn.\n◎ The channel may not allow guests to speak, or an admin may have disabled your voice."
+          },
+          "joinServer": {
+            "question": "How do I enter a voice group?",
+            "answer": "On the home page, type the name or ID of the voice group in the search box, then click the search result to enter."
+          },
+          "createServer": {
+            "question": "How many voice groups can I create?",
+            "answer": "You can create 3 at first. You get 1 more for every 5 levels, up to 10."
+          },
+          "cannotType": {
+            "question": "Why can't I type in a channel?",
+            "answer": "The admins of a group can let only admins type, stop guests from typing, or make guests wait for a while after they enter a channel. To avoid the limits for guests, you can request membership."
+          },
+          "levels": {
+            "question": "How are XP and levels calculated?",
+            "answer": "You get 1 XP for every 1 hour you spend in a group. Time under 1 hour is kept for next time (within 24 hours). You reach level 10 after about 22 hours in groups in total, level 20 after about 107 hours, and level 30 after about 470 hours."
+          },
+          "vip": {
+            "question": "How do I get VIP?",
+            "answer": "VIP is not available yet. We will explain how to get it in an announcement when it opens."
+          },
+          "officialTeam": {
+            "question": "Is this the original RC Voice team?",
+            "answer": "No. We are a group of people who like RC Voice and made a new program that is very similar to it. We have no connection with the original team."
+          },
+          "reportProblem": {
+            "question": "Where can I report a problem?",
+            "answer": "Open the menu at the top right → Feedback, or go to \"[Feedback](/feedback)\" on the official website. Write down your version, when the problem happened and the steps, and attach screenshots.\nOn the desktop version, you can also attach the log file `main.log`. It is here:\n◎ Windows: `%APPDATA%\\RiceCall\\logs`\n◎ macOS: `~/Library/Application Support/RiceCall/logs`"
+          }
+        },
+        "badge": "Q&A",
+        "imageAlt": "Picture for the FAQ"
       }
     },
     "announcement": {
-      "title": "Announcements",
-      "empty": "No announcements",
-      "error": "Failed to load announcements",
-      "backToList": "Back to announcement list",
+      "title": "Official announcements",
+      "empty": "No announcements yet",
+      "error": "Could not load the announcements",
+      "backToList": "Back to announcements",
       "notFound": "Announcement not found",
-      "emptyDesc": "This announcement has no content to display.",
-      "notFoundDesc": "The announcement you are looking for does not exist or has been removed. Please return to the list to view the latest announcements.",
-      "gotoLink": "Go to related link",
+      "emptyDesc": "There is nothing to show in this announcement at the moment.",
+      "notFoundDesc": "This announcement does not exist or has been removed. Go back to the list to see the latest announcements.",
+      "gotoLink": "Open the related link",
       "badge": "Announcement",
-      "readMore": "More",
+      "readMore": "Read more",
       "preview": "Preview: {title}",
-      "noContent": "No content"
+      "noContent": "No content yet"
     },
     "contact": {
-      "title": "Contact",
-      "empty": "No information available.",
+      "title": "Contact us",
+      "empty": "No information yet",
       "jobs": {
-        "CEO": "CEO",
-        "CTO": "CTO",
-        "COO-taiwan": "COO, Taiwan",
-        "COO-russia": "COO, Russia",
-        "COO-brazil": "COO, Brazil",
-        "COO-iran": "Iranian chief operating officer",
-        "COO-turkey": "Turkish chief operating officer",
-        "COO-spain": "Spanish chief operating officer",
-        "customer-service": "Customer service",
-        "developer": "Developer",
-        "machine-network": "Machine network",
+        "CEO": "Chief Executive Officer",
+        "CTO": "Chief Technology Officer",
+        "COO-taiwan": "Chief Operating Officer, Taiwan",
+        "COO-russia": "Chief Operating Officer, Russia",
+        "COO-brazil": "Chief Operating Officer, Brazil",
+        "COO-iran": "Chief Operating Officer, Iran",
+        "COO-turkey": "Chief Operating Officer, Turkey",
+        "COO-spain": "Chief Operating Officer, Spain",
+        "customer-service": "Support",
+        "developer": "Development",
+        "machine-network": "Machines and network",
         "technical-support": "Technical support"
       },
       "badge": "Contact",
-      "error": "Could not load the contacts, please try again later",
+      "error": "Could not load the contact information. Please try again later",
       "ricecallId": "RiceCall ID"
     },
     "privacy": {
-      "title": "Privacy policy",
+      "title": "Privacy Policy",
       "lastUpdated": "Last updated",
-      "badge": "Privacy Policy"
+      "badge": "Privacy"
     },
     "terms": {
-      "title": "Terms of service",
+      "title": "Terms of Service",
       "lastUpdated": "Last updated",
-      "badge": "Terms of Service"
+      "badge": "Terms of use"
     },
     "register": {
-      "title": "Register",
-      "subtitle": "Fill in the information below to start using RiceCall.",
+      "title": "Create an account",
+      "subtitle": "Fill in the details below to start using RiceCall.",
       "fields": {
         "username": "Nickname",
         "account": "Account",
@@ -205,119 +271,120 @@
         "email": "Email"
       },
       "submit": "Create account",
-      "submitting": "Registering...",
+      "submitting": "Signing up...",
       "errors": {
-        "passwordNotMatch": "Passwords do not match",
-        "networkError": "Network or server error, please try again later",
-        "invalidEmail": "Please enter a valid email address"
+        "passwordNotMatch": "The two passwords do not match",
+        "networkError": "Network or server problem. Please try again later",
+        "invalidEmail": "The email address is not valid"
       }
     },
     "login": {
-      "backHome": "Back to Home",
-      "title": "Login",
+      "backHome": "Back to home page",
+      "title": "Log in",
       "subtitle": "Enter your details to continue.",
       "fields": {
-        "account": "Email",
+        "account": "Account",
         "password": "Password"
       },
       "submit": "Log in",
       "submitting": "Logging in...",
-      "forgetPassword": "Forget the password",
+      "forgetPassword": "Forgot password",
       "errors": {
-        "invalid-account-or-password": "Invalid username or password"
+        "invalid-account-or-password": "Incorrect account or password"
       }
     },
     "profile": {
       "title": "Profile",
       "level": "Level",
-      "badgesTitle": "Badges",
-      "serversTitle": "Groups",
-      "groupsTitle": "Groups",
+      "badgesTitle": "Badge wall",
+      "serversTitle": "Voice groups",
+      "groupsTitle": "Voice groups",
       "tabs": {
         "recent": "Recent",
         "joined": "Joined",
         "managed": "Managed"
       },
       "editOpen": "Edit",
-      "editClose": "Close edit",
+      "editClose": "Stop editing",
       "cancel": "Cancel",
       "save": "Save",
-      "empty": "No data",
+      "empty": "Nothing here",
       "noData": "No data",
-      "clickChangeAvatar": "Click to change avatar",
-      "badgeShowTime": "Display until:",
+      "clickChangeAvatar": "Click to change the avatar",
+      "badgeShowTime": "Shown until:",
+      "badgeShownUntil": "Shown until {date}",
       "permanent": "Permanent",
       "close": "Close",
       "displayName": "Display name",
-      "birthDate": "Birth date",
+      "birthDate": "Date of birth",
       "gender": "Gender",
       "genderMale": "Male",
       "genderFemale": "Female",
       "country": "Country",
-      "select": "Select",
+      "select": "Please select",
       "signature": "Signature",
-      "about": "About",
-      "displayId": "User name",
+      "about": "About me",
+      "displayId": "Username",
       "email": "Email",
-      "permission": "Permission",
+      "permission": "Permissions",
       "uploadCancel": "Cancel",
       "uploadApplyNoCrop": "Apply without cropping",
       "uploading": "Uploading...",
       "uploadApply": "Apply",
-      "uploadFailed": "Upload failed",
+      "uploadFailed": "Could not upload",
       "emailTitle": "Email",
       "newEmailTitle": "New email",
-      "emailNotBound": "Email not bound",
-      "emailBound": "Email bound",
-      "emailAction": "Bind/Change email",
-      "emailBindAction": "Bind email",
-      "emailChangeAction": "Change",
-      "emailInputPlaceholder": "Enter your email",
+      "emailNotBound": "No email linked",
+      "emailBound": "Email linked",
+      "emailAction": "Link/change email",
+      "emailBindAction": "Link email",
+      "emailChangeAction": "Change email",
+      "emailInputPlaceholder": "Enter your email address",
       "emailCode": "Verification code",
       "emailSendCode": "Send code",
       "emailSending": "Sending...",
-      "emailBindConfirm": "Confirm bind",
-      "emailBinding": "Binding...",
+      "emailBindConfirm": "Link email",
+      "emailBinding": "Linking...",
       "emailSendLink": "Send verification link",
       "emailSendingLink": "Sending...",
       "emailOld": "Current email",
-      "emailOldPlaceholder": "Enter your currently bound email",
-      "emailOldMismatch": "Current email is incorrect",
+      "emailOldPlaceholder": "Enter the email address that is linked now",
+      "emailOldMismatch": "The current email address is not correct",
       "emailVerifyTitle": "Verify email",
-      "emailBindTitle": "Bind email",
+      "emailBindTitle": "Link email",
       "emailChangeTitle": "Change email",
       "emailPageSubmit": "Submit",
-      "emailChangeSuccess": "Email changed successfully!",
-      "emailBindFailed": "Email bound failed or link expired. Please request again.",
+      "emailChangeSuccess": "Your email address has been changed!",
+      "emailBindFailed": "Could not link the email address, or the link has expired. Please request a new link",
       "emailGoProfile": "Back to profile",
       "emailVerifying": "Verifying...",
       "passwordReset": "Change password",
-      "passwordBindAction": "Bind password",
-      "recaptchaFailed": "reCAPTCHA verification failed, please try again later.",
-      "emailSuccess": "Your email has been updated",
+      "passwordBindAction": "Set password",
+      "recaptchaFailed": "reCAPTCHA verification failed. Please try again later",
+      "emailSuccess": "Your email address has been updated",
       "serverModal": {
         "createdAt": "Created",
-        "notice": "Notice",
+        "notice": "Group notice",
         "wealth": "Wealth"
       },
-      "birthDateInvalid": "Invalid date of birth",
+      "birthDateInvalid": "The date of birth is not valid",
       "cropZoom": "Zoom",
-      "emailVerifyBadge": "Email Verification",
-      "emailBindBadge": "Email Bind",
-      "emailChangeBadge": "Email Change"
+      "emailVerifyBadge": "Email verification",
+      "emailBindBadge": "Link email",
+      "emailChangeBadge": "Email change"
     },
     "forget": {
-      "forgetTitle": "Forget the password",
-      "enterAccount": "Please enter your account number, and we will send a password reset link to your linked email address.",
-      "account": "Account number",
+      "forgetTitle": "Forgot password",
+      "enterAccount": "Enter your account. We will send a link to reset the password to the linked email address.",
+      "account": "Account",
       "sendEmail": "Send reset link",
       "sendingEmail": "Sending...",
-      "backLogin": "Return to login"
+      "backLogin": "Back to login"
     },
     "password": {
       "resetTitle": "Reset password",
       "verifyProcessing": "Verifying...",
-      "verifyFailed": "Verification failed or link expired. Please request again.",
+      "verifyFailed": "Verification failed, or the link has expired. Please request a new one.",
       "fields": {
         "newPassword": "New password",
         "confirmPassword": "Confirm new password"
@@ -325,67 +392,68 @@
       "submit": "Submit",
       "submitting": "Submitting...",
       "errors": {
-        "passwordMismatch": "Passwords do not match",
-        "passwordTooShort": "Password must be at least 8 characters"
+        "passwordMismatch": "The two passwords do not match",
+        "passwordTooShort": "The password must have at least 8 characters"
       },
-      "badge": "Password Reset"
+      "badge": "Password reset"
     },
     "valid": {
-      "accountRequired": "Account is required",
-      "accountMinLength": "Account must be at least 4 characters",
-      "accountMaxLength": "Account must be at most 16 characters",
-      "accountInvalidFormat": "Account must contain only English, numbers, underscores, and dots",
-      "passwordRequired": "Password is required",
-      "passwordMinLength": "Password must be at least 8 characters",
-      "passwordMaxLength": "Password must be at most 20 characters",
-      "passwordInvalidFormat": "Password must contain only English, numbers, and special characters",
-      "usernameInvalidFormat": "Nicknames can only contain Chinese characters, English letters, and numbers.",
-      "usernameMinLength": "Usernames must be at least 4 characters long.",
-      "usernameMaxLength": "Usernames must be at most 16 characters long.",
-      "usernameRequired": "Please enter a nickname"
+      "accountRequired": "Enter an account name",
+      "accountMinLength": "The account name must have at least 4 characters",
+      "accountMaxLength": "The account name can have at most 16 characters",
+      "accountInvalidFormat": "The account name can only contain letters, numbers, underscores and periods",
+      "passwordRequired": "Enter a password",
+      "passwordMinLength": "The password must have at least 8 characters",
+      "passwordMaxLength": "The password can have at most 20 characters",
+      "passwordInvalidFormat": "The password can only contain English letters, numbers and these symbols: @$!%*#?&",
+      "usernameInvalidFormat": "The nickname can only contain Chinese characters, letters and numbers",
+      "usernameMinLength": "The nickname must have at least 1 character",
+      "usernameMaxLength": "The nickname can have at most 32 characters",
+      "usernameRequired": "Enter a nickname"
     },
     "join": {
-      "joinTitle": "Join the voice group",
-      "readyingOpen": "Preparing to start RiceCall...",
-      "invalidSid": "Invalid SID",
-      "opening": "Initiating RiceCall...",
-      "warning": "If you are not automatically redirected, please check if RiceCall is installed.",
-      "tryConnect": "Try connecting to the voice group ID:",
-      "retryOpen": "Try restarting RiceCall",
-      "loading": "Starting...",
-      "unsupported": "Your platform is currently unsupported.",
-      "badge": "Join Group"
+      "joinTitle": "Enter voice group",
+      "readyingOpen": "Getting ready to open RiceCall...",
+      "invalidSid": "Invalid group ID",
+      "opening": "Opening RiceCall...",
+      "warning": "If nothing happens, make sure that RiceCall is installed",
+      "tryConnect": "Connecting to the voice group with ID:",
+      "connectingTo": "Connecting to the voice group with ID {id}",
+      "retryOpen": "Try to open RiceCall again",
+      "loading": "Opening...",
+      "unsupported": "Your platform is not supported yet",
+      "badge": "Join a voice group"
     },
     "notFound": {
-      "badge": "Page Not Found",
-      "title": "We can’t find this page",
-      "description": "The page you are looking for does not exist, has been removed, or the address is incorrect.",
-      "hint": "Check the address, or go back to the home page and start again.",
-      "backHome": "Back to home"
+      "badge": "Page not found",
+      "title": "We can't find this page",
+      "description": "The page does not exist, has been removed, or the address is wrong.",
+      "hint": "Check the address, or go back to the home page.",
+      "backHome": "Back to home page"
     },
     "error": {
-      "badge": "Something Went Wrong",
-      "title": "This page can’t be shown right now",
-      "description": "Something went wrong while loading this page. It wasn’t caused by anything you did.",
-      "hint": "Try refreshing in a moment, or go back to the home page and start again.",
-      "backHome": "Back to home"
+      "badge": "Something went wrong",
+      "title": "This page cannot be shown right now",
+      "description": "There was a problem while the page was loading. You did nothing wrong.",
+      "hint": "Refresh the page later, or go back to the home page.",
+      "backHome": "Back to home page"
     },
     "rules": {
-      "title": "Community Rules",
+      "title": "Community rules",
       "lastUpdated": "Last updated",
-      "badge": "Community Rules"
+      "badge": "Community"
     },
     "report": {
-      "badge": "Report",
+      "badge": "Report a violation",
       "title": "Report",
-      "subtitle": "Tell us about a user or group that breaks the community rules. The moderation team will look into it soon and keep your report confidential.",
-      "loginRequired": "Please log in before filing a report.",
-      "login": "Log in",
-      "targetType": "Reporting",
+      "subtitle": "If you find a user or a group that breaks the community rules, please tell us. The moderation team will handle it as soon as possible and keep your identity private.",
+      "loginRequired": "Please log in before you report.",
+      "login": "Go to login",
+      "targetType": "What to report",
       "targetUser": "User",
       "targetServer": "Group",
-      "targetId": "ID",
-      "targetIdPlaceholder": "The ID of the user or group",
+      "targetId": "User or group ID",
+      "targetIdPlaceholder": "ID of the user or group",
       "targetName": "Name",
       "targetNotFound": "No user or group has this ID",
       "reason": "Reason",
@@ -399,46 +467,47 @@
         "other": "Other"
       },
       "description": "Details",
-      "descriptionPlaceholder": "What happened, in which channel, and roughly when",
+      "descriptionPlaceholder": "Describe what happened, in which channel and at about what time",
       "screenshots": "Screenshots (optional)",
-      "submit": "Send report",
-      "submitting": "Sending…",
-      "success": "We received your report. Thank you for helping keep RiceCall safe.",
-      "submitAnother": "File another report",
+      "attachments": "Attachments (optional)",
+      "submit": "Submit report",
+      "submitting": "Submitting…",
+      "success": "We have received your report. Thank you for helping to keep RiceCall safe.",
+      "submitAnother": "Submit another report",
       "requiredField": "Please fill in \"{field}\"",
-      "submitError": "Could not send the report, please try again later",
-      "rulesLink": "Read the community rules"
+      "submitError": "Could not submit. Please try again later",
+      "rulesLink": "View the community rules"
     },
     "feedback": {
-      "badge": "Feedback",
+      "badge": "Your opinion",
       "title": "Feedback",
-      "subtitle": "Have a suggestion or ran into a problem with RiceCall? Let us know. The development team reads every message and will reply as soon as possible.",
+      "subtitle": "Do you have a suggestion or a problem with RiceCall? Tell us. The development team reads every message and replies as soon as possible.",
       "signedInAs": "Sending as {name}",
-      "nickname": "RiceCall nickname / account",
-      "version": "Version you are using",
-      "versionPlaceholder": "e.g. RiceCall 0.X.X, web version",
-      "content": "Feedback",
-      "contentPlaceholder": "Describe your suggestion or the problem you ran into",
+      "nickname": "RiceCall nickname/account",
+      "version": "Your current version",
+      "versionPlaceholder": "For example: RiceCall 0.X.X, web version",
+      "content": "Your feedback",
+      "contentPlaceholder": "Describe your suggestion or the problem",
       "attachments": "Attachments (optional)",
-      "contactConsent": "Are you willing to be contacted by us?",
+      "contactConsent": "May we contact you?",
       "contactYes": "Yes",
-      "contactNo": "No need",
-      "contact": "Contact information",
-      "contactPlaceholder": "e.g. RiceCall ID, Discord",
-      "submit": "Send",
-      "submitting": "Sending…",
+      "contactNo": "No, thanks",
+      "contact": "Contact details",
+      "contactPlaceholder": "For example: RiceCall ID, Discord",
+      "submit": "Submit",
+      "submitting": "Submitting…",
       "successTitle": "Thank you for your feedback!",
-      "successMessage": "We received your feedback and will look into it soon.",
+      "successMessage": "We have received your feedback and will handle it as soon as possible.",
       "submitAnother": "Send another",
-      "submitError": "Could not send, please try again later",
+      "submitError": "Could not submit. Please try again later",
       "requiredField": "Please fill in \"{field}\""
     },
     "vip": {
       "badge": {
-        "faq": "VIP FAQ",
-        "growth": "VIP Growth",
-        "privileges": "VIP Privileges",
-        "system": "VIP System"
+        "faq": "VIP Q&A",
+        "growth": "VIP growth",
+        "privileges": "VIP benefits",
+        "system": "VIP system"
       },
       "billing": {
         "badge": {
@@ -458,43 +527,44 @@
       "faq": {
         "items": {
           "q1": {
-            "question": "What is RC Voice VIP membership?",
-            "answer": "RC Voice VIP membership is a premium service that the RC Voice platform offers its users. You keep the regular free services, and by paying you get a better experience and more premium privileges beyond the free ones."
+            "question": "What is an RC Voice VIP membership?",
+            "answer": "An RC Voice VIP membership is a paid extra of the RC Voice platform. You keep all the usual free features and also get a better experience, with more benefits than the free ones."
           },
           "q2": {
-            "question": "What privileges do VIP members have?",
-            "answer": "There are 7 VIP privileges: an exclusive VIP badge, an RC level point multiplier, a higher friend limit, a higher voice group limit, a red nickname in the channel list, an exclusive profile card, and an exclusive popup at login. The privileges you get depend on your VIP level."
+            "question": "Which benefits does a VIP member get?",
+            "answer": "There are 7 VIP benefits: an exclusive VIP mark, an RC XP multiplier, a higher friend limit, a higher voice group limit, a red nickname in the channel list, an exclusive profile card, and an exclusive pop-up when you log in. The benefits depend on your VIP level."
           },
           "q3": {
-            "question": "When can I use my privileges after becoming a VIP member?",
-            "answer": "Your privileges take effect the moment your VIP membership is activated. A monthly membership lasts 30 days, and three-month, six-month and one-year memberships are also counted as 30 days per month. If you don't renew by the time your VIP membership expires, your VIP privileges end the next day."
+            "question": "When do the benefits start after I become a VIP member?",
+            "answer": "The benefits start the moment your VIP membership is activated. One month counts as 30 days, and three months, six months and one year are also counted as 30 days per month. If you do not renew before the VIP membership ends, the benefits stop on the next day."
           },
           "q5": {
-            "question": "What happens if I activate VIP again before my membership expires?",
-            "answer": "If your VIP membership hasn't expired, you can only activate the same VIP level or a higher one, not a lower one. The new period is added to your current expiration date."
+            "question": "What happens if I buy VIP again before my VIP membership ends?",
+            "answer": "While your VIP membership is active, you can only buy VIP of the same level or a higher one, not a lower one. The new time is added to your end date."
           },
           "q6": {
-            "question": "How is my friend limit calculated if I don't renew my VIP membership?",
-            "answer": "If your member privileges expire, your friend limit goes back to the default of 500 and you can't add new friends, but your existing friends won't be removed. To add new friends, you must first bring your number of friends below 500."
+            "question": "What happens to my friend limit if I do not renew VIP?",
+            "answer": "When your membership ends, your friend limit goes back to the default of 500. You cannot add new friends, but the friends you have are not removed. To add new friends, you must first have fewer than 500."
           }
         },
-        "title": "FAQs"
+        "title": "FAQ"
       },
       "growth": {
-        "calculationTitle": "How VIP growth is calculated",
+        "calculationTitle": "How VIP growth points are calculated",
         "dailyValues": {
           "monthly": "Monthly VIP",
           "quarterly": "Quarterly VIP",
           "yearly": "Yearly VIP"
         },
         "formula": {
-          "dailyGrowth": "Daily growth",
-          "eventBonus": "Event bonus growth",
-          "usageDays": "VIP days",
-          "vipGrowth": "VIP growth"
+          "dailyGrowth": "Growth points per day",
+          "eventBonus": "Growth points from events",
+          "usageDays": "Days with VIP",
+          "vipGrowth": "VIP growth points"
         },
-        "points": "VP",
-        "subtitle": "The more growth you earn, the higher your VIP level and the better your privileges!",
+        "points": "V points",
+        "pointsValue": "{count} V points",
+        "subtitle": "More growth points mean a higher VIP level and better benefits!",
         "title": "VIP growth system"
       },
       "privileges": {
@@ -506,11 +576,11 @@
         },
         "items": {
           "exclusiveCard": "Exclusive profile card",
-          "exclusivePopup": "Exclusive popup",
+          "exclusivePopup": "Exclusive pop-up",
           "friendLimit": "Friend limit",
-          "rcPoints": "RC level point multiplier",
+          "rcPoints": "RC XP multiplier",
           "redName": "Red nickname in the channel list",
-          "vipBadge": "Exclusive VIP badge",
+          "vipBadge": "Exclusive VIP mark",
           "voiceGroupLimit": "Voice group limit"
         },
         "multiplier": {
@@ -520,25 +590,25 @@
           "vip4": "2x",
           "vip5": "4x"
         },
-        "tableHeader": "Privilege",
-        "title": "Member privileges",
+        "tableHeader": "Benefits",
+        "title": "VIP benefits",
         "unlimited": "Unlimited",
         "voiceGroupExtra": {
           "vip4": "8 more voice groups",
           "vip5": "10 more voice groups"
         }
       },
-      "subtitle": "Pay for a better experience and enjoy more premium privileges",
+      "subtitle": "Get more out of RiceCall with a paid plan and extra benefits",
       "title": "VIP membership"
     },
     "status": {
       "badge": "Status",
-      "title": "Server Status"
+      "title": "Server status"
     }
   },
   "site": {
-    "title": "RiceCall - voice chat platform",
-    "description": "RiceCall is more than just a voice chat; it's also a fun gaming community.",
-    "keywords": "RC Voice, RiceCall, RC Voice Download, RC Software, Voice Software, Voice Chat, Guild Voice, Team Management, Team Chat, Dungeon Voice, Multi-person Voice Chat, Voice Chat, Team Voice, Game Voice, Online Karaoke, Online Network Karaoke, Game Guild, Online Education, RaidCall, РК, RC, download RaidCall, download RC"
+    "title": "RiceCall - a fun voice chat platform",
+    "description": "More than a great voice chat tool: RiceCall is also a fun gaming community.",
+    "keywords": "RC Voice, RiceCall, RC Voice download, RC software, voice software, voice chat, guild voice, team management, team chat, raid voice, group voice chat, team voice, game voice, online karaoke, game guild, online education, RaidCall, RC, download RaidCall, download RC"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "chat-with-members": "Chat with {{0}} members",
+  "chat-with-members": "Chatting with {{0}} members",
   "friend-page": "Friend list",
   "home-page": "Home",
   "join-discord-server": "Join our Discord server",
   "login-page": "Login page",
-  "server-page": "Group page",
+  "server-page": "Voice group chat",
   "un-login": "Not logged in",
   "user": "User: {{0}}",
-  "viewing-friend-page": "Viewing your friends list",
-  "viewing-home-page": "Viewing the home page"
+  "viewing-friend-page": "Browsing the friend list",
+  "viewing-home-page": "Browsing the home page"
 }

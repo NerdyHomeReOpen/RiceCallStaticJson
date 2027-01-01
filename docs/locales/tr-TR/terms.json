@@ -1,74 +1,77 @@
 {
-  "intro": "Bu Hizmet Şartları, RiceCall'a erişiminizi ve kullanımınızı düzenler.",
+  "intro": "Bu Kullanım Koşulları, RiceCall'u kullanımınızı düzenler.",
   "sections": [
     {
-      "title": "1. Kabul ve değişiklikler",
-      "items": ["Hizmeti yüklemek, giriş yapmak veya kullanmak bu Şartları kabul ettiğiniz anlamına gelir", "Bu Şartları güncelleyebiliriz; önemli değişiklikler bildirilecektir"]
+      "title": "1. Koşulların kabulü ve değişiklikler",
+      "items": ["Hizmeti kurarak, hizmete giriş yaparak veya hizmeti kullanarak bu koşulları kabul edersiniz", "Bu koşullar güncellenebilir; önemli değişiklikleri uygun bir yolla duyururuz"]
     },
     {
-      "title": "2. Hizmet",
-      "items": ["Gerçek zamanlı ses, sesli mesajlar, topluluklar ve ilgili özellikler", "Özellikler operasyonel veya güvenlik ihtiyaçları için eklenebilir/değiştirilebilir/askıya alınabilir"]
+      "title": "2. Hizmetin kapsamı",
+      "items": ["Gerçek zamanlı ses, sesli mesaj ve topluluk gibi özellikler", "İşletme veya güvenlik nedeniyle özellikler ekleyebilir, değiştirebilir veya durdurabiliriz"]
     },
     {
       "title": "3. Hesap ve güvenlik",
-      "items": ["Doğru bilgi sağlayın ve kimlik bilgilerinizi gizli tutun", "İzinsiz kullanımı bize bildirin; yetersiz yönetimden siz sorumlusunuz"]
+      "items": ["Doğru bilgi verin ve giriş bilgilerinizi iyi saklayın", "İzinsiz kullanımı hemen bildirin; kendi dikkatsizliğinizden siz sorumlusunuz"]
     },
     {
-      "title": "4. Kabul edilebilir kullanım",
+      "title": "4. Kullanım kuralları",
       "items": [
-        "Yasadışı/ihlâl içeriği yasaktır (taciz, dolandırıcılık, nefret, cinsel/çocuk istismarı)",
-        "Kötü amaçlı yazılım, saldırı, izinsiz erişim veya hizmet kesintisi yasaktır",
-        "Başkasının verilerini kazıma/izinsiz toplama veya dağıtma yasaktır",
-        "Kimliğe bürünme, spam veya izinsiz reklam yasaktır"
+        "Yasa dışı veya hak ihlali içeren içerik yayımlamayın (rahatsız etme, dolandırıcılık, nefret, cinsel içerik, çocuklarla ilgili uygunsuz içerik vb.)",
+        "Zararlı yazılım yaymayın, saldırmayın, izinsiz erişmeyin ve hizmete zarar vermeyin",
+        "Başkalarının verilerini izinsiz toplamayın ve yaymayın",
+        "Başkasının yerine geçmeyin, spam veya izinsiz reklam göndermeyin"
       ]
     },
     {
-      "title": "5. Sese özel şartlar",
+      "title": "5. Ses hizmetinin özel koşulları",
       "items": [
-        "Aramalar aktarımda şifreleme kullanır; içerik varsayılan olarak saklanmaz",
-        "Kayıtlar/mesajlar tutuldukları sürece saklanır",
-        "Transkripsiyon açık rıza gerektirir ve güvenilir işlemciler kullanılabilir",
-        "Kalite metrikleri teşhis için toplanabilir"
+        "Görüşmeler iletim sırasında şifrelenir ve içerikleri varsayılan olarak saklanmaz",
+        "Kayıtlar ve sesli mesajlar saklama süresi boyunca tutulur",
+        "Yazıya dökme özelliğinin açıkça etkinleştirilmesi gerekir ve güvenilir iş ortaklarına dayanabilir",
+        "Tanılama için kalite ölçümleri toplanabilir"
       ]
     },
     {
-      "title": "6. Ödemeler ve abonelikler (varsa)",
-      "items": ["Plan ücretleri ve yenileme kuralları satın alma sırasında gösterilir", "Ücretler, yasa gerektirmedikçe iade edilmez"]
+      "title": "6. Ödeme ve abonelik (geçerliyse)",
+      "items": ["Ücretler ve yenileme kuralları satın alma sayfasındaki gibidir", "Yasaların zorunlu kıldığı durumlar dışında ücretler iade edilmez"]
     },
     {
       "title": "7. Kullanıcı içeriği ve lisans",
-      "items": ["İçeriğinizden siz sorumlusunuz", "Hizmeti işletmek için bize münhasır olmayan, dünya çapında ve feshedilebilir bir lisans verirsiniz (yedekleme, iletim, gösterim)"]
+      "items": [
+        "Yüklediğiniz veya gönderdiğiniz içerikten siz sorumlusunuz",
+        "Hizmeti sunmak için gerektiği ölçüde içeriğinizi yedeklememize, iletmemize ve göstermemize izin verirsiniz (münhasır olmayan, dünya çapında, geri alınabilir)"
+      ]
     },
     {
-      "title": "8. Fikri mülkiyet hakları",
-      "paragraph": "Yazılım, logolar ve tasarım RiceCall'a veya lisans verenlerine aittir."
+      "title": "8. Fikri mülkiyet",
+      "paragraph": "Hizmetin yazılım, logo, tasarım ve diğer hakları RiceCall'a veya hak sahiplerine aittir."
     },
     {
-      "title": "9. Üçüncü taraf hizmetler",
-      "paragraph": "Üçüncü taraf hizmetler kendi şart/politikalarına tabidir."
+      "title": "9. Üçüncü taraf hizmetleri",
+      "paragraph": "Üçüncü taraf hizmetleri kendi koşullarına ve politikalarına tabidir."
     },
     {
-      "title": "10. Feragatname",
-      "paragraph": "Hizmet olduğu gibi ve mevcut olduğu kadarıyla sunulur; hiçbir garanti verilmez."
+      "title": "10. Sorumluluk reddi",
+      "paragraph": "Hizmet olduğu gibi ve kullanılabildiği ölçüde sunulur. Belirli bir amaca uygun, kesintisiz veya hatasız olacağını garanti etmeyiz."
     },
     {
-      "title": "11. Sorumluluk sınırlaması",
-      "paragraph": "Dolaylı/özel zararlardan sorumluluk yoktur; doğrudan zararlar belirtilen şekilde veya ücretsiz hizmetler için nominal bir üst sınır ile sınırlıdır."
+      "title": "11. Sorumluluğun sınırı",
+      "paragraph": "Yasaların izin verdiği en geniş ölçüde, dolaylı veya özel zararlardan sorumlu değiliz; doğrudan zararlar planınızda kararlaştırılan tutarla, ücretsiz hizmette ise sembolik bir tutarla sınırlıdır."
     },
     {
-      "title": "12. Askıya alma/sonlandırma",
-      "paragraph": "İhlaller veya riskler nedeniyle askıya alabilir/sonlandırabiliriz."
+      "title": "12. Sona erdirme ve askıya alma",
+      "paragraph": "Koşullara uymazsanız veya güvenliği ya da başkalarının haklarını tehlikeye atarsanız erişiminizi askıya alabilir veya sona erdirebiliriz."
     },
     {
-      "title": "13. Uygulanacak hukuk",
-      "paragraph": "Geçerliyse, yetki alanınıza ilişkin yerel eki inceleyin."
+      "title": "13. Geçerli hukuk ve yetkili mahkeme",
+      "paragraph": "Bulunduğunuz yerin yasaları ve mahkemeleri geçerlidir; ayrıntılar yerel ektedir (geçerliyse)."
     },
     {
-      "title": "14. Değişiklikler",
-      "paragraph": "Güncellemeler olabilir; kullanmaya devam etmek kabul ettiğiniz anlamına gelir."
+      "title": "14. Koşulların güncellenmesi",
+      "paragraph": "Bu koşullar güncellenebilir; hizmeti kullanmayı sürdürürseniz güncellemeyi kabul etmiş olursunuz."
     },
     {
-      "title": "15. İletişim",
+      "title": "15. Bize ulaşın",
       "paragraph": "support@ricecall.com"
     }
   ]

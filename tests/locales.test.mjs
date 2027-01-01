@@ -7,8 +7,14 @@ const DOCS_DIR = join(import.meta.dirname, '..', 'docs');
 const LOCALES_DIR = join(DOCS_DIR, 'locales');
 const SOURCE_LOCALE = 'zh-TW';
 const LOCALES = ['en-US', 'es-ES', 'fa-IR', 'ja-JP', 'pt-BR', 'ru-RU', 'tr-TR', 'zh-CN', 'zh-TW'];
-const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}/g;
+
+// <0/> stands for a part of the screen, <0>text</0> for a link or a colored text.
+const PLACEHOLDER = /\{\{[^{}]*\}\}|\{[^{}]*\}|<\/?\d+\/?>/g;
+
 const FINAL_COLON = /[:：]\s*$/;
+
+// Discord refuses the whole status when the text of a button is longer.
+const DISCORD_BUTTON_TEXT_MAX_LENGTH = 32;
 
 function getJsonFiles(dir) {
   return readdirSync(dir, { recursive: true })
@@ -38,7 +44,7 @@ function getEntries(value, path = []) {
 }
 
 function getPlaceholders(text) {
-  return [...new Set(text.match(PLACEHOLDER) ?? [])].sort();
+  return (text.match(PLACEHOLDER) ?? []).sort();
 }
 
 function getDifferences(label, actual, expected) {
@@ -108,7 +114,7 @@ test('no string under docs/ is empty', () => {
   assert.deepEqual(failures, []);
 });
 
-test('every translation uses the same placeholders as zh-TW', () => {
+test('every translation uses the same placeholders and tags as zh-TW, as many times', () => {
   const failures = [];
 
   for (const file of getLocaleFiles(SOURCE_LOCALE)) {
@@ -164,6 +170,20 @@ test('every locale has an invalid-country message in app.json', () => {
     const app = getLocaleJson(locale, 'app.json');
     return typeof app['invalid-country'] !== 'string' || app['invalid-country'].trim() === '';
   });
+
+  assert.deepEqual(failures, []);
+});
+
+test('the text of the Discord button fits in every locale', () => {
+  const failures = [];
+
+  for (const locale of LOCALES) {
+    const text = getLocaleJson(locale, 'rpc.json')['join-discord-server'];
+
+    if (text.length > DISCORD_BUTTON_TEXT_MAX_LENGTH) {
+      failures.push(`${locale}/rpc.json join-discord-server: ${text.length} characters, at most ${DISCORD_BUTTON_TEXT_MAX_LENGTH}: ${JSON.stringify(text)}`);
+    }
+  }
 
   assert.deepEqual(failures, []);
 });

@@ -1,12 +1,12 @@
 {
-  "chat-with-members": "{{0}}人のメンバーとチャット",
+  "chat-with-members": "{{0}} 人のメンバーとチャット中",
   "friend-page": "フレンドリスト",
   "home-page": "ホーム",
-  "join-discord-server": "Discord サーバーに参加する",
-  "login-page": "ログインページ",
-  "server-page": "グループチャット",
+  "join-discord-server": "Discord サーバーに参加",
+  "login-page": "ログイン画面",
+  "server-page": "ボイスグループでチャット",
   "un-login": "未ログイン",
   "user": "ユーザー: {{0}}",
-  "viewing-friend-page": "友達リストを表示する",
-  "viewing-home-page": "ホームページの表示"
+  "viewing-friend-page": "フレンドリストを見ています",
+  "viewing-home-page": "ホームを見ています"
 }

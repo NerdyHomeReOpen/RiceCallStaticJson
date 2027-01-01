@@ -22,7 +22,7 @@ yarn sort-json    # 只在要整理 key 順序時才跑
 
 PR 與推到 `main`、`dev` 時，GitHub Actions（`.github/workflows/verify.yml`）會跑 `yarn verify`。
 
-新增或修改 key：從 `dev` 開功能分支，先改 `docs/locales/zh-TW/`，同一個 PR 補齊其他語系的翻譯，`yarn verify` 通過後 PR 到 `dev`。
+新增或修改 key：從 `origin/dev` 開功能分支，先改 `docs/locales/zh-TW/`，同一個 PR 補齊其他語系的翻譯，`yarn verify` 通過後 PR 到 `dev`。
 
 ## 部署
 

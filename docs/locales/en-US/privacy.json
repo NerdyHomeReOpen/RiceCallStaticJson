@@ -1,74 +1,79 @@
 {
-  "intro": "This Privacy Policy explains how we collect, use, share and protect your information when using RiceCall.",
+  "intro": "This Privacy Policy explains how we collect, use, share and protect your data when you use RiceCall.",
   "sections": [
     {
       "title": "1. Scope",
-      "paragraph": "This policy applies to the RiceCall website, apps and features (real-time voice, voice messages, notifications, support)."
+      "paragraph": "This policy applies to the RiceCall website, apps and features (real-time voice, voice messages, notifications, support, etc.)."
     },
     {
       "title": "2. Data we collect",
       "items": [
-        "Account data (display name, id, avatar, country/region, birthday if provided, contact email)",
-        "Usage data (sign-in/out, feature clicks, error logs, reports/support requests)",
-        "Device & connection (device/OS/browser, language, time zone, IP, ISP, approximate location)",
-        "Voice data (encrypted media streams; recordings/messages while retained; quality metrics)",
-        "Cookies & similar tech (session, preferences, analytics, protection)"
+        "Account data (display name, ID, avatar, country/region, birthday <if provided>, contact email)",
+        "Usage data (log in/log out, clicks on features, error logs, reports and support requests)",
+        "Device and connection information (device, system and browser version, language, time zone, IP, ISP, approximate location)",
+        "Voice data (call streams are encrypted in transit; recordings and voice messages are stored for as long as you keep them; quality metrics)",
+        "Cookies and similar technologies (login, preferences, analytics, protection)"
       ]
     },
     {
       "title": "3. How we use data",
       "items": [
-        "Provide, operate and improve voice/community features",
-        "Authentication, security and abuse prevention",
+        "To provide, operate and improve the voice and community features",
+        "Identity verification, security and detection of abuse",
         "Performance monitoring, debugging and analytics",
-        "User support and handling reports",
-        "Legal compliance"
+        "User support and handling of reports",
+        "To meet legal obligations and requests from authorities"
       ]
     },
     {
-      "title": "4. Sharing",
-      "items": ["Vendors/Processors (cloud, CDN, RTC, analytics, monitoring) under contracts", "Legal requests", "Business transactions", "We do not sell personal data"]
-    },
-    {
-      "title": "5. Voice data",
+      "title": "4. Who we share data with",
       "items": [
-        "Transport encryption for calls; no default storage",
-        "Recordings/messages stored while retained",
-        "Transcription requires opt-in and trusted processors",
-        "Quality metrics are aggregated/anonymous"
+        "Processors and suppliers (cloud, CDN, RTC, analytics, monitoring) that are bound by contract",
+        "When the law or an authority requires it",
+        "Company transactions (merger, acquisition, transfer of assets)",
+        "We do not sell personal data"
       ]
     },
     {
-      "title": "6. Storage & retention",
-      "items": ["Data centers in various countries/regions", "Retention based on necessity and legal obligations"]
+      "title": "5. Handling of voice data",
+      "items": [
+        "Real-time calls are encrypted in transit and their content is not stored by default",
+        "Recordings and voice messages are kept for the retention period that you or the space set",
+        "Transcription must be explicitly enabled and may be done by trusted processors",
+        "Quality metrics are processed in aggregated or anonymous form"
+      ]
+    },
+    {
+      "title": "6. Storage location and retention",
+      "items": ["Data may be stored in data centers in different countries or regions", "We keep data only for as long as its purpose requires"]
     },
     {
       "title": "7. Your rights",
-      "paragraph": "Depending on law, rights may include access, rectification, deletion, restriction/objection, portability, and consent withdrawal. Contact us; identity verification may be required."
+      "paragraph": "Depending on your local law, you may have the right to access, correct or delete your data, to restrict or object to its processing, to data portability and to withdraw your consent; contact us to use these rights. For security, we may need to verify your identity."
     },
     {
-      "title": "8. Minors",
-      "paragraph": "If under the legal age, use with guardian consent and guidance."
+      "title": "8. Protection of minors",
+      "paragraph": "If you are under the legal age, use the service with the consent and guidance of your legal representative or guardian."
     },
     {
-      "title": "9. Security",
-      "paragraph": "Industry-standard measures; no system is perfectly secure."
+      "title": "9. Data security",
+      "paragraph": "We use technical and organizational measures that meet industry standards; however, no system can guarantee absolute security."
     },
     {
-      "title": "10. Third parties",
-      "paragraph": "Third-party services are governed by their own policies."
+      "title": "10. Third-party services",
+      "paragraph": "Third-party services process data under their own privacy policies. We recommend that you read them."
     },
     {
-      "title": "11. Cross-border",
-      "paragraph": "Appropriate safeguards such as SCCs where applicable."
+      "title": "11. Cross-border transfers",
+      "paragraph": "Where applicable, we use appropriate safeguards (such as standard contractual clauses)."
     },
     {
-      "title": "12. Changes",
-      "paragraph": "We may update this policy; material changes will be notified."
+      "title": "12. Updates to this policy",
+      "paragraph": "This policy may change; we will announce major changes in an appropriate way."
     },
     {
-      "title": "13. Contact",
-      "paragraph": "support@ricecall.com"
+      "title": "13. Contact us",
+      "paragraph": "Contact: support@ricecall.com"
     }
   ]
 }

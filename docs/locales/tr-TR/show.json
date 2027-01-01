@@ -1,15 +1,17 @@
 {
   "ui.flower": "Gül",
   "ui.flowerCooldownPrefix": "Yenilenme",
-  "ui.giftFailedTip": "Hediye gönderilemedi, daha sonra tekrar deneyin",
-  "ui.gifted": "hediye etti",
+  "ui.flowerCooldown": "{time} kaldı",
+  "ui.giftFailedTip": "Hediye gönderilemedi. Lütfen daha sonra yeniden deneyin",
+  "ui.gifted": "gönderdi",
+  "ui.giftLog": "[{sender}] {gift} gönderdi",
   "ui.heart": "Kalp",
-  "ui.heartCooldownTip": "Kalp {time} içinde yenilenecek",
+  "ui.heartCooldownTip": "{time} sonra yeni kalp",
   "ui.loading": "Yükleniyor…",
-  "ui.noAnchorTip": "Mikrofonda kimse yok",
-  "ui.noFlowersTip": "Gülünüz kalmadı, yenilenmesini bekleyin",
+  "ui.noAnchorTip": "Şu anda mikrofonu alan yok",
+  "ui.noFlowersTip": "Gülünüz kalmadı. Yenilenmesini bekleyin",
   "ui.settingsEffects": "Çiçek efektleri",
-  "ui.settingsGiftLog": "Hediye geçmişi",
+  "ui.settingsGiftLog": "Çiçek geçmişi",
   "ui.settingsTitle": "Ayarlar",
   "ui.to": "için"
 }

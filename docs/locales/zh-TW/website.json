@@ -46,8 +46,8 @@
     "login": "登入",
     "logout": "登出",
     "register": "註冊",
-    "account": "我的帳戶",
-    "closeMenu": "關閉菜單",
+    "account": "我的帳號",
+    "closeMenu": "關閉選單",
     "openMenu": "開啟選單",
     "selectLocale": "選擇語言",
     "darkMode": "深色模式",
@@ -80,7 +80,7 @@
           },
           "roomPerms": {
             "title": "房間與權限管理",
-            "desc": "主持人控制、發言權限、靜音與踢出"
+            "desc": "主持人控制、發言權限、禁言與踢出"
           },
           "crossPlatform": {
             "title": "跨平台支援",
@@ -143,6 +143,72 @@
           "q9": {
             "question": "我無法登入怎麼辦？",
             "answer": "請先確定自己下載的是最新版本，對照版本號，若持續發生請至 Discord 群「問題及建議」回報。"
+          }
+        },
+        "questions": {
+          "forgotPassword": {
+            "question": "忘記密碼怎麼辦？",
+            "answer": "在登入視窗按「[忘記密碼](/password/forget)」，輸入您的帳號，重設密碼的連結會寄到您綁定的信箱。沒看到信時，請先檢查垃圾郵件。"
+          },
+          "verificationMail": {
+            "question": "註冊後無法登入，或沒收到驗證信？",
+            "answer": "新帳號要先打開驗證信裡的連結，才能登入 App。沒收到時請先檢查垃圾郵件，再登入官方網站，在[個人檔案](/profile)按「綁定信箱」，就能重新寄送驗證信。"
+          },
+          "versionTooLow": {
+            "question": "顯示「版本過低」怎麼辦？",
+            "answer": "桌面版請到官方網站首頁下載最新版安裝，帳號和設定都會保留。網頁版重新整理頁面就會更新。"
+          },
+          "signedOutSuddenly": {
+            "question": "為什麼我突然被登出？",
+            "answer": "同一個帳號一次只能在一個地方登入，在別的電腦或網頁登入後，原本的會自動登出。如果不是您本人登入的，請立刻更改密碼。"
+          },
+          "devices": {
+            "question": "可以在哪些裝置上使用？",
+            "answer": "桌面版支援 Windows、macOS 和 Linux；不想安裝的話，可以用[網頁版](https://app.ricecall.com)。目前沒有手機 App。"
+          },
+          "securityWarning": {
+            "question": "安裝時跳出安全警告，是正常的嗎？",
+            "answer": "是。RiceCall 還沒有申請程式簽章，所以 Windows 和 macOS 會提醒您。請只從官方網站或 [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest) 下載；macOS 的安裝步驟寫在 GitHub 的下載頁。不放心的話，可以先用網頁版。"
+          },
+          "cannotHear": {
+            "question": "聽不到別人，或別人聽不到我？",
+            "answer": "打開右上角選單 → 系統設定 → 音頻音效：\n◎ 聽不到別人：確認「語音輸出設備」選對了，並確認喇叭沒有靜音。\n◎ 別人聽不到您：確認「語音輸入設備」選對了、已經按下「拿麥發言」，而且電腦允許 RiceCall 使用麥克風。"
+          },
+          "voiceInterrupted": {
+            "question": "聲音斷斷續續，或突然中斷？",
+            "answer": "通常是網路不穩，RiceCall 會自動重新連線。經常發生時，請改用有線網路，並關閉 VPN 再試一次。\n還是不行的話，請用桌面版右上角選單的「連線診斷」匯出報表，寫下發生的時間，一起附在[意見回饋](/feedback)裡。"
+          },
+          "cannotSpeak": {
+            "question": "按了「拿麥發言」，為什麼還是不能說話？",
+            "answer": "◎ 使用「按鍵說話」時，要按住設定的按鍵才會送出聲音。\n◎ 頻道是「排麥發言」時，要等輪到您。\n◎ 頻道可能不開放遊客發言，或管理員禁止了您的語音。"
+          },
+          "joinServer": {
+            "question": "怎麼加入語音群？",
+            "answer": "在首頁的搜尋框輸入語音群的名稱或 ID，點選搜尋結果就能進入。"
+          },
+          "createServer": {
+            "question": "可以建立幾個語音群？",
+            "answer": "一開始可以建立 3 個，每升 5 級多 1 個，最多 10 個。"
+          },
+          "cannotType": {
+            "question": "為什麼我不能在頻道裡打字？",
+            "answer": "群的管理員可以限制只有管理員能打字、禁止遊客打字，或要求遊客進頻道後等一段時間。想避免遊客的限制，可以申請成為會員。"
+          },
+          "levels": {
+            "question": "積分和等級怎麼計算？",
+            "answer": "在群裡每待 1 小時得到 1 點積分，不到 1 小時的時間會留到下次（24 小時內）。累計約 22 小時升到 10 級，約 107 小時升到 20 級，約 470 小時升到 30 級。"
+          },
+          "vip": {
+            "question": "怎麼獲得 VIP？",
+            "answer": "VIP 還沒有開放，開放時會在公告說明。"
+          },
+          "officialTeam": {
+            "question": "這是原本的 RC 語音官方嗎？",
+            "answer": "不是。我們是一群喜歡 RC 語音的人，重新做了一個很像的程式，和原本的團隊沒有關係。"
+          },
+          "reportProblem": {
+            "question": "遇到問題要去哪裡回報？",
+            "answer": "打開右上角選單 → 意見反饋，或到官方網站的「[意見回饋](/feedback)」。請寫下您的版本、發生的時間和步驟，並附上截圖。\n桌面版也可以附上記錄檔 `main.log`，位置是：\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
           }
         },
         "badge": "問答",
@@ -246,6 +312,7 @@
       "noData": "無資料",
       "clickChangeAvatar": "點擊更換頭像",
       "badgeShowTime": "展示至:",
+      "badgeShownUntil": "展示至 {date}",
       "permanent": "永久",
       "close": "關閉",
       "displayName": "顯示名稱",
@@ -338,10 +405,10 @@
       "passwordRequired": "密碼不能為空",
       "passwordMinLength": "密碼長度至少 8 碼",
       "passwordMaxLength": "密碼長度最多 20 碼",
-      "passwordInvalidFormat": "密碼只能包含英文、數字、特殊符號",
+      "passwordInvalidFormat": "密碼只能包含英文、數字和這些符號：@$!%*#?&",
       "usernameInvalidFormat": "暱稱只能包含中文、英文、數字",
-      "usernameMinLength": "使用者名稱長度至少 4 碼",
-      "usernameMaxLength": "使用者名稱長度最多 16 碼",
+      "usernameMinLength": "暱稱長度至少 1 碼",
+      "usernameMaxLength": "暱稱長度最多 32 碼",
       "usernameRequired": "請輸入暱稱"
     },
     "join": {
@@ -351,6 +418,7 @@
       "opening": "正在開啟 RiceCall...",
       "warning": "如果未自動跳轉，請確認是否已安裝 RiceCall",
       "tryConnect": "嘗試連線至語音群 ID：",
+      "connectingTo": "嘗試連線至語音群 ID：{id}",
       "retryOpen": "重新嘗試開啟RiceCall",
       "loading": "正在開啟...",
       "unsupported": "您的平台目前不受支援",
@@ -401,6 +469,7 @@
       "description": "詳細說明",
       "descriptionPlaceholder": "請描述發生了什麼、在哪個頻道、大約什麼時間",
       "screenshots": "截圖（選填）",
+      "attachments": "附件（選填）",
       "submit": "送出舉報",
       "submitting": "送出中…",
       "success": "已收到你的舉報，感謝協助維護 RiceCall。",
@@ -494,6 +563,7 @@
           "vipGrowth": "VIP成長值"
         },
         "points": "V點",
+        "pointsValue": "{count} V點",
         "subtitle": "成長值越高，VIP等級越高，特權就越高！",
         "title": "VIP成長體系"
       },
@@ -528,7 +598,7 @@
           "vip5": "多建10個語音群"
         }
       },
-      "subtitle": "通過付費獲得更好的付費體驗，享有更多增值特權",
+      "subtitle": "通過付費獲得更好的體驗，享有更多增值特權",
       "title": "VIP 會員系統"
     },
     "status": {

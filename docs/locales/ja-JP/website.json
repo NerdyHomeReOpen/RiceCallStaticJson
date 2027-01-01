@@ -10,10 +10,10 @@
     "closePopup": "ポップアップを閉じる",
     "upload": {
       "choose": "クリックしてファイルを選択",
-      "limit": "最大 {count} 件、1 件あたり {size} MB まで",
-      "remove": "ファイルを削除",
-      "tooMany": "添付できるファイルは最大 {count} 件です",
-      "tooLarge": "各ファイルは {size} MB 以下にしてください",
+      "limit": "最大 {count} 個、1 個 {size} MB まで",
+      "remove": "ファイルを外す",
+      "tooMany": "添付できるファイルは {count} 個までです",
+      "tooLarge": "ファイルは 1 個 {size} MB 以内にしてください",
       "invalidType": "このファイル形式には対応していません"
     },
     "ok": "OK",
@@ -25,163 +25,229 @@
     "sections": {
       "about": "関連情報",
       "more": "その他の情報",
-      "social": "コミュニティプラットフォーム"
+      "social": "SNS"
     },
     "links": {
-      "status": "サーバー状態",
+      "status": "サーバーの状態",
       "announcement": "公式お知らせ",
       "contact": "お問い合わせ",
       "privacy": "プライバシーポリシー",
       "terms": "利用規約"
     },
     "partnerLabel": "パートナー：{name}",
-    "copyright": "Copyright © {year} ricecall.com.tw. 無断転載を禁じます。",
+    "copyright": "Copyright © {year} ricecall.com.tw. All rights reserved.",
     "madeBy": "RiceCall が ♥ を込めて制作"
   },
   "nav": {
     "home": "ホーム",
-    "announcement": "公式お知らせ",
+    "announcement": "お知らせ",
     "contact": "お問い合わせ",
-    "status": "サーバーステータス",
+    "status": "サーバーの状態",
     "login": "ログイン",
     "logout": "ログアウト",
     "register": "新規登録",
-    "account": "アカウント情報",
+    "account": "マイアカウント",
     "closeMenu": "メニューを閉じる",
     "openMenu": "メニューを開く",
     "selectLocale": "言語を選択",
     "darkMode": "ダークモード",
-    "userAvatar": "ユーザーアバター"
+    "userAvatar": "ユーザーのアイコン"
   },
   "pages": {
     "home": {
-      "heroTitle": "ただのボイスツールじゃなく",
-      "heroSubtitle": "楽しいゲームコミュニティでもあるんです",
+      "heroTitle": "大人数で話せるだけじゃない",
+      "heroSubtitle": "楽しいゲームコミュニティです",
       "download": {
         "loading": "読み込み中...",
         "now": "今すぐダウンロード",
-        "unsupported": "お使いのプラットフォームは現在サポートされていません"
+        "unsupported": "お使いの環境にはまだ対応していません"
       },
       "features": {
-        "title": "ユニーク機能",
-        "subtitle": "充実した機能",
+        "title": "主な機能",
+        "subtitle": "豊富な機能",
         "items": {
           "multiCall": {
-            "title": "マルチ通話",
-            "desc": "低遅延で安定した接続、複数人の同時発言に対応"
+            "title": "大人数での通話",
+            "desc": "遅延が少なく安定した接続で、何人でも同時に話せます"
           },
           "voiceChat": {
             "title": "ボイスチャット",
-            "desc": "ノイズ除去、エコーキャンセル、自動ゲイン調整で、クリアな音声伝達"
+            "desc": "ノイズ除去、エコー除去、自動音量調整で、声をはっきり届けます"
           },
           "screenShare": {
-            "title": "画面共有（もうすぐ対応予定！）",
-            "desc": "ウィンドウ／全画面共有に対応、720p／1080pをサポート"
+            "title": "画面共有（近日公開）",
+            "desc": "ウィンドウや画面全体を 720p/1080p で共有できます"
           },
           "roomPerms": {
             "title": "ルームと権限の管理",
-            "desc": "ホストコントロール、発言権限、ミュートとキック"
+            "desc": "司会者による進行、発言権限、発言の禁止、キック"
           },
           "crossPlatform": {
-            "title": "クロスプラットフォーム対応",
-            "desc": "Windows / macOS / Linuxワンクリックでインストール"
+            "title": "さまざまな環境に対応",
+            "desc": "Windows / macOS / Linux、ワンクリックでインストール"
           },
           "lightweight": {
-            "title": "軽量＆高性能",
-            "desc": "低CPU・低メモリで、ゲーム中もスムーズにプレイ可能"
+            "title": "軽くて高性能",
+            "desc": "CPU とメモリの使用量が少なく、ゲーム中も快適です"
           }
         },
         "badge": "機能"
       },
       "interface": {
-        "title": "ゲームのために生まれたマルチボイス",
-        "desc": "RiceCall は低遅延でクリアな音声、複数人でも同時に通話可能",
-        "imageAlt": "RiceCall のスクリーンショット",
+        "title": "ゲームのために生まれた大人数通話",
+        "desc": "RiceCall は、遅延の少ないクリアな音声と大人数での通話を提供します",
+        "imageAlt": "RiceCall の画面",
         "close": "閉じる",
         "prev": "前の画像",
-        "next": "次の写真",
+        "next": "次の画像",
         "toggle": "画像を切り替える",
-        "badge": "インターフェース"
+        "badge": "画面"
       },
       "faq": {
         "title": "よくある質問",
         "subtitle": "よくある質問",
         "items": {
           "q1": {
-            "question": "個人の経験値を増やすにはどうすればよいですか？",
-            "answer": "個人の経験値はオンライン時間に応じて計算されます。\nRC にログイン後、1 時間ごとに 1 ポイントが加算され、1 日の最大加算ポイントは 24 です。\n1 時間未満の時間は次回に繰り越されます。\nポイントは毎日 8 時にシステムで更新されます。\nもし当日の 8 時に更新されなかった場合、未加算のポイントは翌日に繰り越されます。"
+            "question": "経験値はどうすれば増えますか？",
+            "answer": "経験値はオンラインの時間に応じて増えます。\nRC にログインすると、1 時間ごとに経験値が 1 増えます。1 日に増えるのは最大 24 です。\n1 時間に満たない時間は次回に繰り越されます。\n経験値は 1 日 1 回、午前 8 時に更新されます。\n思わぬ問題でその日の 8 時に更新されなかった場合は、翌日の更新時に加算されます。"
           },
           "q2": {
-            "question": "他の人の声が聞こえない / 自分の声が他の人に聞こえない",
-            "answer": "他の人の声が聞こえない場合は、次の手順で確認してください。\n\n◎ まず、ヘッドセットが正しく接続され、正常に動作するか確認します（RC の音声テスト機能で確認可能）。\n場所：画面左上 RC ボイス → システム設定 → オーディオ → 音声デバイス設定\n\n◎ 使用するデバイスが正しいか確認します：\n◆ 音が聞こえない場合：RC ボイス → システム設定 → オーディオで出力デバイスを調整\n◆ 他の人があなたの声を聞けない場合：同じ画面で入力デバイスを調整",
+            "question": "相手の声が聞こえない / 自分の声が相手に聞こえない場合は？",
+            "answer": "相手の声が聞こえない場合は、次の順に確認してください。\n\n◎ まず、ヘッドセットがきちんとつながっていて、正常に使えるか確認します（RC の音声テストで試せます）。\n  場所：ウィンドウ右上のメニュー → 設定 → オーディオ → 音声デバイスの設定\n\n◎ 正しいデバイスが選ばれているか確認します：\n  ◆ 音が聞こえない場合：設定 → オーディオで出力デバイスを変更してください\n  ◆ 自分の声が相手に聞こえない場合：同じ画面で入力デバイスを変更してください",
             "image": "/img/faqs/1.png"
           },
           "q3": {
-            "question": "ここは元のRCボイスの公式サイトですか？",
-            "answer": "いいえ、私たちは熱意あるチームであり、元の公式とは一切関係ありません。"
+            "question": "ここは元の RC ボイスの公式ですか？",
+            "answer": "いいえ。私たちは熱意ある人たちが集まったチームで、元の公式とは一切関係ありません。"
           },
           "q4": {
-            "question": "なぜボイスチャットグループがないのですか？",
-            "answer": "現在おすすめのボイスチャットグループはありません。暇なときは、10番や2000000番のグループを覗いてみてください。"
+            "question": "ボイスグループがないのはなぜですか？",
+            "answer": "今のところ、おすすめのボイスグループはありません。お時間があれば、10 や 2000000 をのぞいてみてください。"
           },
           "q5": {
             "question": "VIP はどうすれば取得できますか？",
-            "answer": "現在は購入できません。正式版リリース時に入手方法を提供する予定です。"
+            "answer": "現在は販売していません。正式版の公開時に購入方法をご案内します。"
           },
           "q6": {
-            "question": "レベルはどのくらいの頻度で上がりますか？",
+            "question": "レベルが上がるまでどのくらいかかりますか？",
             "answer": "[こちら](https://docs.google.com/spreadsheets/d/1HjZ9RMpSRFCDJiukbqbZWLg0OdOn-XnpVQQZM6JoCEs/edit?usp=sharing) をご覧ください。"
           },
           "q7": {
-            "question": "ログイン後にくるくる回る場合はどうすればよいですか？",
-            "answer": "ログアウトして再度ログインしてください。頻繁に発生する場合は、Discord の「問題と提案」グループで報告してください。"
+            "question": "ログイン後に読み込みが終わらない場合は？",
+            "answer": "一度ログアウトして、もう一度ログインしてください。何度も起こる場合は、Discord サーバーの「問題と提案」でお知らせください。"
           },
           "q8": {
-            "question": "エラーウィンドウが表示された場合はどうすればよいですか？",
-            "answer": "スクリーンショットを撮り、発生手順を添えて Discord の「問題と提案」グループで報告してください。"
+            "question": "エラー画面が出た場合は？",
+            "answer": "スクリーンショットを撮り、起きたときの操作を添えて、Discord サーバーの「問題と提案」でお知らせください。"
           },
           "q9": {
-            "question": "ログインできない場合はどうすればよいですか？",
-            "answer": "まず最新版をダウンロードしているか、バージョン番号を確認してください。問題が続く場合は、Discord の「問題と提案」グループで報告してください。"
+            "question": "ログインできない場合は？",
+            "answer": "まずバージョン番号を見て、最新バージョンかどうかを確認してください。それでも続く場合は、Discord サーバーの「問題と提案」でお知らせください。"
           }
         },
-        "badge": "FAQ",
+        "questions": {
+          "forgotPassword": {
+            "question": "パスワードを忘れた場合はどうすればいいですか？",
+            "answer": "ログイン画面で「[パスワードを忘れた](/password/forget)」を押し、アカウントを入力してください。連携したメールアドレスに、パスワードを再設定するリンクが届きます。メールが見つからない場合は、まず迷惑メールを確認してください。"
+          },
+          "verificationMail": {
+            "question": "登録後にログインできない、または認証メールが届かない場合は？",
+            "answer": "新しいアカウントは、認証メールのリンクを開くとアプリにログインできるようになります。届かない場合は、まず迷惑メールを確認してください。それから公式サイトにログインし、[プロフィール](/profile)で「メールを連携」を押すと、認証メールをもう一度送信できます。"
+          },
+          "versionTooLow": {
+            "question": "「バージョンが古すぎます」と表示された場合は？",
+            "answer": "デスクトップ版は、公式サイトのトップページから最新バージョンをダウンロードしてインストールしてください。アカウントと設定はそのまま残ります。Web 版は、ページを再読み込みすると更新されます。"
+          },
+          "signedOutSuddenly": {
+            "question": "突然ログアウトされたのはなぜですか？",
+            "answer": "同じアカウントで同時にログインできるのは一か所だけです。別のパソコンや Web ページでログインすると、元のほうは自動的にログアウトされます。ご自身によるログインでない場合は、すぐにパスワードを変更してください。"
+          },
+          "devices": {
+            "question": "どのデバイスで使えますか？",
+            "answer": "デスクトップ版は Windows、macOS、Linux に対応しています。インストールしたくない場合は、[Web 版](https://app.ricecall.com)を使えます。スマートフォン用アプリは今のところありません。"
+          },
+          "securityWarning": {
+            "question": "インストール時にセキュリティ警告が出ますが、正常ですか？",
+            "answer": "はい。RiceCall はまだコード署名を申請していないため、Windows と macOS が警告を表示します。必ず公式サイトまたは [GitHub](https://github.com/NerdyHomeReOpen/RiceCall/releases/latest) からダウンロードしてください。macOS のインストール手順は GitHub のダウンロードページに書いてあります。心配な場合は、まず Web 版をお使いください。"
+          },
+          "cannotHear": {
+            "question": "相手の声が聞こえない、または自分の声が相手に聞こえない場合は？",
+            "answer": "右上のメニュー → 設定 → オーディオを開いてください。\n◎ 相手の声が聞こえない：「出力デバイス」が正しく選ばれていること、スピーカーがミュートになっていないことを確認してください。\n◎ 自分の声が相手に聞こえない：「入力デバイス」が正しく選ばれていること、「マイクを取る」を押していること、パソコンが RiceCall にマイクの使用を許可していることを確認してください。"
+          },
+          "voiceInterrupted": {
+            "question": "音声が途切れる、または突然聞こえなくなる場合は？",
+            "answer": "多くの場合、ネットワークが不安定なことが原因です。RiceCall は自動的に再接続します。頻繁に起こる場合は、有線接続に切り替え、VPN をオフにしてもう一度お試しください。\nそれでも直らない場合は、デスクトップ版の右上のメニューにある「接続診断」でレポートを出力し、発生した時刻を書いて、一緒に[フィードバック](/feedback)に添えてください。"
+          },
+          "cannotSpeak": {
+            "question": "「マイクを取る」を押したのに話せないのはなぜですか？",
+            "answer": "◎ 「プッシュトゥトーク」を使っている場合は、設定したキーを押している間だけ音声が送信されます。\n◎ チャンネルが「順番モード」の場合は、自分の順番が来るまでお待ちください。\n◎ チャンネルがゲストの発言を許可していないか、管理者があなたの発言を禁止している可能性があります。"
+          },
+          "joinServer": {
+            "question": "ボイスグループに参加するには？",
+            "answer": "ホーム画面の検索欄にボイスグループの名前または ID を入力し、検索結果をクリックすると入れます。"
+          },
+          "createServer": {
+            "question": "ボイスグループはいくつ作成できますか？",
+            "answer": "最初は 3 個まで作成できます。レベルが 5 上がるごとに 1 個増え、最大 10 個です。"
+          },
+          "cannotType": {
+            "question": "チャンネルで文字を入力できないのはなぜですか？",
+            "answer": "グループの管理者は、管理者だけが文字を送れるようにしたり、ゲストの書き込みを禁止したり、チャンネルに入ったゲストにしばらく待つよう求めたりできます。ゲストの制限を避けたい場合は、メンバー申請ができます。"
+          },
+          "levels": {
+            "question": "経験値とレベルはどのように計算されますか？",
+            "answer": "グループに 1 時間いるごとに経験値が 1 増えます。1 時間に満たない時間は次回（24 時間以内）に繰り越されます。グループにいた時間の合計が約 22 時間でレベル 10、約 107 時間でレベル 20、約 470 時間でレベル 30 になります。"
+          },
+          "vip": {
+            "question": "VIP はどうすれば取得できますか？",
+            "answer": "VIP はまだ提供していません。開始する際にお知らせでご説明します。"
+          },
+          "officialTeam": {
+            "question": "元の RC ボイスの公式ですか？",
+            "answer": "いいえ。私たちは RC ボイスが好きな人たちの集まりで、よく似たソフトを新しく作りました。元のチームとは関係ありません。"
+          },
+          "reportProblem": {
+            "question": "問題が起きたときはどこに報告すればいいですか？",
+            "answer": "右上のメニュー → フィードバックを開くか、公式サイトの「[フィードバック](/feedback)」からお送りください。お使いのバージョン、発生した時刻と手順を書き、スクリーンショットを添えてください。\nデスクトップ版では、ログファイル `main.log` も添えられます。場所は次のとおりです。\n◎ Windows：`%APPDATA%\\RiceCall\\logs`\n◎ macOS：`~/Library/Application Support/RiceCall/logs`"
+          }
+        },
+        "badge": "Q&A",
         "imageAlt": "よくある質問の説明画像"
       }
     },
     "announcement": {
       "title": "公式お知らせ",
-      "empty": "現在お知らせはありません",
-      "error": "お知らせの取得に失敗しました",
+      "empty": "お知らせはまだありません",
+      "error": "お知らせを読み込めませんでした",
       "backToList": "お知らせ一覧に戻る",
-      "notFound": "このお知らせは見つかりません",
-      "emptyDesc": "このお知らせには、現在表示できる内容がありません。",
-      "notFoundDesc": "ご覧の通知は存在しないか、削除されています。お知らせ一覧に戻って最新の通知をご確認ください。",
-      "gotoLink": "関連リンクへ移動",
+      "notFound": "お知らせが見つかりません",
+      "emptyDesc": "このお知らせには、今のところ表示できる内容がありません。",
+      "notFoundDesc": "お探しのお知らせは存在しないか、削除されました。一覧に戻って最新のお知らせをご覧ください。",
+      "gotoLink": "関連リンクを開く",
       "badge": "お知らせ",
-      "readMore": "もっと見る",
+      "readMore": "続きを読む",
       "preview": "プレビュー：{title}",
-      "noContent": "内容がありません"
+      "noContent": "内容はまだありません"
     },
     "contact": {
       "title": "お問い合わせ",
-      "empty": "情報はありません。",
+      "empty": "情報はまだありません",
       "jobs": {
-        "CEO": "CEO",
-        "CTO": "CTO",
-        "COO-taiwan": "COO-台湾",
-        "COO-russia": "COO-ロシア",
-        "COO-brazil": "COO-ブラジル",
-        "COO-iran": "イラン最高執行責任者",
-        "COO-turkey": "トルコ最高執行責任者",
-        "COO-spain": "スペイン最高執行責任者",
-        "customer-service": "カスタマーサービス",
-        "developer": "開発者",
-        "machine-network": "機器ネットワークの管理",
+        "CEO": "最高経営責任者",
+        "CTO": "最高技術責任者",
+        "COO-taiwan": "台湾 最高執行責任者",
+        "COO-russia": "ロシア 最高執行責任者",
+        "COO-brazil": "ブラジル 最高執行責任者",
+        "COO-iran": "イラン 最高執行責任者",
+        "COO-turkey": "トルコ 最高執行責任者",
+        "COO-spain": "スペイン 最高執行責任者",
+        "customer-service": "サポート",
+        "developer": "開発",
+        "machine-network": "機器・ネットワーク",
         "technical-support": "技術サポート"
       },
-      "badge": "お問い合わせ",
-      "error": "連絡先情報を読み込めませんでした。しばらくしてからもう一度お試しください",
+      "badge": "連絡先",
+      "error": "連絡先の情報を読み込めませんでした。しばらくしてからもう一度お試しください",
       "ricecallId": "RiceCall ID"
     },
     "privacy": {
@@ -192,290 +258,293 @@
     "terms": {
       "title": "利用規約",
       "lastUpdated": "最終更新",
-      "badge": "規約"
+      "badge": "利用条件"
     },
     "register": {
-      "title": "新規登録",
-      "subtitle": "以下の情報を入力して、RiceCall の利用を開始してください。",
+      "title": "アカウントを作成",
+      "subtitle": "次の情報を入力して、RiceCall を始めましょう。",
       "fields": {
         "username": "ニックネーム",
-        "account": "アカウント名",
+        "account": "アカウント",
         "password": "パスワード",
-        "confirm": "パスワード確認",
+        "confirm": "パスワード（確認）",
         "email": "メールアドレス"
       },
-      "submit": "アカウント作成",
+      "submit": "アカウントを作成",
       "submitting": "登録中...",
       "errors": {
-        "passwordNotMatch": "パスワードが一致しません",
-        "networkError": "ネットワークまたはサーバーエラーです。しばらくしてからもう一度お試しください",
+        "passwordNotMatch": "2 つのパスワードが一致しません",
+        "networkError": "ネットワークまたはサーバーに問題があります。しばらくしてからもう一度お試しください",
         "invalidEmail": "メールアドレスの形式が正しくありません"
       }
     },
     "login": {
-      "backHome": "ホームに戻る",
+      "backHome": "トップページに戻る",
       "title": "ログイン",
-      "subtitle": "続行するには詳細を入力してください。",
+      "subtitle": "続けるには情報を入力してください。",
       "fields": {
-        "account": "アカウント名",
+        "account": "アカウント",
         "password": "パスワード"
       },
       "submit": "ログイン",
       "submitting": "ログイン中...",
       "forgetPassword": "パスワードを忘れた",
       "errors": {
-        "invalid-account-or-password": "ユーザー名またはパスワードが無効です"
+        "invalid-account-or-password": "アカウントまたはパスワードが正しくありません"
       }
     },
     "profile": {
       "title": "プロフィール",
       "level": "レベル",
-      "badgesTitle": "バッジ",
+      "badgesTitle": "バッジ一覧",
       "serversTitle": "ボイスグループ",
       "groupsTitle": "ボイスグループ",
       "tabs": {
         "recent": "最近",
-        "joined": "参加",
-        "managed": "管理された"
+        "joined": "参加中",
+        "managed": "管理中"
       },
       "editOpen": "編集",
       "editClose": "編集を閉じる",
       "cancel": "キャンセル",
       "save": "保存",
-      "empty": "データなし",
+      "empty": "何もありません",
       "noData": "データなし",
-      "clickChangeAvatar": "クリックしてアバターを変更",
+      "clickChangeAvatar": "クリックしてアイコンを変更",
       "badgeShowTime": "表示期限:",
-      "permanent": "永久",
+      "badgeShownUntil": "{date} まで表示",
+      "permanent": "無期限",
       "close": "閉じる",
       "displayName": "表示名",
       "birthDate": "生年月日",
       "gender": "性別",
-      "genderMale": "男",
+      "genderMale": "男性",
       "genderFemale": "女性",
-      "country": "国/地域",
+      "country": "国",
       "select": "選択",
-      "signature": "署名",
+      "signature": "ひとこと",
       "about": "自己紹介",
       "displayId": "ユーザー名",
       "email": "メールアドレス",
       "permission": "権限",
       "uploadCancel": "キャンセル",
-      "uploadApplyNoCrop": "切り取らずに適用",
+      "uploadApplyNoCrop": "切り抜かずに適用",
       "uploading": "アップロード中...",
       "uploadApply": "適用",
-      "uploadFailed": "アップロードに失敗しました",
-      "emailTitle": "メール",
-      "newEmailTitle": "新しいメール",
-      "emailNotBound": "メールはバインドされていません",
+      "uploadFailed": "アップロードできませんでした",
+      "emailTitle": "メールアドレス",
+      "newEmailTitle": "新しいメールアドレス",
+      "emailNotBound": "メール未連携",
       "emailBound": "メール連携済み",
-      "emailAction": "メールのバインド/変更",
-      "emailBindAction": "メールをバインド",
-      "emailChangeAction": "変更",
+      "emailAction": "メールを連携/変更",
+      "emailBindAction": "メールを連携",
+      "emailChangeAction": "メールを変更",
       "emailInputPlaceholder": "メールアドレスを入力してください",
-      "emailCode": "検証コード",
-      "emailSendCode": "コードを送信",
+      "emailCode": "認証コード",
+      "emailSendCode": "認証コードを送信",
       "emailSending": "送信中...",
-      "emailBindConfirm": "バインドを確認",
-      "emailBinding": "バインディング...",
-      "emailSendLink": "確認リンクを送信",
+      "emailBindConfirm": "連携する",
+      "emailBinding": "連携中...",
+      "emailSendLink": "認証リンクを送信",
       "emailSendingLink": "送信中...",
-      "emailOld": "元のメールボックス",
-      "emailOldPlaceholder": "現在リンクされているメールアドレスを入力してください。",
-      "emailOldMismatch": "元のメールアドレスが間違っています。",
-      "emailVerifyTitle": "確認メール",
-      "emailBindTitle": "メールをバインド",
-      "emailChangeTitle": "メールアドレスを変更する",
+      "emailOld": "現在のメールアドレス",
+      "emailOldPlaceholder": "連携中のメールアドレスを入力してください",
+      "emailOldMismatch": "現在のメールアドレスが正しくありません",
+      "emailVerifyTitle": "メールアドレスの認証",
+      "emailBindTitle": "メールアドレスの連携",
+      "emailChangeTitle": "メールアドレスの変更",
       "emailPageSubmit": "送信",
-      "emailChangeSuccess": "メールアドレスが正常に変更されました。",
-      "emailBindFailed": "バインドに失敗したか、リンクが無効です。新しいバインドリンクをリクエストしてください。",
-      "emailGoProfile": "個人プロフィールに戻る",
-      "emailVerifying": "検証中です...",
-      "passwordReset": "パスワードを変更する",
-      "passwordBindAction": "パスワードをバインドする",
-      "recaptchaFailed": "reCAPTCHA 検証に失敗しました。しばらくしてからもう一度お試しください。",
+      "emailChangeSuccess": "メールアドレスを変更しました！",
+      "emailBindFailed": "連携できなかったか、リンクの期限が切れました。連携リンクをもう一度請求してください",
+      "emailGoProfile": "プロフィールに戻る",
+      "emailVerifying": "認証中...",
+      "passwordReset": "パスワードを変更",
+      "passwordBindAction": "パスワードを設定",
+      "recaptchaFailed": "reCAPTCHA の認証に失敗しました。しばらくしてからもう一度お試しください",
       "emailSuccess": "メールアドレスを更新しました",
       "serverModal": {
-        "createdAt": "作成日時",
-        "notice": "グループ通知",
-        "wealth": "富の値"
+        "createdAt": "作成日",
+        "notice": "グループからの通知",
+        "wealth": "財産"
       },
       "birthDateInvalid": "生年月日が正しくありません",
-      "cropZoom": "ズーム",
+      "cropZoom": "拡大・縮小",
       "emailVerifyBadge": "メール認証",
       "emailBindBadge": "メール連携",
       "emailChangeBadge": "メール変更"
     },
     "forget": {
       "forgetTitle": "パスワードを忘れた",
-      "enterAccount": "アカウント番号を入力すると、リンクされたメールアドレスにパスワードリセットリンクが送信されます。",
+      "enterAccount": "アカウントを入力してください。連携したメールアドレスに、パスワードを再設定するリンクを送信します。",
       "account": "アカウント",
-      "sendEmail": "リセットリンクを送信",
+      "sendEmail": "再設定リンクを送信",
       "sendingEmail": "送信中...",
       "backLogin": "ログインに戻る"
     },
     "password": {
-      "resetTitle": "パスワードをリセットする",
-      "verifyProcessing": "検証中です...",
-      "verifyFailed": "検証に失敗したか、リンクが無効です。再度リクエストしてください。",
+      "resetTitle": "パスワードの再設定",
+      "verifyProcessing": "認証中...",
+      "verifyFailed": "認証に失敗したか、リンクの期限が切れました。もう一度請求してください。",
       "fields": {
         "newPassword": "新しいパスワード",
-        "confirmPassword": "新しいパスワードを確認"
+        "confirmPassword": "新しいパスワード（確認）"
       },
       "submit": "送信",
       "submitting": "送信中...",
       "errors": {
-        "passwordMismatch": "2つのパスワードが一致しませんでした。",
-        "passwordTooShort": "パスワードは 8 文字以上である必要があります。"
+        "passwordMismatch": "2 つのパスワードが一致しません",
+        "passwordTooShort": "パスワードは 8 文字以上にしてください"
       },
       "badge": "パスワード再設定"
     },
     "valid": {
-      "accountRequired": "アカウントは空にできません",
-      "accountMinLength": "アカウントの長さは 4 文字以上である必要があります。",
-      "accountMaxLength": "アカウントの長さは最大16文字です",
-      "accountInvalidFormat": "アカウントには文字、数字、アンダースコア、ピリオドのみを含めることができます。",
-      "passwordRequired": "パスワードは空欄にできません",
-      "passwordMinLength": "パスワードは 8 文字以上である必要があります。",
-      "passwordMaxLength": "パスワードの長さは最大 20 文字です。",
-      "passwordInvalidFormat": "パスワードには、英数字、数字、特殊記号のみを含めることができます。",
-      "usernameInvalidFormat": "ニックネームには中国語、英語、数字のみ使用できます",
-      "usernameMinLength": "ユーザー名は 4 文字以上である必要があります。",
-      "usernameMaxLength": "ユーザー名は最大 16 文字まで使用できます。",
+      "accountRequired": "アカウント名を入力してください",
+      "accountMinLength": "アカウント名は 4 文字以上にしてください",
+      "accountMaxLength": "アカウント名は 16 文字以内にしてください",
+      "accountInvalidFormat": "アカウント名に使えるのは英数字、アンダーバー、ピリオドだけです",
+      "passwordRequired": "パスワードを入力してください",
+      "passwordMinLength": "パスワードは 8 文字以上にしてください",
+      "passwordMaxLength": "パスワードは 20 文字以内にしてください",
+      "passwordInvalidFormat": "パスワードに使えるのは英数字と次の記号だけです：@$!%*#?&",
+      "usernameInvalidFormat": "ニックネームに使えるのは中国語、英字、数字だけです",
+      "usernameMinLength": "ニックネームは 1 文字以上にしてください",
+      "usernameMaxLength": "ニックネームは 32 文字以内にしてください",
       "usernameRequired": "ニックネームを入力してください"
     },
     "join": {
-      "joinTitle": "ボイスグループに参加する",
-      "readyingOpen": "RiceCall を開始する準備をしています...",
-      "invalidSid": "無効なSID",
-      "opening": "RiceCall を開始しています...",
-      "warning": "自動的にリダイレクトされない場合は、RiceCall がインストールされているかどうかを確認してください。",
-      "tryConnect": "音声グループ ID に接続してみます:",
-      "retryOpen": "RiceCallを再起動してみてください",
-      "loading": "起動...",
-      "unsupported": "お使いのプラットフォームは現在サポートされていません。",
-      "badge": "グループに参加"
+      "joinTitle": "ボイスグループに入る",
+      "readyingOpen": "RiceCall を開く準備をしています...",
+      "invalidSid": "グループ ID が正しくありません",
+      "opening": "RiceCall を開いています...",
+      "warning": "自動的に切り替わらない場合は、RiceCall がインストールされているか確認してください",
+      "tryConnect": "接続先のボイスグループ ID：",
+      "connectingTo": "ID {id} のボイスグループに接続しています",
+      "retryOpen": "もう一度 RiceCall を開く",
+      "loading": "起動中...",
+      "unsupported": "お使いの環境にはまだ対応していません",
+      "badge": "ボイスグループに参加"
     },
     "notFound": {
       "badge": "ページが見つかりません",
       "title": "このページは見つかりません",
-      "description": "お探しのページは存在しないか、削除されたか、アドレスが間違っています。",
-      "hint": "アドレスを確認するか、ホームに戻ってやり直してください。",
-      "backHome": "ホームに戻る"
+      "description": "ページが存在しないか、削除されたか、URL が間違っています。",
+      "hint": "URL を確認するか、トップページに戻ってください。",
+      "backHome": "トップページに戻る"
     },
     "error": {
       "badge": "エラーが発生しました",
-      "title": "このページは現在表示できません",
-      "description": "ページの読み込み中に問題が発生しました。お客様の操作が原因ではありません。",
-      "hint": "しばらくしてから再読み込みするか、ホームに戻ってやり直してください。",
-      "backHome": "ホームに戻る"
+      "title": "このページは今は表示できません",
+      "description": "ページの読み込み中に問題が起きました。お客様の操作が原因ではありません。",
+      "hint": "しばらくしてから再読み込みするか、トップページに戻ってください。",
+      "backHome": "トップページに戻る"
     },
     "rules": {
-      "title": "コミュニティルール",
+      "title": "利用ルール",
       "lastUpdated": "最終更新",
-      "badge": "ルール"
+      "badge": "コミュニティのルール"
     },
     "report": {
-      "badge": "レポート",
+      "badge": "違反の通報",
       "title": "通報",
-      "subtitle": "コミュニティルールに違反しているユーザーやグループを見つけたら、お知らせください。運営チームができるだけ早く対応し、通報者の情報は秘密にします。",
-      "loginRequired": "通報するにはログインしてください。",
-      "login": "ログインする",
-      "targetType": "通報対象",
+      "subtitle": "利用ルールに違反するユーザーやグループを見つけたら、お知らせください。運営チームができるだけ早く対応し、通報した方の情報は秘密にします。",
+      "loginRequired": "通報するには、先にログインしてください。",
+      "login": "ログインへ",
+      "targetType": "通報の対象",
       "targetUser": "ユーザー",
       "targetServer": "グループ",
-      "targetId": "対象 ID",
+      "targetId": "対象の ID",
       "targetIdPlaceholder": "ユーザーまたはグループの ID",
       "targetName": "名前",
-      "targetNotFound": "対象が見つかりません。ID をご確認ください",
+      "targetNotFound": "対象が見つかりません。ID を確認してください",
       "reason": "理由",
       "reasons": {
         "harassment": "暴言・嫌がらせ",
-        "sexual": "性的・不適切なコンテンツ",
+        "sexual": "わいせつ・不適切な内容",
         "scam": "詐欺",
-        "spam": "広告・スパム",
+        "spam": "広告・連続投稿",
         "impersonation": "なりすまし",
         "cheating": "チート・攻撃",
         "other": "その他"
       },
-      "description": "詳細",
-      "descriptionPlaceholder": "何が起きたか、どのチャンネルで、おおよそいつ頃かを記入してください",
+      "description": "詳しい説明",
+      "descriptionPlaceholder": "何が起きたか、どのチャンネルか、いつごろかを書いてください",
       "screenshots": "スクリーンショット（任意）",
-      "submit": "通報する",
+      "attachments": "添付ファイル（任意）",
+      "submit": "通報を送信",
       "submitting": "送信中…",
-      "success": "通報を受け付けました。RiceCall の安全維持にご協力いただきありがとうございます。",
-      "submitAnother": "続けて通報する",
+      "success": "通報を受け付けました。RiceCall を守るためのご協力に感謝します。",
+      "submitAnother": "もう 1 件通報する",
       "requiredField": "「{field}」を入力してください",
-      "submitError": "送信に失敗しました。しばらくしてからもう一度お試しください",
-      "rulesLink": "コミュニティルールを見る"
+      "submitError": "送信できませんでした。しばらくしてからもう一度お試しください",
+      "rulesLink": "利用ルールを見る"
     },
     "feedback": {
-      "badge": "フィードバック",
-      "title": "ご意見・ご要望",
-      "subtitle": "RiceCall へのご提案や不具合があれば、お知らせください。開発チームがすべて確認し、できるだけ早く返信します。",
+      "badge": "ご意見",
+      "title": "フィードバック",
+      "subtitle": "RiceCall へのご提案や問題があれば、お知らせください。開発チームが 1 件ずつ確認し、できるだけ早く返信します。",
       "signedInAs": "{name} のアカウントで送信します",
-      "nickname": "RiceCall のニックネーム／アカウント",
-      "version": "ご利用中のバージョン",
+      "nickname": "RiceCall のニックネーム/アカウント",
+      "version": "お使いのバージョン",
       "versionPlaceholder": "例：RiceCall 0.X.X、Web 版",
-      "content": "フィードバック内容",
-      "contentPlaceholder": "ご提案や発生した問題を記入してください",
+      "content": "内容",
+      "contentPlaceholder": "ご提案、または起きた問題を書いてください",
       "attachments": "添付ファイル（任意）",
-      "contactConsent": "こちらからご連絡してもよろしいですか？",
+      "contactConsent": "こちらから連絡してもよろしいですか？",
       "contactYes": "はい",
-      "contactNo": "不要",
-      "contact": "連絡先",
+      "contactNo": "不要です",
+      "contact": "連絡方法",
       "contactPlaceholder": "例：RiceCall ID、Discord",
       "submit": "送信",
       "submitting": "送信中…",
-      "successTitle": "フィードバックありがとうございます！",
+      "successTitle": "フィードバックをありがとうございます！",
       "successMessage": "フィードバックを受け付けました。できるだけ早く対応します。",
-      "submitAnother": "もう一件送信する",
-      "submitError": "送信に失敗しました。しばらくしてからもう一度お試しください",
+      "submitAnother": "もう 1 件送る",
+      "submitError": "送信できませんでした。しばらくしてからもう一度お試しください",
       "requiredField": "「{field}」を入力してください"
     },
     "vip": {
       "badge": {
-        "faq": "VIP FAQ",
-        "growth": "VIP 成長",
+        "faq": "VIP Q&A",
+        "growth": "VIP の成長",
         "privileges": "VIP 特典",
-        "system": "VIP システム"
+        "system": "VIP の仕組み"
       },
       "billing": {
         "badge": {
-          "quarterly": "10%お得",
+          "quarterly": "10% お得",
           "yearly": "一番お得"
         },
         "buyNow": "今すぐ購入",
         "comingSoon": "近日公開",
-        "monthly": "1か月",
-        "per3Months": "3か月ごと",
+        "monthly": "1 か月",
+        "per3Months": "3 か月ごと",
         "perMonth": "毎月",
         "perYear": "毎年",
-        "quarterly": "3か月",
-        "yearly": "1年",
+        "quarterly": "3 か月",
+        "yearly": "1 年",
         "price": "NT$ {price}"
       },
       "faq": {
         "items": {
           "q1": {
-            "question": "RCボイスの VIP 会員とは何ですか？",
-            "answer": "RCボイスの VIP 会員は、RCボイスがユーザーに提供する有料の付加サービスです。通常の無料サービスはそのままに、より快適な体験と、無料の特典にはないさまざまな特典をお楽しみいただけます。"
+            "question": "RC ボイスの VIP 会員とは何ですか？",
+            "answer": "RC ボイスの VIP 会員は、RC ボイスが提供する有料の追加サービスです。通常の無料サービスに加えて、より快適な使い心地と、無料の範囲を超える多くの特典を利用できます。"
           },
           "q2": {
             "question": "VIP 会員にはどのような特典がありますか？",
-            "answer": "VIP 会員の特典は全部で 7 種類あります。専用 VIP マーク、RC レベルポイント倍増、フレンド数の上限アップ、ボイスグループ作成数の上限アップ、チャンネルリストでニックネームを赤く表示、専用プロフィールカード、ログイン時の専用ポップアップです。利用できる特典は VIP レベルによって異なります。"
+            "answer": "VIP 会員の特典は 7 種類です：VIP 専用マーク、RC 経験値の倍率アップ、フレンド数の上限アップ、ボイスグループ作成数の上限アップ、チャンネル一覧での赤いニックネーム、専用プロフィールカード、ログイン時の専用ポップアップ。使える特典は VIP レベルによって異なります。"
           },
           "q3": {
-            "question": "VIP 会員になると、いつから特典を利用できますか？",
-            "answer": "VIP 会員が有効になった時点から特典を利用できます。1か月は 30 日として計算し、3か月、半年、1年の場合も同様に 1か月を 30 日として計算します。期限までに更新しなかった場合、VIP 会員の特典は翌日に無効になります。"
+            "question": "VIP 会員になると、特典はいつから使えますか？",
+            "answer": "特典は VIP 会員になった瞬間から有効です。1 か月は 30 日として計算し、3 か月、半年、1 年も 1 か月を 30 日として計算します。期限までに更新しない場合、特典は翌日になくなります。"
           },
           "q5": {
-            "question": "VIP 会員の期限が切れる前に、もう一度 VIP 会員を購入するとどうなりますか？",
-            "answer": "VIP 会員の期限が切れていない場合、購入できるのは現在と同じレベルか、より高いレベルの VIP のみです。現在より低いレベルの VIP は購入できません。購入した期間は現在の有効期限に加算されます。"
+            "question": "VIP 会員の期限が切れる前に、もう一度購入するとどうなりますか？",
+            "answer": "期限が切れていない場合は、同じレベルかそれ以上の VIP だけを購入できます。低いレベルの VIP は購入できません。購入した期間は現在の期限に加算されます。"
           },
           "q6": {
-            "question": "VIP 会員を更新しなかった場合、フレンド数の上限はどうなりますか？",
-            "answer": "会員特典の期限が切れると、フレンド数の上限は初期設定の 500 人に戻り、新しいフレンドを追加できなくなります。現在のフレンドが削除されることはありません。新しいフレンドを追加するには、先にフレンド数を 500 人未満に減らす必要があります。"
+            "question": "VIP 会員を更新しないと、フレンド数の上限はどうなりますか？",
+            "answer": "VIP 会員の特典が切れると、フレンド数の上限は標準の 500 人に戻ります。新しいフレンドは追加できませんが、今のフレンドが削除されることはありません。新しく追加するには、先にフレンドを 500 人未満に減らす必要があります。"
           }
         },
         "title": "よくある質問"
@@ -483,19 +552,20 @@
       "growth": {
         "calculationTitle": "VIP 成長値の計算方法",
         "dailyValues": {
-          "monthly": "1か月 VIP",
-          "quarterly": "3か月 VIP",
-          "yearly": "1年 VIP"
+          "monthly": "1 か月 VIP",
+          "quarterly": "3 か月 VIP",
+          "yearly": "1 年 VIP"
         },
         "formula": {
-          "dailyGrowth": "1日の成長値",
-          "eventBonus": "イベントで付与される成長値",
-          "usageDays": "VIP 利用日数",
+          "dailyGrowth": "1 日の成長値",
+          "eventBonus": "イベントでもらえる成長値",
+          "usageDays": "VIP の利用日数",
           "vipGrowth": "VIP 成長値"
         },
-        "points": "Vポイント",
-        "subtitle": "成長値が高いほど VIP レベルが上がり、特典も充実します！",
-        "title": "VIP 成長システム"
+        "points": "V ポイント",
+        "pointsValue": "{count} V ポイント",
+        "subtitle": "成長値が高いほど VIP レベルが上がり、特典も増えます！",
+        "title": "VIP の成長の仕組み"
       },
       "privileges": {
         "friendLimit": {
@@ -508,37 +578,37 @@
           "exclusiveCard": "専用プロフィールカード",
           "exclusivePopup": "専用ポップアップ",
           "friendLimit": "フレンド数の上限",
-          "rcPoints": "RC レベルポイント倍増",
-          "redName": "チャンネルリストでニックネームを赤く表示",
-          "vipBadge": "専用 VIP マーク",
+          "rcPoints": "RC 経験値の倍率",
+          "redName": "チャンネル一覧で赤いニックネーム",
+          "vipBadge": "VIP 専用マーク",
           "voiceGroupLimit": "ボイスグループ作成数の上限"
         },
         "multiplier": {
-          "vip1": "1.2倍",
-          "vip2": "1.4倍",
-          "vip3": "1.6倍",
-          "vip4": "2倍",
-          "vip5": "4倍"
+          "vip1": "1.2 倍",
+          "vip2": "1.4 倍",
+          "vip3": "1.6 倍",
+          "vip4": "2 倍",
+          "vip5": "4 倍"
         },
         "tableHeader": "特典",
-        "title": "会員特典一覧",
+        "title": "VIP 会員の特典",
         "unlimited": "無制限",
         "voiceGroupExtra": {
           "vip4": "ボイスグループを 8 個追加",
           "vip5": "ボイスグループを 10 個追加"
         }
       },
-      "subtitle": "有料会員になって、より快適な体験とさまざまな特典をお楽しみください",
-      "title": "VIP 会員システム"
+      "subtitle": "有料プランで、もっと快適に、もっと多くの特典を",
+      "title": "VIP 会員"
     },
     "status": {
-      "badge": "ステータス",
-      "title": "サーバーステータス"
+      "badge": "状態",
+      "title": "サーバーの状態"
     }
   },
   "site": {
-    "title": "RiceCall ― 楽しいボイスチャットプラットフォーム",
-    "description": "ただのボイスツールじゃなく、楽しいゲームコミュニティでもあるんです。",
-    "keywords": "RCボイス, RiceCall, RC公式サイト, RCダウンロード, ボイスチャット, 音声ソフト, ギルドボイス, チーム管理, チームチャット, レイドボイス, マルチ音声通話, 音声チャット, チームボイス, ゲームボイス, オンラインカラオケ, ネットカラオケ, ゲームギルド, オンライン教育"
+    "title": "RiceCall - 楽しいボイスチャット",
+    "description": "優れた通話ツールというだけでなく、楽しいゲームコミュニティでもあります。",
+    "keywords": "RC ボイス, RiceCall, RC 公式ダウンロード, RC ソフト, 通話ソフト, ボイスチャット, ギルド通話, チーム管理, チームチャット, レイド通話, 大人数ボイスチャット, チーム通話, ゲーム通話, オンラインカラオケ, ネットカラオケ, ゲームギルド, オンライン教育"
   }
 }
